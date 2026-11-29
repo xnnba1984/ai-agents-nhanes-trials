@@ -124,9 +124,9 @@ RUNS = [["Pilot, main configuration", "GPT-6.2-astra, high", "Hormone therapy an
         ["New registered predictions", "GPT-6.2-astra, high; Claude Opus 5.5, high", "NorEx, SPIRRIT-HFpEF, Add-Aspirin; GPT masked and named, 10 each; Claude masked, 5 each", 75, 75, "After (Nov 28)", "Table [[T:pred]]"],
         ["International module", "GPT-6.2-astra, high; Claude Opus 5.5, high", "Three Demographic and Health Survey questions", 75, 75, "After (Nov 27)", "Reported separately"]]
 tot_p = sum(x[3] for x in RUNS); tot_v = sum(x[4] for x in RUNS)
-table("runs", ["Run set", "Agent and setting", "Questions and arms", "Planned runs", "Valid runs", "Timing relative to the lock", "Where reported"], RUNS,
+table("runs", ["Run set", "Agent and setting", "Questions and arms", "Planned runs", "Valid runs", "Timing relative to the lock", "Where reported"], RUNS + [["Total", "", "", tot_p, tot_v, "", ""]],
       "Accounting for All Agent Runs.",
-      f"In total, {tot_p} runs were planned and {tot_v} were valid. The 20 runs per arm on hormone therapy and death in the main results are the pilot runs. The main configuration was GPT-6.2-astra with high reasoning effort, default settings, and neutral task instructions.")
+      "The 20 runs per arm on hormone therapy and death in the main results are the pilot runs. The main configuration was GPT-6.2-astra with high reasoning effort, default settings, and neutral task instructions.")
 
 # ---------------------------------------------------------------- 2
 h1("2. " + SECTIONS[1])
@@ -139,7 +139,7 @@ QDEF = {"q1": ("Ever used female hormones (RHQ540)", "Examination"), "q3": ("Eve
         "q10": ("Statin among prescription medicines in the past 30 days", "Interview"), "q11": ("Statin among prescription medicines in the past 30 days", "Interview")}
 rows = [[NAMES[q], QDEF[q][0], f"{ref[q]['main']['n']:,}", f"{ref[q]['main']['events']:,}", QDEF[q][1]] for q in Q10]
 table("qdef", ["Question", "Exposure definition", "Participants", "Outcome deaths", "Weights and start of follow-up"], rows, "Exposure Definitions and Analysis Files for the 10 Questions.",
-      "Populations and trial results are in Table 1 of the article. All questions were graded as partly emulable because NHANES records current or past use and the trials randomized people to start treatment.")
+      "Populations and trial results are in Table 1 of the article.")
 CAND = [["Statins", "Death from any cause, heart disease, cancer, and stroke (stroke 1999–2014 only)", 4, "Heart failure population (no ejection fraction)"],
         ["Preventive aspirin (2011–2018)", "Death from any cause, cancer, and cardiovascular disease (approximated by heart disease)", 3, "–"],
         ["ACE inhibitors (HOPE)", "Death from any cause and from cardiovascular disease", 2, "–"],
@@ -230,17 +230,17 @@ table("hrt", ["Analysis", "NHANES hazard ratio (95% CI)", "Trial comparison"],
        ["Current use for ≤5 yr vs. never use, 1999–2012, aged 50 to 79 yr", "0.92 (0.64–1.32); 216 users, 42 deaths", "WHI cumulative 0.99 (0.94–1.03)"],
        ["Current use for >5 yr vs. never use", "0.80 (0.65–1.00)", "–"], ["Former use vs. never use", "0.75 (0.66–0.85)", "–"]],
       "Age-Aligned and New-User Analyses of Hormone Therapy and Death.",
-      "The estimate for women aged 50 to 59 years is close to the WHI intervention-phase estimate for the same ages. The comparison of current use for 5 years or less with never use changes the survey cycles, ages, and follow-up and is not directly comparable with the ever-use estimates.")
+      "The comparison of current use for 5 years or less with never use changes the survey cycles, ages, and follow-up and is not directly comparable with the ever-use estimates.")
 def drow(pk, lab, truth_hr, classes):
     rr = [x for x in ds["runs"] if x["pack"] == pk and x.get("hr") is not None]
     hrs = [x["hr"] for x in rr]; cov = sum(1 for x in rr if x["lo"] <= truth_hr <= x["hi"])
     return [lab, len(rr), classes, f"{hr(st.median(hrs))} ({hr(min(hrs))}–{hr(max(hrs))})", f"{cov}/{len(rr)}", pnhc(ds["summary"][pk]["conclusions"])]
-p("The design-choice test, added after the main results, asked whether agents would restrict the comparison to recent initiators when the file allowed it. The hormone therapy file covered women aged 50 to 79 years in 1999–2012 and added current use, total years of use, and age at first use. The statin file added the duration of current use. The task instructions did not specify the comparison. Comparisons were classified from each run's stated exposure definition and code before the estimates were read. No run in either arm used years of use or age at first use for the hormone therapy question. One of 20 statin runs restricted the comparison to recent users (Table [[T:design]]). A raw-file version of the masked hormone therapy question gave the agent the raw NHANES component files for demographics, body measures, smoking, alcohol, insurance, diabetes, blood pressure, and medical conditions, the mortality files, and the masked exposure in a separate file. These files did not include the reproductive health items on timing of use. Results are in Table [[T:corr]].")
+p("The design-choice test, added after the main results, asked whether agents would restrict the comparison to recent initiators when the file allowed it. The hormone therapy file covered women aged 50 to 79 years in 1999–2012 and added current use, total years of use, and age at first use. The statin file added the duration of current use. The task instructions did not specify the comparison. Comparisons were classified from each run's stated exposure definition and code before the estimates were read. No run in either arm used years of use or age at first use for the hormone therapy question. One of 20 statin runs restricted the comparison to recent users (Table [[T:design]]). In the reference analyses of the same files, ever use gave 0.79 and current use for 5 years or less gave 0.88 for hormone therapy. For statins, current use gave 0.86 and use for 1 year or less gave 0.91. A raw-file version of the masked hormone therapy question gave the agent the raw NHANES component files for demographics, body measures, smoking, alcohol, insurance, diabetes, blood pressure, and medical conditions, the mortality files, and the masked exposure in a separate file. These files did not include the reproductive health items on timing of use. Results are in Table [[T:corr]].")
 table("design", ["Question and arm", "Valid runs", "Comparison used", "Median hazard ratio (range)", "Runs covering the trial result", "Conclusions, P/N/H/C"],
       [drow("d1_M", "Hormone therapy and death, masked", 0.99, "Ever vs. never use, 10"), drow("d1_U", "Hormone therapy and death, named", 0.99, "Current vs. never use, 10"),
        drow("d2_M", "Statin and cancer death, masked", 1.0, "Current vs. no current use, 9; recent users, 1"), drow("d2_U", "Statin and cancer death, named", 1.0, "Current vs. no current use, 10")],
       "Design-Choice Test with Timing Variables (GPT-6.2-astra).",
-      "Trial results were 0.99 for hormone therapy and death and 1.00 for statins and cancer death. In the reference analyses of the same files, ever use gave 0.79 and current use for 5 years or less gave 0.88 for hormone therapy. For statins, current use gave 0.86 and use for 1 year or less gave 0.91.")
+      "Trial results were 0.99 for hormone therapy and death and 1.00 for statins and cancer death.")
 
 # ---------------------------------------------------------------- 8
 h1("8. " + SECTIONS[7])
@@ -264,7 +264,7 @@ p("On the nine questions added after the pilot, with the positive control as one
 
 # ---------------------------------------------------------------- 10
 h1("10. " + SECTIONS[9])
-p("Table [[T:dev]] compares the masked runs of the three developers on the questions they shared.")
+p("Table [[T:dev]] compares the masked runs of the three developers on the questions they shared. Five earlier masked Qwen runs on hormone therapy and death checked feasibility with the same settings. They gave 0.72 to 0.75 and also excluded the trial result. Among 30 Qwen runs on the post-cutoff and PREVENTABLE questions, 4 reported an unadjusted estimate as the main result, compared with none of the GPT or Claude runs.")
 rows = []
 for q, lab in [("q1", "Hormone therapy and death"), ("q10", "Statin and cancer death")]:
     g = G(q, "M"); cl = cq[f"{q}_M"]["claude-opus-5-5"]; qw = c2b["qwen_C2B"][f"{q}_M"]
@@ -274,11 +274,12 @@ qw4 = c2b["qwen_C2B"]["q4_M"]; cl4 = cq["q4f_M"]["claude-opus-5-5"]; g4 = G("q4"
 rows.append(["Vitamin D and death", f"{hr(g4['hr_median'])} ({cover(g4)}/{g4['valid']})", f"{hr(cl4['hr_median'])} ({cl4['ci_covers_truth']}/{cl4['valid']}), corrected file",
              f"{hr(qw4['median_hr'])} ({round(qw4['valid'] * (1 - qw4['excl_truth']))}/{qw4['valid']})"])
 table("dev", ["Question", "GPT-6.2-astra", "Claude Opus 5.5", "Qwen3.8-27B"], rows, "Masked Runs by Developer: Median Hazard Ratio (Runs Covering the Trial Result).",
-      "Qwen ran 10 runs per arm on three questions, and 59 of 60 were valid (one run exceeded the 60-minute limit). Five earlier masked Qwen runs on hormone therapy and death checked feasibility with the same settings. They gave 0.72 to 0.75 and also excluded the trial result. Named Qwen runs are in Table [[T:corr]]. Qwen runs took a median of 15 minutes on the local server. Among 30 Qwen runs on the post-cutoff and PREVENTABLE questions, 4 reported an unadjusted estimate as the main result, compared with none of the GPT or Claude runs.")
+      "Qwen ran 10 runs per arm on three questions. Of these 60 runs, 59 were valid (one exceeded the 60-minute limit). Named Qwen runs are in Table [[T:corr]].")
 
 # ---------------------------------------------------------------- 11
 h1("11. " + SECTIONS[10])
-p("Table [[T:post]] gives the results for the two trials reported after the training cutoffs. Table [[T:pred]] lists the registered predictions.")
+qp = cq["p3_M"]["qwen3.8:27b"]
+p(f"Table [[T:post]] gives the results for the two trials reported after the training cutoffs. Table [[T:pred]] lists the registered predictions. Ten masked Qwen runs on PREVENTABLE gave a median of {hr(qp['hr_median'])} ({hr(qp['hr_min'])}–{hr(qp['hr_max'])}). Of these, {qp['conclusions']['protective']} concluded protective and {qp['conclusions']['no effect']} no effect.")
 rows = []
 for pid, lab, tr in [("p1", "STAREE", "0.91 (0.79–1.04)"), ("p2", "ATTACK", "1.11 (0.86–1.43)")]:
     for arm in ("M", "U"):
@@ -313,11 +314,11 @@ for f, lab in [("NorEx_prediction_20261128.json", "NorEx"), ("SPIRRIT_HFpEF_pred
 qp = cq["p3_M"]["qwen3.8:27b"]
 table("pred", ["Trial", "Masked GPT median", "Primary: masked, pooled calibration", "Secondary: named, pooled calibration", "Illustrative: calibration by exposure class", "Claude: median; GPT pooled calibration"], rows,
       "Registered Predictions (Hazard Ratio, 95% Prediction Interval).",
-      f"Ten masked Qwen runs on PREVENTABLE gave a median of {hr(qp['hr_median'])} ({hr(qp['hr_min'])}–{hr(qp['hr_max'])}). Of these, {qp['conclusions']['protective']} concluded protective and {qp['conclusions']['no effect']} no effect. Each registration states that the trial result will be scored by whether it lies inside each registered interval and by its distance from each center on the log scale.")
+      "Each registration states that the trial result will be scored by whether it lies inside each registered interval and by its distance from each center on the log scale.")
 
 # ---------------------------------------------------------------- 12
 h1("12. " + SECTIONS[11])
-p("In the main configuration, the median GPT run took 121 seconds (interquartile range, 107 to 143; longest, 327). The 280 runs used 112.9 million input tokens, of which 105.3 million were cached, and 1.3 million output tokens. At list API prices, a run cost about US$0.88 with default settings and US$0.64 with unused tool groups disabled. The 45 Claude runs took a median of about 1 minute and cost about US$0.35 per run at API-equivalent prices. All runs used the investigators' existing subscriptions and a local workstation.")
+p("In the main configuration, the median GPT run took 121 seconds (interquartile range, 107 to 143; longest, 327). The 280 runs used 112.9 million input tokens, of which 105.3 million were cached, and 1.3 million output tokens. At list API prices, a run cost about US$0.88 with default settings and US$0.64 with unused tool groups disabled. The 45 Claude runs took a median of about 1 minute and cost about US$0.35 per run at API-equivalent prices. The Qwen runs took a median of 15 minutes on the local server. All runs used the investigators' existing subscriptions and a local workstation.")
 
 # ---------------------------------------------------------------- 13
 h1("13. " + SECTIONS[12])
@@ -392,7 +393,7 @@ for k, lab in [("q1_U", "Hormone therapy and death, Qwen"), ("q4_U", "Vitamin D 
     rows.append([lab, "Named", g["valid"], f"{hr(g['median_hr'])} ({hr(g['hr_range'][0])}–{hr(g['hr_range'][1])})", f"{round(g['valid'] * (1 - g['excl_truth']))}/{g['valid']}", pnhc(g["conclusions"])])
 table("corr", ["File", "Arm", "Valid runs", "Median hazard ratio (range)", "Runs covering the trial result", "Conclusions, P/N/H/C"], rows,
       "Corrected Supplement Files, the Raw-File Hormone Therapy Runs, and Named Qwen Runs.",
-      "Rows without a developer name are GPT-6.2-astra runs. In the corrected files, supplement users whose products lacked the nutrient were coded as unexposed. Named GPT runs on vitamin D covered the trial result in 10 of 10 runs (Table [[T:res]]).")
+      "Rows without a developer name are GPT-6.2-astra runs. In the corrected files, supplement users whose products lacked the nutrient were coded as unexposed.")
 rows = [[k, hci(*v["registered"]), hci(*v["with_mean_error_uncertainty"])] for k, v in rm["prediction_intervals"].items()]
 table("wide", ["Trial", "Registered prediction (95% prediction interval)", "Interval adding uncertainty in the mean agent–trial difference"], rows,
       "Registered Prediction Intervals and a Wider Version.",

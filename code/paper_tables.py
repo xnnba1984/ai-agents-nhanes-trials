@@ -36,7 +36,7 @@ for q, ex, out, pop, trial in T1:
     thr = ci(t["hr"], t["ci"][0], t["ci"][1]) if t.get("ci") else f"{r2(t['hr'])} (derived)"
     cause = {"Death from any cause": "Any cause", "Death from heart disease": "Heart disease", "Death from cancer": "Cancer"}[out]
     lines.append(f"| {ex} | {cause} | {pop} | {n(c['n_exposed'] + c['n_unexposed'])} | {n(c['n_exposed'])} | {n(c['deaths_exposed'])}/{n(c['deaths_unexposed'])} | {trial} | {thr} |")
-lines += ["", "::: {custom-style=\"Compact\"}", ("Deaths are deaths from the cause shown. Participants and deaths are unweighted counts in the analysis files given to the agents. "
+lines += ["", "::: {custom-style=\"TableNote\"}", ("Deaths are deaths from the cause shown. Participants and deaths are unweighted counts in the analysis files given to the agents. "
                "The NHANES outcome for heart disease is death from any heart disease. The WHI value is for death from coronary heart disease, and the "
                "HOPE-2 value is for death from cardiovascular causes. The CTT value for death from heart disease combines the CTT rate ratio for coronary "
                "death per 1 mmol per liter reduction in LDL cholesterol (0.80; 99% CI, 0.74 to 0.87) with the mean LDL difference of 1.07 mmol per "
@@ -61,7 +61,7 @@ for name, comp, pop, js in P:
     d = js["data"]; rf = js["reference_analysis"]; pp = js["primary_prediction"]
     med = js["arms"]["masked"]["agent_median_hr"] if "arms" in js else js["uncalibrated_agent_median_hr_masked"]
     lines.append(f"| {name} | {comp} | {pop} | {n(d['n'])} ({n(d['deaths'])}) | {r2(med)} | {ci(rf['hr'], rf['lo'], rf['hi'])} | {ci(pp['hr'], pp['lo'], pp['hi'])} |")
-lines += ["", "::: {custom-style=\"Compact\"}", ("The NHANES exposures were current statin use, any leisure-time moderate or vigorous physical activity, current spironolactone or "
+lines += ["", "::: {custom-style=\"TableNote\"}", ("The NHANES exposures were current statin use, any leisure-time moderate or vigorous physical activity, current spironolactone or "
                "eplerenone use, and daily low-dose aspirin. NHANES does not record ejection fraction. The SPIRRIT-HFpEF population therefore includes "
                "heart failure of any ejection fraction. The agent median is the median of 10 masked GPT-6.2-astra runs. The calibrated "
                "prediction subtracts the mean agent–trial difference on the 10 questions with trial results (−0.146 on the log scale). Its 95% "
