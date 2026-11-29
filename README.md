@@ -16,6 +16,7 @@ AI agents analyzed observational data from the National Health and Nutrition Exa
 | `runs_index.csv` | One row per run with the model, question, arm, status, token use, and reported estimate |
 | `pilot_t2/stage2/` | Trial results fixed before the runs, reference analysis results, run plans, lock files, run logs, and scoring outputs |
 | `osf_registration_20261127/` and `osf_registration_20261128/` | Registration text and prediction files of the four registered predictions |
+| `review/` | Study protocol as locked before the main runs and the trial results with their sources, both in Chinese |
 | `paper/figures/` | Figures 1 to 3 of the article |
 
 ## Analysis files and agent runs
@@ -37,7 +38,7 @@ Absolute local paths in logs, scripts, and outputs were replaced with placeholde
 
 ## Lock files
 
-The lock files (`pilot_t2/stage2/LOCK_*.txt`) record the SHA-256 fingerprints of the protocol, the trial results, the analysis files, and the code at each lock. Published files listed there match their fingerprints. Three files changed later under dated amendments. They are `code/stage2_runner.py`, `code/stage2_reference.R`, and `pilot_t2/stage2/run_plan_addendum.json`. The protocol and its amendment log were written in Chinese and are not included.
+The lock files (`pilot_t2/stage2/LOCK_*.txt`) record the SHA-256 fingerprints of the protocol, the trial results, the analysis files, and the code at each lock. Published files listed there match their fingerprints. Three files changed later under dated amendments. They are `code/stage2_runner.py`, `code/stage2_reference.R`, and `pilot_t2/stage2/run_plan_addendum.json`. The protocol was written in Chinese. The file `review/STAGE2_PROTOCOL_ZH.md` is the version locked on November 25, 2026, before the main runs. The file `review/STAGE2_TRUTH_TABLE_ZH.md` gives the trial results with their sources. Both match their lock fingerprints. The later amendments are summarized in Table S2 of the Supplementary.
 
 ## Software
 

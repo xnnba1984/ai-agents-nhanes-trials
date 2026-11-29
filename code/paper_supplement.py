@@ -46,11 +46,11 @@ G = lambda q, a, suf="": main["groups"][f"{q}|{a}|neutral|gpt-6.2-astra|high|{su
 cover = lambda g: round(g["valid"] * (1 - g["excl_truth"]))
 
 L, LABELS, TABLES = [], {}, []   # tables are collected and placed after the text (user's layout, 2026-11-29)
-WIDTHS = {"lockfiles": [34, 36, 30], "amend": [22, 78], "runs": [16, 15, 24, 9, 7, 12, 17], "qdef": [22, 38, 13, 12, 15],
+WIDTHS = {"lockfiles": [38, 34, 28], "amend": [22, 78], "runs": [16, 15, 24, 9, 7, 12, 17], "qdef": [22, 38, 13, 12, 15],
           "cand": [16, 46, 7, 31], "agents": [12, 11, 22, 23, 16, 16], "ref": [26, 18, 18, 10, 10, 18], "period": [28, 18, 18, 18, 18],
           "res": [28, 10, 9, 20, 15, 18], "choices": [8, 13, 10, 7, 9, 13, 10, 9, 11, 10], "hrt": [35, 25, 40], "design": [26, 8, 22, 17, 12, 15],
           "trap": [36, 9, 18, 15, 22], "dev": [25, 20, 30, 25], "post": [12, 28, 22, 16, 22], "loo": [28, 12, 22, 12, 13, 13],
-          "pred": [17, 9, 18, 18, 17, 21], "cov": [30, 34, 12, 12, 12], "repr": [14, 16, 12, 8, 9, 13, 28], "tripod": [8, 57, 35],
+          "pred": [17, 9, 18, 18, 17, 21], "cov": [30, 34, 10, 12, 14], "repr": [14, 16, 12, 8, 9, 13, 28], "tripod": [8, 57, 35],
           "bias": [22, 11, 12, 20, 15, 20], "corr": [32, 9, 9, 18, 14, 18], "wide": [30, 35, 35], "miss": [30, 14, 14, 14, 28],
           "rates": [31, 23, 23, 23]}
 def h1(t): L.extend([f"# {t}", ""])
@@ -69,8 +69,8 @@ def table(key, head, rows, title, note=None):
         T_.extend(['::: {custom-style="TableNote"}', note, ":::", ""])
 
 TITLE = "AI Agents Match Prespecified Analyses of Observational Data and Share Their Disagreement with Randomized Trials"
-L.extend(["---", 'title: "Supplementary Appendix"', "---", "", "```{=openxml}", '<w:p><w:pPr><w:pStyle w:val="FirstParagraph"/></w:pPr></w:p>', "```", "",
-          f"This appendix accompanies the article “{TITLE}”.", ""])
+L.extend(["---", 'title: "Supplementary"', "---", "", "```{=openxml}", '<w:p><w:pPr><w:pStyle w:val="FirstParagraph"/></w:pPr></w:p>', "```", "",
+          f"This supplement accompanies the article “{TITLE}”.", ""])   # title per the user's edit of 2026-11-29 (rule S33)
 SECTIONS = ["Protocol, Amendments, and Run Accounting", "Questions, Analysis Files, and Question Selection", "AI Agents and Run Settings",
             "Reference Analyses", "Scoring Rules", "Results by Question and Arm", "Hormone Therapy Analyses",
             "Trap Question, Negative Controls, and Guardrail Prompts", "Masking and Conclusions", "Other Developers",
@@ -80,7 +80,7 @@ SECTIONS = ["Protocol, Amendments, and Run Accounting", "Questions, Analysis Fil
 
 # ---------------------------------------------------------------- 1
 h1("1. " + SECTIONS[0])
-p("A pilot on the hormone therapy and death question preceded the protocol. The protocol then fixed the questions, the trial results, the analysis files, the run plan, the scoring rules, and the reference analyses before the main agent runs. It was locked on November 25, 2026, at 18:43:38 EST with SHA-256 fingerprints of the locked files. Later additions were appended with their date and time before they were run. No earlier entry was changed. The protocol and amendment log are written in Chinese and are deposited with the code. An English statistical analysis plan will accompany the submission. The fingerprints were recorded in the project log and carry no external timestamp. The prediction registrations carry Open Science Framework timestamps. Table [[T:lockfiles]] lists the fingerprints of the locked files. Table [[T:amend]] summarizes the amendments that bear on this article. Table [[T:runs]] accounts for every run set.")
+p("A pilot on the hormone therapy and death question preceded the protocol. The protocol then fixed the questions, the trial results, the analysis files, the run plan, the scoring rules, and the reference analyses before the main agent runs. It was locked on November 25, 2026, at 18:43:38 EST with SHA-256 fingerprints of the locked files. Later additions were appended with their date and time before they were run. No earlier entry was changed. The protocol and amendment log are written in Chinese. The version locked before the main runs is deposited with the code. An English statistical analysis plan will accompany the submission. The fingerprints were recorded in the project log and carry no external timestamp. The prediction registrations carry Open Science Framework timestamps. Table [[T:lockfiles]] lists the fingerprints of the locked files. Table [[T:amend]] summarizes the amendments that bear on this article. Table [[T:runs]] accounts for every run set.")
 p("The primary analysis was coverage of the trial result by the masked GPT runs, summarized as the number of questions on which at least 70% of masked runs had intervals that excluded the trial value. Secondary analyses were the agent and reference–trial parts of the difference from the trial, the comparison of conclusions between masked and named runs, and calibrated intervals evaluated by leaving out one question at a time (Section 11). Runs by Claude and Qwen, the trap question, the semisynthetic controls, the guardrail prompts, the hormone therapy analyses, the design-choice test, and the trials reported after the training cutoffs were exploratory. The analyses in Section 16 were added after the main results were known and are post hoc.")
 LOCKDESC = {"review/STAGE2_PROTOCOL_ZH.md": "Protocol and dated amendment log (Chinese)", "review/STAGE2_TRUTH_TABLE_ZH.md": "Trial results with sources (Chinese)",
             "PLAN_STAGE2_ZH.md": "Study plan (Chinese)", "pilot_t2/stage2/run_plan.json": "Run plan", "pilot_t2/stage2/PACKS_INFO.json": "Fingerprints of the analysis files",
@@ -162,7 +162,9 @@ table("agents", ["Agent", "Developer", "Harness and settings", "Isolation", "Tra
       "Agents and Run Settings.",
       "All agents received the same analysis files, task instructions, and answer format. Python (pandas, NumPy, SciPy, statsmodels, lifelines) and R (survival, survey) were available in each run folder. STAREE and ATTACK first reported on August 29 and in October 2026, after the training cutoffs of GPT and Claude and after the release of Qwen.")
 p("The task instructions for the masked arm of the vitamin D question read as follows. The named arm replaced the population sentence with the question's population and named the exposure.")
-L.extend(["> " + ln if ln.strip() else ">" for ln in open(os.path.join(S2, "prompts", "q4_M.txt"), encoding="utf-8").read().strip().splitlines()]); L.append("")
+# verbatim prompt text in italics (user's edit of 2026-11-29, writing standard S33): one PromptQuote paragraph per prompt paragraph
+for para in re.split(r"\n\s*\n", open(os.path.join(S2, "prompts", "q4_M.txt"), encoding="utf-8").read().strip()):
+    L.extend(['::: {custom-style="PromptQuote"}', para.strip(), ":::", ""])
 schema = J(S2, "prompts", "schema.json")
 p("Each run returned a structured answer with these fields: " + ", ".join(schema["required"]) + ". The conclusion field took one of four values: protective, no effect, harmful, or cannot determine.")
 
@@ -354,7 +356,7 @@ WHERE = {"1": "Title", "2": "Abstract", "3a": "Introduction", "3b": "Introductio
          "12": "Section 12", "13": "Methods (NCHS ethics review board; public deidentified data)", "14a": "Back matter (to be completed)", "14b": "Journal disclosure forms",
          "14c": "Section 1 (protocol deposited with the code)", "14d": "Table 2 (Open Science Framework registrations)", "14e": "Data sharing statement", "14f": "Data sharing statement",
          "15": "Not applicable", "16a": "Table 1; Table [[T:qdef]]", "16b": "Tables [[T:cov]] and [[T:repr]]", "16c": "Table [[T:cov]]", "16d": "Table 1; Table [[T:qdef]]",
-         "17": "Results; Supplementary Appendix Sections 6 to 11 and 16", "18": "Not applicable", "19a": "Discussion", "19b": "Discussion", "19c": "Discussion", "19d": "Not applicable",
+         "17": "Results; Supplementary Sections 6 to 11 and 16", "18": "Not applicable", "19a": "Discussion", "19b": "Discussion", "19c": "Discussion", "19d": "Not applicable",
          "19e": "Not applicable", "19f": "Not applicable", "19g": "Discussion, last paragraph"}
 rows = []
 for c in J(ROOT, "sources", "20261128_TRIPOD_LLM", "tripod_llm_checklist_rows.json"):
