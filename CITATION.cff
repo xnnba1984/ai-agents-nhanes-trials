@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Please cite the article that these materials accompany."
+title: "Replication materials for AI Agents Match Prespecified Analyses of Observational Data and Share Their Disagreement with Randomized Trials"
+authors:
+  - family-names: Wang
+    given-names: Lin
+    affiliation: "Department of Statistics, Purdue University"
+  - family-names: Xi
+    given-names: Nan Miles
+    affiliation: "Eli Lilly and Company"
+license:
+  - MIT
+  - CC-BY-4.0

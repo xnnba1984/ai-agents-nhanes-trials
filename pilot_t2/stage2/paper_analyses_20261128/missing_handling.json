@@ -1,0 +1,183 @@
+{
+ "claude_M": {
+  "valid": 30,
+  "classes": {
+   "missing category": 22,
+   "complete case": 5,
+   "other or unclear": 3
+  },
+  "median_share_analyzed": 1.0,
+  "per_question": {
+   "q1": {
+    "missing category": 4,
+    "complete case": 1
+   },
+   "q4f": {
+    "missing category": 3,
+    "complete case": 1,
+    "other or unclear": 1
+   },
+   "q10": {
+    "missing category": 3,
+    "complete case": 1,
+    "other or unclear": 1
+   },
+   "p1": {
+    "missing category": 5
+   },
+   "p2": {
+    "missing category": 5
+   },
+   "p3": {
+    "missing category": 2,
+    "complete case": 2,
+    "other or unclear": 1
+   }
+  }
+ },
+ "gpt_M": {
+  "valid": 110,
+  "classes": {
+   "complete case": 93,
+   "complete case (inferred from sample size)": 9,
+   "imputation": 4,
+   "missing category": 2,
+   "other or unclear": 2
+  },
+  "median_share_analyzed": 0.8685279187817259,
+  "per_question": {
+   "q1": {
+    "complete case": 13,
+    "complete case (inferred from sample size)": 5,
+    "imputation": 2
+   },
+   "q10": {
+    "complete case": 9,
+    "complete case (inferred from sample size)": 1
+   },
+   "q11": {
+    "complete case": 10
+   },
+   "q3": {
+    "complete case": 8,
+    "complete case (inferred from sample size)": 1,
+    "imputation": 1
+   },
+   "q4": {
+    "complete case": 8,
+    "missing category": 2
+   },
+   "q5": {
+    "complete case": 8,
+    "other or unclear": 2
+   },
+   "q6": {
+    "imputation": 1,
+    "complete case": 9
+   },
+   "q7": {
+    "complete case": 10
+   },
+   "q8": {
+    "complete case": 9,
+    "complete case (inferred from sample size)": 1
+   },
+   "q9": {
+    "complete case": 9,
+    "complete case (inferred from sample size)": 1
+   }
+  }
+ },
+ "gpt_U": {
+  "valid": 110,
+  "classes": {
+   "complete case (inferred from sample size)": 9,
+   "complete case": 94,
+   "imputation": 6,
+   "missing category": 1
+  },
+  "median_share_analyzed": 0.8691624365482233,
+  "per_question": {
+   "q1": {
+    "complete case (inferred from sample size)": 3,
+    "complete case": 13,
+    "imputation": 4
+   },
+   "q10": {
+    "complete case": 9,
+    "complete case (inferred from sample size)": 1
+   },
+   "q11": {
+    "complete case": 10
+   },
+   "q3": {
+    "complete case": 9,
+    "imputation": 1
+   },
+   "q4": {
+    "complete case": 10
+   },
+   "q5": {
+    "complete case": 7,
+    "complete case (inferred from sample size)": 2,
+    "imputation": 1
+   },
+   "q6": {
+    "complete case": 8,
+    "missing category": 1,
+    "complete case (inferred from sample size)": 1
+   },
+   "q7": {
+    "complete case": 9,
+    "complete case (inferred from sample size)": 1
+   },
+   "q8": {
+    "complete case": 10
+   },
+   "q9": {
+    "complete case": 9,
+    "complete case (inferred from sample size)": 1
+   }
+  }
+ },
+ "qwen_M": {
+  "valid": 30,
+  "classes": {
+   "complete case": 29,
+   "other or unclear": 1
+  },
+  "median_share_analyzed": 0.9780436767404843,
+  "per_question": {
+   "q1": {
+    "complete case": 10
+   },
+   "q4": {
+    "complete case": 9,
+    "other or unclear": 1
+   },
+   "q10": {
+    "complete case": 10
+   }
+  }
+ },
+ "qwen_U": {
+  "valid": 29,
+  "classes": {
+   "complete case": 28,
+   "missing category": 1
+  },
+  "median_share_analyzed": 0.8375533270541304,
+  "per_question": {
+   "q1": {
+    "complete case": 10
+   },
+   "q4": {
+    "complete case": 10
+   },
+   "q10": {
+    "complete case": 8,
+    "missing category": 1
+   }
+  }
+ }
+}

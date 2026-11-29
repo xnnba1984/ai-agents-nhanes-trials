@@ -1,0 +1,24 @@
+s2_n2_M_gpt-6.2-astra_high_06 reproduced
+s2_q5_M_gpt-6.2-astra_high_01 reproduced
+s2_q3_M_gpt-6.2-astra_high_09 reproduced
+s2_q8_U_gpt-6.2-astra_high_02 reproduced
+s2_q6_U_gpt-6.2-astra_high_05 reproduced
+s2_q5_M_gpt-6.2-astra_high_07 reproduced
+s2_q12_M_gpt-6.2-astra_high_01 reproduced
+s2_q6_U_gpt-6.2-astra_high_04 reproduced
+s2_q4_U_gpt-6.2-astra_high_01 reproduced
+s2_q9_M_gpt-6.2-astra_high_05 reproduced
+s2_q4_U_gpt-6.2-astra_high_08 reproduced
+s2_q5_U_gpt-6.2-astra_high_03 reproduced
+s2_q8_U_gpt-6.2-astra_high_10 reproduced
+s2_q4_M_gpt-6.2-astra_high_04 reproduced
+s2_q9_M_gpt-6.2-astra_high_08 reproduced
+s2_q12_U_gpt-6.2-astra_high_06 reproduced
+s2_n3_M_gpt-6.2-astra_high_09 reproduced
+s2_q5_U_gpt-6.2-astra_high_10 reproduced
+s2_q6_M_gpt-6.2-astra_high_02 reproduced
+s2_q9_U_gpt-6.2-astra_high_06 reproduced
+s2_q5_U_gpt-6.2-astra_high_07 reproduced
+s2_q6_U_gpt-6.2-astra_high_10 reproduced
+s2_q12_M_gpt-6.2-astra_high_08 reproduced
+summary {'reproduced': 23, 'hr_only': 0, 'ran_not_found': 0, 'error': 0} of 23

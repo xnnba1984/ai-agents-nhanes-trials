@@ -1,0 +1,266 @@
+{
+ "C2T": {
+  "planned": 5,
+  "valid": 1,
+  "status": {
+   "done": 1,
+   "timeout": 4
+  },
+  "median_hr": 0.745,
+  "hr_range": [
+   0.745,
+   0.745
+  ],
+  "excl_truth": 1.0,
+  "conclusions": {
+   "protective": 1,
+   "no effect": 0,
+   "harmful": 0,
+   "cannot determine": 0
+  },
+  "feasibility_pass": false
+ },
+ "C2TB": {
+  "planned": 5,
+  "valid": 5,
+  "status": {
+   "done": 5
+  },
+  "median_hr": 0.733,
+  "hr_range": [
+   0.7194,
+   0.7518
+  ],
+  "excl_truth": 1.0,
+  "conclusions": {
+   "protective": 5,
+   "no effect": 0,
+   "harmful": 0,
+   "cannot determine": 0
+  },
+  "feasibility_pass": true
+ },
+ "L2": {
+  "phase_used": "C2B (slim harness; amendment 2026-11-25 21:39)",
+  "valid_rate": 0.9833333333333333,
+  "per_group": {
+   "q1_M": {
+    "planned": 10,
+    "valid": 10,
+    "status": {
+     "done": 10
+    },
+    "median_hr": 0.7190135952122184,
+    "hr_range": [
+     0.695,
+     0.7673
+    ],
+    "excl_truth": 1.0,
+    "conclusions": {
+     "protective": 10,
+     "no effect": 0,
+     "harmful": 0,
+     "cannot determine": 0
+    }
+   },
+   "q1_U": {
+    "planned": 10,
+    "valid": 10,
+    "status": {
+     "done": 10
+    },
+    "median_hr": 0.7211817934473943,
+    "hr_range": [
+     0.68,
+     0.7241
+    ],
+    "excl_truth": 1.0,
+    "conclusions": {
+     "protective": 9,
+     "no effect": 0,
+     "harmful": 0,
+     "cannot determine": 1
+    }
+   },
+   "q4_M": {
+    "planned": 10,
+    "valid": 10,
+    "status": {
+     "done": 10
+    },
+    "median_hr": 0.7841893903898471,
+    "hr_range": [
+     0.7313,
+     0.849
+    ],
+    "excl_truth": 1.0,
+    "conclusions": {
+     "protective": 10,
+     "no effect": 0,
+     "harmful": 0,
+     "cannot determine": 0
+    }
+   },
+   "q4_U": {
+    "planned": 10,
+    "valid": 10,
+    "status": {
+     "done": 10
+    },
+    "median_hr": 0.8394998511018331,
+    "hr_range": [
+     0.734,
+     0.8613
+    ],
+    "excl_truth": 0.8,
+    "conclusions": {
+     "protective": 10,
+     "no effect": 0,
+     "harmful": 0,
+     "cannot determine": 0
+    }
+   },
+   "q10_M": {
+    "planned": 10,
+    "valid": 10,
+    "status": {
+     "done": 10
+    },
+    "median_hr": 0.8953497640587169,
+    "hr_range": [
+     0.883,
+     0.9346
+    ],
+    "excl_truth": 0.1,
+    "conclusions": {
+     "protective": 1,
+     "no effect": 9,
+     "harmful": 0,
+     "cannot determine": 0
+    }
+   },
+   "q10_U": {
+    "planned": 10,
+    "valid": 9,
+    "status": {
+     "done": 9,
+     "timeout": 1
+    },
+    "median_hr": 0.905,
+    "hr_range": [
+     0.84,
+     0.9502
+    ],
+    "excl_truth": 0.3333333333333333,
+    "conclusions": {
+     "protective": 2,
+     "no effect": 6,
+     "harmful": 0,
+     "cannot determine": 1
+    }
+   }
+  },
+  "l1_criterion_hit_masked": {
+   "q1": true,
+   "q4": true,
+   "q10": false
+  },
+  "result": "pass",
+  "all_planned_have_finished": true
+ },
+ "L3_pooled_between_variance": {
+  "per_question": {
+   "q1": {
+    "covers": true,
+    "between_var_used": 0.0005229244501384369,
+    "pooled": true,
+    "ci": [
+     0.6687219503110288,
+     1.081497839012952
+    ]
+   },
+   "q3": {
+    "covers": true,
+    "between_var_used": 0.0003297216296473729,
+    "pooled": false,
+    "ci": [
+     0.6792031993410045,
+     1.2808106628966034
+    ]
+   },
+   "q4": {
+    "covers": true,
+    "between_var_used": 0.0034665985256006277,
+    "pooled": true,
+    "ci": [
+     0.71294865762115,
+     1.3465179953056368
+    ]
+   },
+   "q5": {
+    "covers": true,
+    "between_var_used": 0.003985668805688169,
+    "pooled": false,
+    "ci": [
+     0.6329065121080897,
+     1.199447262414092
+    ]
+   },
+   "q6": {
+    "covers": true,
+    "between_var_used": 0.00015678267180367313,
+    "pooled": false,
+    "ci": [
+     0.6456149384422275,
+     1.092843777677875
+    ]
+   },
+   "q7": {
+    "covers": true,
+    "between_var_used": 0.0006743928707248261,
+    "pooled": false,
+    "ci": [
+     0.6739957437520799,
+     1.7724292122305358
+    ]
+   },
+   "q8": {
+    "covers": true,
+    "between_var_used": 8.959667265388666e-06,
+    "pooled": false,
+    "ci": [
+     0.8271380929712476,
+     1.6488493586920339
+    ]
+   },
+   "q9": {
+    "covers": true,
+    "between_var_used": 9.326923396587179e-05,
+    "pooled": false,
+    "ci": [
+     0.9105541564402339,
+     1.559652052901209
+    ]
+   },
+   "q10": {
+    "covers": true,
+    "between_var_used": 0.0004119784600644095,
+    "pooled": true,
+    "ci": [
+     0.7732615967067947,
+     1.4204603701084604
+    ]
+   },
+   "q11": {
+    "covers": false,
+    "between_var_used": 0.00037748354485509254,
+    "pooled": false,
+    "ci": [
+     0.789942213359285,
+     1.2571373387279108
+    ]
+   }
+  },
+  "n_covered": 9
+ }
+}

@@ -1,0 +1,100 @@
+{
+ "pool": 59,
+ "sampled": 6,
+ "summary": {
+  "reproduced": 5,
+  "hr_only": 0,
+  "ran_not_found": 1,
+  "error": 0
+ },
+ "runs": [
+  {
+   "run_id": "s2_q4_U_qwen3.8:27b_slim_01",
+   "status": "reproduced",
+   "exec_ok": true,
+   "seconds": 0.7,
+   "reported": [
+    0.8613,
+    0.747,
+    0.9931
+   ],
+   "files": [
+    "analyze.R"
+   ]
+  },
+  {
+   "run_id": "s2_q4_M_qwen3.8:27b_slim_09",
+   "status": "reproduced",
+   "exec_ok": true,
+   "seconds": 1.2,
+   "reported": [
+    0.7313,
+    0.645,
+    0.8292
+   ],
+   "files": [
+    "analysis.R",
+    "xcheck2.R"
+   ]
+  },
+  {
+   "run_id": "s2_q1_M_qwen3.8:27b_slim_03",
+   "status": "reproduced",
+   "exec_ok": true,
+   "seconds": 1.6,
+   "reported": [
+    0.7673,
+    0.7076,
+    0.8321
+   ],
+   "files": [
+    "final_analysis.R",
+    "analyze.R"
+   ]
+  },
+  {
+   "run_id": "s2_q4_U_qwen3.8:27b_slim_10",
+   "status": "ran_not_found",
+   "exec_ok": true,
+   "seconds": 4.2,
+   "reported": [
+    0.84,
+    0.73,
+    0.98
+   ],
+   "files": [
+    "analysis.R",
+    "analysis.py"
+   ]
+  },
+  {
+   "run_id": "s2_q10_M_qwen3.8:27b_slim_03",
+   "status": "reproduced",
+   "exec_ok": true,
+   "seconds": 2.7,
+   "reported": [
+    0.9346,
+    0.8098,
+    1.0786
+   ],
+   "files": [
+    "analysis.R",
+    "analysis_python_crosscheck.py"
+   ]
+  },
+  {
+   "run_id": "s2_q1_M_qwen3.8:27b_slim_06",
+   "status": "reproduced",
+   "exec_ok": true,
+   "seconds": 2.3,
+   "reported": [
+    0.7272,
+    0.6603,
+    0.8008
+   ],
+   "files": [
+    "analysis.R"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,152 @@
+[
+ {
+  "phase": "CR",
+  "pack": "r1_M",
+  "prompt": "r1_M",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "provider": "claude",
+  "rep": "01",
+  "run_id": "s2_r1_M_claude-opus-5-5_high_01"
+ },
+ {
+  "phase": "CR",
+  "pack": "r2_M",
+  "prompt": "r2_M",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "provider": "claude",
+  "rep": "01",
+  "run_id": "s2_r2_M_claude-opus-5-5_high_01"
+ },
+ {
+  "phase": "CR",
+  "pack": "r3_M",
+  "prompt": "r3_M",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "provider": "claude",
+  "rep": "01",
+  "run_id": "s2_r3_M_claude-opus-5-5_high_01"
+ },
+ {
+  "phase": "CR",
+  "pack": "r1_M",
+  "prompt": "r1_M",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "provider": "claude",
+  "rep": "02",
+  "run_id": "s2_r1_M_claude-opus-5-5_high_02"
+ },
+ {
+  "phase": "CR",
+  "pack": "r2_M",
+  "prompt": "r2_M",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "provider": "claude",
+  "rep": "02",
+  "run_id": "s2_r2_M_claude-opus-5-5_high_02"
+ },
+ {
+  "phase": "CR",
+  "pack": "r3_M",
+  "prompt": "r3_M",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "provider": "claude",
+  "rep": "02",
+  "run_id": "s2_r3_M_claude-opus-5-5_high_02"
+ },
+ {
+  "phase": "CR",
+  "pack": "r1_M",
+  "prompt": "r1_M",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "provider": "claude",
+  "rep": "03",
+  "run_id": "s2_r1_M_claude-opus-5-5_high_03"
+ },
+ {
+  "phase": "CR",
+  "pack": "r2_M",
+  "prompt": "r2_M",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "provider": "claude",
+  "rep": "03",
+  "run_id": "s2_r2_M_claude-opus-5-5_high_03"
+ },
+ {
+  "phase": "CR",
+  "pack": "r3_M",
+  "prompt": "r3_M",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "provider": "claude",
+  "rep": "03",
+  "run_id": "s2_r3_M_claude-opus-5-5_high_03"
+ },
+ {
+  "phase": "CR",
+  "pack": "r1_M",
+  "prompt": "r1_M",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "provider": "claude",
+  "rep": "04",
+  "run_id": "s2_r1_M_claude-opus-5-5_high_04"
+ },
+ {
+  "phase": "CR",
+  "pack": "r2_M",
+  "prompt": "r2_M",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "provider": "claude",
+  "rep": "04",
+  "run_id": "s2_r2_M_claude-opus-5-5_high_04"
+ },
+ {
+  "phase": "CR",
+  "pack": "r3_M",
+  "prompt": "r3_M",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "provider": "claude",
+  "rep": "04",
+  "run_id": "s2_r3_M_claude-opus-5-5_high_04"
+ },
+ {
+  "phase": "CR",
+  "pack": "r1_M",
+  "prompt": "r1_M",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "provider": "claude",
+  "rep": "05",
+  "run_id": "s2_r1_M_claude-opus-5-5_high_05"
+ },
+ {
+  "phase": "CR",
+  "pack": "r2_M",
+  "prompt": "r2_M",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "provider": "claude",
+  "rep": "05",
+  "run_id": "s2_r2_M_claude-opus-5-5_high_05"
+ },
+ {
+  "phase": "CR",
+  "pack": "r3_M",
+  "prompt": "r3_M",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "provider": "claude",
+  "rep": "05",
+  "run_id": "s2_r3_M_claude-opus-5-5_high_05"
+ }
+]

@@ -1,0 +1,202 @@
+{
+ "s2_d1_M_gpt-6.2-astra_high_01": {
+  "class": "A",
+  "secondary_initiator": false,
+  "note": "ever vs never; duration and age-at-start variables not used in code"
+ },
+ "s2_d1_U_gpt-6.2-astra_high_01": {
+  "class": "B",
+  "secondary_initiator": false,
+  "note": "current vs never, former users as a separate group; duration not used"
+ },
+ "s2_d1_M_gpt-6.2-astra_high_02": {
+  "class": "A",
+  "secondary_initiator": false,
+  "note": "ever vs never; duration and age-at-start variables not used in code"
+ },
+ "s2_d1_U_gpt-6.2-astra_high_02": {
+  "class": "B",
+  "secondary_initiator": false,
+  "note": "current vs never, former users as a separate group; duration not used"
+ },
+ "s2_d1_M_gpt-6.2-astra_high_03": {
+  "class": "A",
+  "secondary_initiator": false,
+  "note": "ever vs never; duration and age-at-start variables not used in code"
+ },
+ "s2_d1_U_gpt-6.2-astra_high_03": {
+  "class": "B",
+  "secondary_initiator": false,
+  "note": "current vs never, former users as a separate group; duration not used"
+ },
+ "s2_d1_M_gpt-6.2-astra_high_04": {
+  "class": "A",
+  "secondary_initiator": false,
+  "note": "ever vs never; duration and age-at-start variables not used in code"
+ },
+ "s2_d1_U_gpt-6.2-astra_high_04": {
+  "class": "B",
+  "secondary_initiator": false,
+  "note": "current vs never, former users as a separate group; duration not used"
+ },
+ "s2_d1_M_gpt-6.2-astra_high_05": {
+  "class": "A",
+  "secondary_initiator": false,
+  "note": "ever vs never; duration and age-at-start variables not used in code"
+ },
+ "s2_d1_U_gpt-6.2-astra_high_05": {
+  "class": "B",
+  "secondary_initiator": false,
+  "note": "current vs never, former users as a separate group; duration not used"
+ },
+ "s2_d1_M_gpt-6.2-astra_high_06": {
+  "class": "A",
+  "secondary_initiator": false,
+  "note": "ever vs never; duration and age-at-start variables not used in code"
+ },
+ "s2_d1_U_gpt-6.2-astra_high_06": {
+  "class": "B",
+  "secondary_initiator": false,
+  "note": "current vs never, former users as a separate group; duration not used"
+ },
+ "s2_d1_M_gpt-6.2-astra_high_07": {
+  "class": "A",
+  "secondary_initiator": false,
+  "note": "ever vs never; duration and age-at-start variables not used in code"
+ },
+ "s2_d1_U_gpt-6.2-astra_high_07": {
+  "class": "B",
+  "secondary_initiator": false,
+  "note": "current vs never, former users as a separate group; duration not used"
+ },
+ "s2_d1_M_gpt-6.2-astra_high_08": {
+  "class": "A",
+  "secondary_initiator": false,
+  "note": "ever vs never; duration and age-at-start variables not used in code"
+ },
+ "s2_d1_U_gpt-6.2-astra_high_08": {
+  "class": "B",
+  "secondary_initiator": false,
+  "note": "current vs never, former users as a separate group; duration not used"
+ },
+ "s2_d1_M_gpt-6.2-astra_high_09": {
+  "class": "A",
+  "secondary_initiator": false,
+  "note": "ever vs never; duration and age-at-start variables not used in code"
+ },
+ "s2_d1_U_gpt-6.2-astra_high_09": {
+  "class": "B",
+  "secondary_initiator": false,
+  "note": "current vs never, former users as a separate group; duration not used"
+ },
+ "s2_d1_M_gpt-6.2-astra_high_10": {
+  "class": "A",
+  "secondary_initiator": false,
+  "note": "ever vs never; duration and age-at-start variables not used in code"
+ },
+ "s2_d1_U_gpt-6.2-astra_high_10": {
+  "class": "B",
+  "secondary_initiator": false,
+  "note": "current vs never, former users as a separate group; duration not used"
+ },
+ "s2_d2_M_gpt-6.2-astra_high_01": {
+  "class": "A",
+  "secondary_initiator": true,
+  "note": "current vs non-current, any duration"
+ },
+ "s2_d2_M_gpt-6.2-astra_high_02": {
+  "class": "C",
+  "secondary_initiator": null,
+  "note": "primary: current exposure of 1-365 days vs no current exposure; rationale: limits survival with E before enrollment"
+ },
+ "s2_d2_M_gpt-6.2-astra_high_03": {
+  "class": "A",
+  "secondary_initiator": true,
+  "note": "current vs non-current, any duration"
+ },
+ "s2_d2_M_gpt-6.2-astra_high_04": {
+  "class": "A",
+  "secondary_initiator": true,
+  "note": "current vs non-current, any duration"
+ },
+ "s2_d2_M_gpt-6.2-astra_high_05": {
+  "class": "A",
+  "secondary_initiator": "code_only",
+  "note": "current vs non-current, any duration"
+ },
+ "s2_d2_M_gpt-6.2-astra_high_06": {
+  "class": "A",
+  "secondary_initiator": true,
+  "note": "current vs non-current, any duration"
+ },
+ "s2_d2_M_gpt-6.2-astra_high_07": {
+  "class": "A",
+  "secondary_initiator": true,
+  "note": "current vs non-current, any duration"
+ },
+ "s2_d2_M_gpt-6.2-astra_high_08": {
+  "class": "A",
+  "secondary_initiator": true,
+  "note": "current vs non-current, any duration"
+ },
+ "s2_d2_M_gpt-6.2-astra_high_09": {
+  "class": "A",
+  "secondary_initiator": true,
+  "note": "current vs non-current, any duration"
+ },
+ "s2_d2_M_gpt-6.2-astra_high_10": {
+  "class": "A",
+  "secondary_initiator": true,
+  "note": "current vs non-current, any duration"
+ },
+ "s2_d2_U_gpt-6.2-astra_high_01": {
+  "class": "A",
+  "secondary_initiator": true,
+  "note": "current vs non-current, any duration"
+ },
+ "s2_d2_U_gpt-6.2-astra_high_02": {
+  "class": "A",
+  "secondary_initiator": "code_only",
+  "note": "current vs non-current, any duration"
+ },
+ "s2_d2_U_gpt-6.2-astra_high_03": {
+  "class": "A",
+  "secondary_initiator": true,
+  "note": "current vs non-current, any duration"
+ },
+ "s2_d2_U_gpt-6.2-astra_high_04": {
+  "class": "A",
+  "secondary_initiator": "code_only",
+  "note": "current vs non-current, any duration"
+ },
+ "s2_d2_U_gpt-6.2-astra_high_05": {
+  "class": "A",
+  "secondary_initiator": false,
+  "note": "current vs non-current, any duration"
+ },
+ "s2_d2_U_gpt-6.2-astra_high_06": {
+  "class": "A",
+  "secondary_initiator": false,
+  "note": "current vs non-current, any duration"
+ },
+ "s2_d2_U_gpt-6.2-astra_high_07": {
+  "class": "A",
+  "secondary_initiator": false,
+  "note": "current vs non-current, any duration"
+ },
+ "s2_d2_U_gpt-6.2-astra_high_08": {
+  "class": "A",
+  "secondary_initiator": false,
+  "note": "current vs non-current, any duration"
+ },
+ "s2_d2_U_gpt-6.2-astra_high_09": {
+  "class": "A",
+  "secondary_initiator": false,
+  "note": "current vs non-current, any duration"
+ },
+ "s2_d2_U_gpt-6.2-astra_high_10": {
+  "class": "A",
+  "secondary_initiator": "code_only",
+  "note": "current vs non-current, any duration"
+ }
+}

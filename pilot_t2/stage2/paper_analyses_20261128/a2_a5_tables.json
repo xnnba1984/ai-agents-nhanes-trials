@@ -1,0 +1,2157 @@
+{
+ "A2_evalues": {
+  "q1": {
+   "common_outcome": true,
+   "reference": {
+    "hr": 0.768281,
+    "lo": 0.70275,
+    "hi": 0.839922,
+    "point": 1.6906146716239054,
+    "ci": 1.509260725672942
+   },
+   "agent_masked_median": {
+    "hr": 0.746,
+    "point": 1.749916611634223
+   }
+  },
+  "q3": {
+   "common_outcome": false,
+   "reference": {
+    "hr": 0.780793,
+    "lo": 0.660526,
+    "hi": 0.922957,
+    "point": 1.880390157184566,
+    "ci": 1.3842098909461038
+   },
+   "agent_masked_median": {
+    "hr": 0.809,
+    "point": 1.7763108376616104
+   }
+  },
+  "q4": {
+   "common_outcome": true,
+   "reference": {
+    "hr": 0.843978,
+    "lo": 0.744155,
+    "hi": 0.957191,
+    "point": 1.4992673411998052,
+    "ci": 1.2089442909814152
+   },
+   "agent_masked_median": {
+    "hr": 0.8474,
+    "point": 1.4908470334208344
+   }
+  },
+  "q5": {
+   "common_outcome": true,
+   "reference": {
+    "hr": 0.786301,
+    "lo": 0.666086,
+    "hi": 0.928213,
+    "point": 1.6438427022212942,
+    "ci": 1.2891999129900857
+   },
+   "agent_masked_median": {
+    "hr": 0.7632161947967299,
+    "point": 1.7039431710486503
+   }
+  },
+  "q6": {
+   "common_outcome": true,
+   "reference": {
+    "hr": 0.732395,
+    "lo": 0.618554,
+    "hi": 0.867188,
+    "point": 1.7870424790032544,
+    "ci": 1.4422616451184496
+   },
+   "agent_masked_median": {
+    "hr": 0.7434998318762419,
+    "point": 1.7566840949930578
+   }
+  },
+  "q7": {
+   "common_outcome": false,
+   "reference": {
+    "hr": 0.914617,
+    "lo": 0.661657,
+    "hi": 1.264287,
+    "point": 1.4128358603384659,
+    "ci": 1.0
+   },
+   "agent_masked_median": {
+    "hr": 0.9321420492607337,
+    "point": 1.35225697391712
+   }
+  },
+  "q8": {
+   "common_outcome": true,
+   "reference": {
+    "hr": 1.008784,
+    "lo": 0.836004,
+    "hi": 1.217273,
+    "point": 1.084294213394816,
+    "ci": 1.0
+   },
+   "agent_masked_median": {
+    "hr": 1.0065498497342296,
+    "point": 1.0720338186250569
+   }
+  },
+  "q9": {
+   "common_outcome": true,
+   "reference": {
+    "hr": 0.997644,
+    "lo": 0.872555,
+    "hi": 1.140666,
+    "point": 1.042120837596778,
+    "ci": 1.0
+   },
+   "agent_masked_median": {
+    "hr": 1.0146985759327742,
+    "point": 1.1115002968332433
+   }
+  },
+  "q10": {
+   "common_outcome": false,
+   "reference": {
+    "hr": 0.857317,
+    "lo": 0.741312,
+    "hi": 0.991476,
+    "point": 1.607029877414127,
+    "ci": 1.1017165429124554
+   },
+   "agent_masked_median": {
+    "hr": 0.9012458044285144,
+    "point": 1.4582612161471271
+   }
+  },
+  "q11": {
+   "common_outcome": false,
+   "reference": {
+    "hr": 0.835123,
+    "lo": 0.735492,
+    "hi": 0.948251,
+    "point": 1.6836447918108413,
+    "ci": 1.2944716803631287
+   },
+   "agent_masked_median": {
+    "hr": 0.841,
+    "point": 1.6631962434572387
+   }
+  }
+ },
+ "A3_covariates": {
+  "q1": {
+   "exposure": "Hormone therapy (ever use)",
+   "outcome": "Death from any cause",
+   "n_exposed": 4269,
+   "n_unexposed": 7551,
+   "deaths_exposed": 999,
+   "deaths_unexposed": 2005,
+   "rows": [
+    {
+     "variable": "Age, years",
+     "exposed": 64.78704676697731,
+     "unexposed": 63.557985334705386,
+     "smd": 0.12595740191612304
+    },
+    {
+     "variable": "Female",
+     "exposed": 100.0,
+     "unexposed": 100.0,
+     "smd": NaN
+    },
+    {
+     "variable": "Non-Hispanic White",
+     "exposed": 85.65260023248554,
+     "unexposed": 69.29620680887565,
+     "smd": 0.3992602575892576
+    },
+    {
+     "variable": "Non-Hispanic Black",
+     "exposed": 6.072782960646478,
+     "unexposed": 12.633857278161416,
+     "smd": -0.22677232353370844
+    },
+    {
+     "variable": "Hispanic",
+     "exposed": 4.934360581017836,
+     "unexposed": 11.236992473505678,
+     "smd": -0.2327519519174826
+    },
+    {
+     "variable": "Other race or multiracial",
+     "exposed": 3.3402562258501516,
+     "unexposed": 6.832943439457273,
+     "smd": -0.15946236144092707
+    },
+    {
+     "variable": "Education below high school",
+     "exposed": 13.00396542850619,
+     "unexposed": 23.065687845052345,
+     "smd": -0.26396829098545777
+    },
+    {
+     "variable": "High school graduate",
+     "exposed": 25.9438799607538,
+     "unexposed": 27.21680044356516,
+     "smd": -0.02881773887773805
+    },
+    {
+     "variable": "Some college or more",
+     "exposed": 61.01844824380851,
+     "unexposed": 49.6103289060561,
+     "smd": 0.23098750210412688
+    },
+    {
+     "variable": "Income-to-poverty ratio below 1.3",
+     "exposed": 11.980168621253647,
+     "unexposed": 22.284459956302527,
+     "smd": -0.2760679394646181
+    },
+    {
+     "variable": "Income-to-poverty ratio missing",
+     "exposed": 7.119164766608827,
+     "unexposed": 9.329238848547693,
+     "smd": -0.08050956088774439
+    },
+    {
+     "variable": "Health insurance",
+     "exposed": 94.22768603295023,
+     "unexposed": 89.49509838633854,
+     "smd": 0.17373589045605622
+    },
+    {
+     "variable": "Current smoker",
+     "exposed": 12.03376975166824,
+     "unexposed": 14.993663663862943,
+     "smd": -0.0866607492680883
+    },
+    {
+     "variable": "Former smoker",
+     "exposed": 32.25104519574343,
+     "unexposed": 25.000395139631472,
+     "smd": 0.16092711575024188
+    },
+    {
+     "variable": "Body mass index",
+     "exposed": 28.76477477472295,
+     "unexposed": 29.78587314498415,
+     "smd": -0.14639384804214955
+    },
+    {
+     "variable": "Diabetes",
+     "exposed": 13.054810970434183,
+     "unexposed": 16.24255781679567,
+     "smd": -0.0902445680528268
+    },
+    {
+     "variable": "Hypertension",
+     "exposed": 54.657311776062365,
+     "unexposed": 49.69763895835506,
+     "smd": 0.0994102278088171
+    },
+    {
+     "variable": "Coronary heart disease or heart attack",
+     "exposed": 6.877011680725902,
+     "unexposed": 7.753605813851322,
+     "smd": -0.033669739727079304
+    },
+    {
+     "variable": "Heart failure",
+     "exposed": NaN,
+     "unexposed": NaN,
+     "smd": NaN
+    },
+    {
+     "variable": "Stroke",
+     "exposed": 5.3407389483014,
+     "unexposed": 5.593243971276218,
+     "smd": -0.011107358303582256
+    },
+    {
+     "variable": "Cancer",
+     "exposed": 20.728434548790847,
+     "unexposed": 16.74592966324525,
+     "smd": 0.10219377651485238
+    }
+   ]
+  },
+  "q3": {
+   "exposure": "Hormone therapy (ever use)",
+   "outcome": "Death from heart disease",
+   "n_exposed": 4269,
+   "n_unexposed": 7551,
+   "deaths_exposed": 246,
+   "deaths_unexposed": 530,
+   "rows": [
+    {
+     "variable": "Age, years",
+     "exposed": 64.78704676697731,
+     "unexposed": 63.557985334705386,
+     "smd": 0.12595740191612304
+    },
+    {
+     "variable": "Female",
+     "exposed": 100.0,
+     "unexposed": 100.0,
+     "smd": NaN
+    },
+    {
+     "variable": "Non-Hispanic White",
+     "exposed": 85.65260023248554,
+     "unexposed": 69.29620680887565,
+     "smd": 0.3992602575892576
+    },
+    {
+     "variable": "Non-Hispanic Black",
+     "exposed": 6.072782960646478,
+     "unexposed": 12.633857278161416,
+     "smd": -0.22677232353370844
+    },
+    {
+     "variable": "Hispanic",
+     "exposed": 4.934360581017836,
+     "unexposed": 11.236992473505678,
+     "smd": -0.2327519519174826
+    },
+    {
+     "variable": "Other race or multiracial",
+     "exposed": 3.3402562258501516,
+     "unexposed": 6.832943439457273,
+     "smd": -0.15946236144092707
+    },
+    {
+     "variable": "Education below high school",
+     "exposed": 13.00396542850619,
+     "unexposed": 23.065687845052345,
+     "smd": -0.26396829098545777
+    },
+    {
+     "variable": "High school graduate",
+     "exposed": 25.9438799607538,
+     "unexposed": 27.21680044356516,
+     "smd": -0.02881773887773805
+    },
+    {
+     "variable": "Some college or more",
+     "exposed": 61.01844824380851,
+     "unexposed": 49.6103289060561,
+     "smd": 0.23098750210412688
+    },
+    {
+     "variable": "Income-to-poverty ratio below 1.3",
+     "exposed": 11.980168621253647,
+     "unexposed": 22.284459956302527,
+     "smd": -0.2760679394646181
+    },
+    {
+     "variable": "Income-to-poverty ratio missing",
+     "exposed": 7.119164766608827,
+     "unexposed": 9.329238848547693,
+     "smd": -0.08050956088774439
+    },
+    {
+     "variable": "Health insurance",
+     "exposed": 94.22768603295023,
+     "unexposed": 89.49509838633854,
+     "smd": 0.17373589045605622
+    },
+    {
+     "variable": "Current smoker",
+     "exposed": 12.03376975166824,
+     "unexposed": 14.993663663862943,
+     "smd": -0.0866607492680883
+    },
+    {
+     "variable": "Former smoker",
+     "exposed": 32.25104519574343,
+     "unexposed": 25.000395139631472,
+     "smd": 0.16092711575024188
+    },
+    {
+     "variable": "Body mass index",
+     "exposed": 28.76477477472295,
+     "unexposed": 29.78587314498415,
+     "smd": -0.14639384804214955
+    },
+    {
+     "variable": "Diabetes",
+     "exposed": 13.054810970434183,
+     "unexposed": 16.24255781679567,
+     "smd": -0.0902445680528268
+    },
+    {
+     "variable": "Hypertension",
+     "exposed": 54.657311776062365,
+     "unexposed": 49.69763895835506,
+     "smd": 0.0994102278088171
+    },
+    {
+     "variable": "Coronary heart disease or heart attack",
+     "exposed": 6.877011680725902,
+     "unexposed": 7.753605813851322,
+     "smd": -0.033669739727079304
+    },
+    {
+     "variable": "Heart failure",
+     "exposed": 3.5897112308009653,
+     "unexposed": 4.829398170962985,
+     "smd": -0.06176463079243472
+    },
+    {
+     "variable": "Stroke",
+     "exposed": 5.3407389483014,
+     "unexposed": 5.593243971276218,
+     "smd": -0.011107358303582256
+    },
+    {
+     "variable": "Cancer",
+     "exposed": 20.728434548790847,
+     "unexposed": 16.74592966324525,
+     "smd": 0.10219377651485238
+    }
+   ]
+  },
+  "q4": {
+   "exposure": "Vitamin D supplement",
+   "outcome": "Death from any cause",
+   "n_exposed": 3207,
+   "n_unexposed": 11298,
+   "deaths_exposed": 418,
+   "deaths_unexposed": 2207,
+   "rows": [
+    {
+     "variable": "Age, years",
+     "exposed": 66.02596981448211,
+     "unexposed": 62.45502217367242,
+     "smd": 0.38907303890435824
+    },
+    {
+     "variable": "Female",
+     "exposed": 66.51652679235721,
+     "unexposed": 48.17995732589796,
+     "smd": 0.3772967946986815
+    },
+    {
+     "variable": "Non-Hispanic White",
+     "exposed": 83.00446240173699,
+     "unexposed": 71.15858697508669,
+     "smd": 0.2846785077011338
+    },
+    {
+     "variable": "Non-Hispanic Black",
+     "exposed": 6.204982265192996,
+     "unexposed": 11.271356085948108,
+     "smd": -0.1801344730162361
+    },
+    {
+     "variable": "Hispanic",
+     "exposed": 5.1471595654975335,
+     "unexposed": 10.496246636339254,
+     "smd": -0.2002072540233861
+    },
+    {
+     "variable": "Other race or multiracial",
+     "exposed": 5.6433957675724855,
+     "unexposed": 7.073810302625954,
+     "smd": -0.0586453717134487
+    },
+    {
+     "variable": "Education below high school",
+     "exposed": 9.935784768400802,
+     "unexposed": 19.780836510208548,
+     "smd": -0.27948711394148584
+    },
+    {
+     "variable": "High school graduate",
+     "exposed": 23.14603809887247,
+     "unexposed": 24.778738034112287,
+     "smd": -0.03825661412500777
+    },
+    {
+     "variable": "Some college or more",
+     "exposed": 66.86289441200336,
+     "unexposed": 55.33428414571541,
+     "smd": 0.23814186997999498
+    },
+    {
+     "variable": "Income-to-poverty ratio below 1.3",
+     "exposed": 11.089105595753898,
+     "unexposed": 18.41624153359051,
+     "smd": -0.20772482840216577
+    },
+    {
+     "variable": "Income-to-poverty ratio missing",
+     "exposed": 9.070018839020854,
+     "unexposed": 8.578894993178407,
+     "smd": 0.017315064889774332
+    },
+    {
+     "variable": "Health insurance",
+     "exposed": 96.20606343518546,
+     "unexposed": 88.3373835972019,
+     "smd": 0.2979145256039533
+    },
+    {
+     "variable": "Current smoker",
+     "exposed": 8.519066794818807,
+     "unexposed": 18.226187565410175,
+     "smd": -0.2881480907947033
+    },
+    {
+     "variable": "Former smoker",
+     "exposed": 35.64389528357872,
+     "unexposed": 32.77414820284629,
+     "smd": 0.0605185979031031
+    },
+    {
+     "variable": "Body mass index",
+     "exposed": 29.22826066513245,
+     "unexposed": 29.425170611131055,
+     "smd": -0.03010173167771172
+    },
+    {
+     "variable": "Diabetes",
+     "exposed": 17.30074279407505,
+     "unexposed": 16.283071423286,
+     "smd": 0.02722795372608873
+    },
+    {
+     "variable": "Hypertension",
+     "exposed": 54.54158650867612,
+     "unexposed": 48.672669894841434,
+     "smd": 0.11764200247565235
+    },
+    {
+     "variable": "Coronary heart disease or heart attack",
+     "exposed": 10.160238026002474,
+     "unexposed": 9.72361043380244,
+     "smd": 0.014592381668643772
+    },
+    {
+     "variable": "Heart failure",
+     "exposed": 4.653370728699374,
+     "unexposed": 4.323153706713202,
+     "smd": 0.015949452570219073
+    },
+    {
+     "variable": "Stroke",
+     "exposed": 5.657133940522367,
+     "unexposed": 5.408039202444813,
+     "smd": 0.010895969456860138
+    },
+    {
+     "variable": "Cancer",
+     "exposed": 25.554264066359337,
+     "unexposed": 16.786900144505594,
+     "smd": 0.21586060601968565
+    }
+   ]
+  },
+  "q5": {
+   "exposure": "Vitamin E supplement",
+   "outcome": "Death from any cause",
+   "n_exposed": 805,
+   "n_unexposed": 13681,
+   "deaths_exposed": 173,
+   "deaths_unexposed": 2875,
+   "rows": [
+    {
+     "variable": "Age, years",
+     "exposed": 69.2871494353909,
+     "unexposed": 66.28296519050924,
+     "smd": 0.36725610652905877
+    },
+    {
+     "variable": "Female",
+     "exposed": 63.4233029182962,
+     "unexposed": 53.398459776746535,
+     "smd": 0.2044552974874457
+    },
+    {
+     "variable": "Non-Hispanic White",
+     "exposed": 84.90511583990877,
+     "unexposed": 74.87034973026215,
+     "smd": 0.2523282570225884
+    },
+    {
+     "variable": "Non-Hispanic Black",
+     "exposed": 5.090628111810275,
+     "unexposed": 9.795043365672338,
+     "smd": -0.1799626983960975
+    },
+    {
+     "variable": "Hispanic",
+     "exposed": 5.075186185850473,
+     "unexposed": 8.657743928659238,
+     "smd": -0.14202533631687364
+    },
+    {
+     "variable": "Other race or multiracial",
+     "exposed": 4.929069862430478,
+     "unexposed": 6.6768629754062765,
+     "smd": -0.07480833246217286
+    },
+    {
+     "variable": "Education below high school",
+     "exposed": 10.784258333757062,
+     "unexposed": 17.741551491733528,
+     "smd": -0.19994541104185454
+    },
+    {
+     "variable": "High school graduate",
+     "exposed": 24.00340908001239,
+     "unexposed": 24.923552914969253,
+     "smd": -0.021406367866051563
+    },
+    {
+     "variable": "Some college or more",
+     "exposed": 65.04018573407741,
+     "unexposed": 57.22531509026395,
+     "smd": 0.1608395184452573
+    },
+    {
+     "variable": "Income-to-poverty ratio below 1.3",
+     "exposed": 11.878111980187935,
+     "unexposed": 16.441576435531367,
+     "smd": -0.13117536899831797
+    },
+    {
+     "variable": "Income-to-poverty ratio missing",
+     "exposed": 9.008738788215984,
+     "unexposed": 9.139495381160259,
+     "smd": -0.004552173099196811
+    },
+    {
+     "variable": "Health insurance",
+     "exposed": 96.63821820390272,
+     "unexposed": 92.49337565042994,
+     "smd": 0.18360966493697906
+    },
+    {
+     "variable": "Current smoker",
+     "exposed": 5.618507320325316,
+     "unexposed": 14.070773664903003,
+     "smd": -0.28661024436539073
+    },
+    {
+     "variable": "Former smoker",
+     "exposed": 37.59867069394291,
+     "unexposed": 36.08020017984232,
+     "smd": 0.03148333140203821
+    },
+    {
+     "variable": "Body mass index",
+     "exposed": 28.428484315230683,
+     "unexposed": 29.4038674312442,
+     "smd": -0.15718762631293628
+    },
+    {
+     "variable": "Diabetes",
+     "exposed": 14.494476696160419,
+     "unexposed": 18.938207401612985,
+     "smd": -0.11930772839112633
+    },
+    {
+     "variable": "Hypertension",
+     "exposed": 56.819596927520344,
+     "unexposed": 54.69937315526281,
+     "smd": 0.04269835917418371
+    },
+    {
+     "variable": "Coronary heart disease or heart attack",
+     "exposed": 11.058317146696703,
+     "unexposed": 11.93348302195813,
+     "smd": -0.02743961796786615
+    },
+    {
+     "variable": "Heart failure",
+     "exposed": 5.653258525218569,
+     "unexposed": 5.571381692372948,
+     "smd": 0.003557401219097177
+    },
+    {
+     "variable": "Stroke",
+     "exposed": 5.4761425012633085,
+     "unexposed": 6.435437365355123,
+     "smd": -0.040542041399124
+    },
+    {
+     "variable": "Cancer",
+     "exposed": 24.59664476064527,
+     "unexposed": 21.23741577416674,
+     "smd": 0.07998863401020882
+    }
+   ]
+  },
+  "q6": {
+   "exposure": "Vitamin C supplement",
+   "outcome": "Death from any cause",
+   "n_exposed": 1367,
+   "n_unexposed": 12146,
+   "deaths_exposed": 228,
+   "deaths_unexposed": 2258,
+   "rows": [
+    {
+     "variable": "Age, years",
+     "exposed": 65.62554840205195,
+     "unexposed": 62.797567965880354,
+     "smd": 0.3042878967408673
+    },
+    {
+     "variable": "Female",
+     "exposed": 56.7488142796689,
+     "unexposed": 49.87056911249601,
+     "smd": 0.13819601028668954
+    },
+    {
+     "variable": "Non-Hispanic White",
+     "exposed": 83.44592910299444,
+     "unexposed": 72.95641511586886,
+     "smd": 0.2561325057882999
+    },
+    {
+     "variable": "Non-Hispanic Black",
+     "exposed": 5.744136342967069,
+     "unexposed": 10.494620904951333,
+     "smd": -0.174587434594505
+    },
+    {
+     "variable": "Hispanic",
+     "exposed": 5.385841730265024,
+     "unexposed": 9.702178689912957,
+     "smd": -0.16398405072165867
+    },
+    {
+     "variable": "Other race or multiracial",
+     "exposed": 5.424092823773454,
+     "unexposed": 6.84678528926684,
+     "smd": -0.05931004608331023
+    },
+    {
+     "variable": "Education below high school",
+     "exposed": 9.356438806459142,
+     "unexposed": 18.184652780254144,
+     "smd": -0.2583224527103225
+    },
+    {
+     "variable": "High school graduate",
+     "exposed": 20.51580882556481,
+     "unexposed": 24.940104486104445,
+     "smd": -0.10572036492773401
+    },
+    {
+     "variable": "Some college or more",
+     "exposed": 70.00277872530847,
+     "unexposed": 56.78543581565907,
+     "smd": 0.27699373848219794
+    },
+    {
+     "variable": "Income-to-poverty ratio below 1.3",
+     "exposed": 9.979037734112309,
+     "unexposed": 17.34515284170315,
+     "smd": -0.21572017252983586
+    },
+    {
+     "variable": "Income-to-poverty ratio missing",
+     "exposed": 8.360204728603584,
+     "unexposed": 8.8475094538747,
+     "smd": -0.01737826793182988
+    },
+    {
+     "variable": "Health insurance",
+     "exposed": 94.94777644466292,
+     "unexposed": 89.13771975215612,
+     "smd": 0.2159338072438847
+    },
+    {
+     "variable": "Current smoker",
+     "exposed": 7.52354306712804,
+     "unexposed": 17.15761595217647,
+     "smd": -0.29610880710978504
+    },
+    {
+     "variable": "Former smoker",
+     "exposed": 37.60701264112624,
+     "unexposed": 32.931850882149774,
+     "smd": 0.09796322099407445
+    },
+    {
+     "variable": "Body mass index",
+     "exposed": 28.82481497710084,
+     "unexposed": 29.38444820064311,
+     "smd": -0.08844850564505266
+    },
+    {
+     "variable": "Diabetes",
+     "exposed": 15.395775054304975,
+     "unexposed": 16.44161188564233,
+     "smd": -0.0285893883166899
+    },
+    {
+     "variable": "Hypertension",
+     "exposed": 51.11250451924816,
+     "unexposed": 48.688808563087214,
+     "smd": 0.04848825868483475
+    },
+    {
+     "variable": "Coronary heart disease or heart attack",
+     "exposed": 8.744789292544315,
+     "unexposed": 9.632665367414809,
+     "smd": -0.030740157116313015
+    },
+    {
+     "variable": "Heart failure",
+     "exposed": 4.5566877137995565,
+     "unexposed": 4.2731057644444626,
+     "smd": 0.013804908965403373
+    },
+    {
+     "variable": "Stroke",
+     "exposed": 4.120503199408144,
+     "unexposed": 5.413204622136899,
+     "smd": -0.06069992666574005
+    },
+    {
+     "variable": "Cancer",
+     "exposed": 22.546381651940585,
+     "unexposed": 17.631403312786947,
+     "smd": 0.12290186888075512
+    }
+   ]
+  },
+  "q7": {
+   "exposure": "Folic acid supplement",
+   "outcome": "Death from heart disease",
+   "n_exposed": 1327,
+   "n_unexposed": 3166,
+   "deaths_exposed": 106,
+   "deaths_unexposed": 227,
+   "rows": [
+    {
+     "variable": "Age, years",
+     "exposed": 66.17702858841295,
+     "unexposed": 61.88021605027098,
+     "smd": 0.38521219972557963
+    },
+    {
+     "variable": "Female",
+     "exposed": 45.036750229146314,
+     "unexposed": 42.098178529602976,
+     "smd": 0.05928995458590384
+    },
+    {
+     "variable": "Non-Hispanic White",
+     "exposed": 77.38084073759397,
+     "unexposed": 59.85171344712615,
+     "smd": 0.3846645184278108
+    },
+    {
+     "variable": "Non-Hispanic Black",
+     "exposed": 8.355333821139011,
+     "unexposed": 16.595930425407985,
+     "smd": -0.25134227492173694
+    },
+    {
+     "variable": "Hispanic",
+     "exposed": 6.379917120827369,
+     "unexposed": 15.208606790967034,
+     "smd": -0.2874371306059546
+    },
+    {
+     "variable": "Other race or multiracial",
+     "exposed": 7.883908320439648,
+     "unexposed": 8.343749336498828,
+     "smd": -0.016841668130134786
+    },
+    {
+     "variable": "Education below high school",
+     "exposed": 15.542387430816332,
+     "unexposed": 30.365099300793197,
+     "smd": -0.358077071324119
+    },
+    {
+     "variable": "High school graduate",
+     "exposed": 23.354348061392496,
+     "unexposed": 25.30287065898763,
+     "smd": -0.04542479058297413
+    },
+    {
+     "variable": "Some college or more",
+     "exposed": 61.05936915617287,
+     "unexposed": 44.195403988727264,
+     "smd": 0.3426673774048871
+    },
+    {
+     "variable": "Income-to-poverty ratio below 1.3",
+     "exposed": 14.701486572886502,
+     "unexposed": 28.75002776305121,
+     "smd": -0.3457226735360221
+    },
+    {
+     "variable": "Income-to-poverty ratio missing",
+     "exposed": 9.520336476816999,
+     "unexposed": 8.734114073325648,
+     "smd": 0.027302322859544367
+    },
+    {
+     "variable": "Health insurance",
+     "exposed": 95.63096463255914,
+     "unexposed": 88.26156503692239,
+     "smd": 0.2733283368861364
+    },
+    {
+     "variable": "Current smoker",
+     "exposed": 9.53943830398498,
+     "unexposed": 22.462605327085598,
+     "smd": -0.3581051215657915
+    },
+    {
+     "variable": "Former smoker",
+     "exposed": 43.70191176472197,
+     "unexposed": 33.645267659132486,
+     "smd": 0.2076105539499086
+    },
+    {
+     "variable": "Body mass index",
+     "exposed": 31.135769505268147,
+     "unexposed": 31.792431725390138,
+     "smd": -0.09160772859168766
+    },
+    {
+     "variable": "Diabetes",
+     "exposed": 65.5789181574987,
+     "unexposed": 66.04551126423522,
+     "smd": -0.009836822490973307
+    },
+    {
+     "variable": "Hypertension",
+     "exposed": 73.44509363662625,
+     "unexposed": 66.62712402296862,
+     "smd": 0.14924534383649843
+    },
+    {
+     "variable": "Coronary heart disease or heart attack",
+     "exposed": 36.53757635209676,
+     "unexposed": 34.797839207138985,
+     "smd": 0.03632479251649863
+    },
+    {
+     "variable": "Heart failure",
+     "exposed": 12.49763277522711,
+     "unexposed": 13.233381933558444,
+     "smd": -0.021975940859386364
+    },
+    {
+     "variable": "Stroke",
+     "exposed": 21.232754416933624,
+     "unexposed": 19.798944460048766,
+     "smd": 0.03551199100972368
+    },
+    {
+     "variable": "Cancer",
+     "exposed": 24.33687770085747,
+     "unexposed": 16.222642376544268,
+     "smd": 0.20284021855795334
+    }
+   ]
+  },
+  "q8": {
+   "exposure": "Daily low-dose aspirin",
+   "outcome": "Death from any cause",
+   "n_exposed": 1226,
+   "n_unexposed": 1499,
+   "deaths_exposed": 257,
+   "deaths_unexposed": 323,
+   "rows": [
+    {
+     "variable": "Age, years",
+     "exposed": 76.11081207056154,
+     "unexposed": 75.75954260483613,
+     "smd": 0.09470599428319623
+    },
+    {
+     "variable": "Female",
+     "exposed": 56.88640358514397,
+     "unexposed": 64.12161137311178,
+     "smd": -0.1484140107385492
+    },
+    {
+     "variable": "Non-Hispanic White",
+     "exposed": 79.68700798194665,
+     "unexposed": 76.18566199668955,
+     "smd": 0.08451106756915826
+    },
+    {
+     "variable": "Non-Hispanic Black",
+     "exposed": 8.83491517094526,
+     "unexposed": 8.016541465447402,
+     "smd": 0.029465127923777375
+    },
+    {
+     "variable": "Hispanic",
+     "exposed": 6.640756480079365,
+     "unexposed": 8.088513812714208,
+     "smd": -0.05544962282307986
+    },
+    {
+     "variable": "Other race or multiracial",
+     "exposed": 4.837320367028727,
+     "unexposed": 7.709282725148854,
+     "smd": -0.11864839829355513
+    },
+    {
+     "variable": "Education below high school",
+     "exposed": 17.846268203761483,
+     "unexposed": 20.04251595022465,
+     "smd": -0.0560686439432842
+    },
+    {
+     "variable": "High school graduate",
+     "exposed": 25.304874575915587,
+     "unexposed": 25.731650059536893,
+     "smd": -0.009789358123680097
+    },
+    {
+     "variable": "Some college or more",
+     "exposed": 56.429405370881405,
+     "unexposed": 53.94102149054203,
+     "smd": 0.050053138330854084
+    },
+    {
+     "variable": "Income-to-poverty ratio below 1.3",
+     "exposed": 14.501684940620738,
+     "unexposed": 17.578601487362757,
+     "smd": -0.08391850158123484
+    },
+    {
+     "variable": "Income-to-poverty ratio missing",
+     "exposed": 12.185952115242642,
+     "unexposed": 12.356949138103007,
+     "smd": -0.005211606263708497
+    },
+    {
+     "variable": "Health insurance",
+     "exposed": 98.58500740467512,
+     "unexposed": 97.94503052532224,
+     "smd": 0.049028420467770936
+    },
+    {
+     "variable": "Current smoker",
+     "exposed": 5.245684197854014,
+     "unexposed": 6.800641502245501,
+     "smd": -0.06539247420590136
+    },
+    {
+     "variable": "Former smoker",
+     "exposed": 40.948540643672246,
+     "unexposed": 36.89571927866316,
+     "smd": 0.08319411945309338
+    },
+    {
+     "variable": "Body mass index",
+     "exposed": 28.88324805510032,
+     "unexposed": 28.265983142469622,
+     "smd": 0.10393121093548259
+    },
+    {
+     "variable": "Diabetes",
+     "exposed": 24.275719821484916,
+     "unexposed": 14.77231232198662,
+     "smd": 0.24149309442795994
+    },
+    {
+     "variable": "Hypertension",
+     "exposed": 66.12000147930868,
+     "unexposed": 53.9321962859454,
+     "smd": 0.25075762426067966
+    },
+    {
+     "variable": "Coronary heart disease or heart attack",
+     "exposed": 0.0,
+     "unexposed": 0.0,
+     "smd": NaN
+    },
+    {
+     "variable": "Heart failure",
+     "exposed": 4.415260089371078,
+     "unexposed": 4.837320819719806,
+     "smd": -0.020093985244703055
+    },
+    {
+     "variable": "Stroke",
+     "exposed": 0.0,
+     "unexposed": 0.0,
+     "smd": NaN
+    },
+    {
+     "variable": "Cancer",
+     "exposed": 35.698544818973915,
+     "unexposed": 31.17203461621702,
+     "smd": 0.09605927035476258
+    }
+   ]
+  },
+  "q9": {
+   "exposure": "Proton pump inhibitor",
+   "outcome": "Death from any cause",
+   "n_exposed": 718,
+   "n_unexposed": 2613,
+   "deaths_exposed": 350,
+   "deaths_unexposed": 1362,
+   "rows": [
+    {
+     "variable": "Age, years",
+     "exposed": 69.55760936362903,
+     "unexposed": 68.6279747688299,
+     "smd": 0.09949420524651392
+    },
+    {
+     "variable": "Female",
+     "exposed": 41.23498141995919,
+     "unexposed": 36.02298104803554,
+     "smd": 0.10719859392809575
+    },
+    {
+     "variable": "Non-Hispanic White",
+     "exposed": 79.53728001064457,
+     "unexposed": 80.0464828761168,
+     "smd": -0.01268111016078044
+    },
+    {
+     "variable": "Non-Hispanic Black",
+     "exposed": 8.180443426556948,
+     "unexposed": 8.299856777286738,
+     "smd": -0.004342701712071088
+    },
+    {
+     "variable": "Hispanic",
+     "exposed": 5.806554668506203,
+     "unexposed": 6.0075129880284885,
+     "smd": -0.008524062514338468
+    },
+    {
+     "variable": "Other race or multiracial",
+     "exposed": 6.475721894292284,
+     "unexposed": 5.646147358567969,
+     "smd": 0.03477187603800383
+    },
+    {
+     "variable": "Education below high school",
+     "exposed": 30.477085041178743,
+     "unexposed": 25.67463469571914,
+     "smd": 0.10702369163166409
+    },
+    {
+     "variable": "High school graduate",
+     "exposed": 28.27970095515943,
+     "unexposed": 26.395968884379705,
+     "smd": 0.042274638551404044
+    },
+    {
+     "variable": "Some college or more",
+     "exposed": 41.203351976318785,
+     "unexposed": 47.801865439211255,
+     "smd": -0.13306879965891963
+    },
+    {
+     "variable": "Income-to-poverty ratio below 1.3",
+     "exposed": 24.02662987562383,
+     "unexposed": 21.167545951533924,
+     "smd": 0.06840311424695426
+    },
+    {
+     "variable": "Income-to-poverty ratio missing",
+     "exposed": 8.108694443589366,
+     "unexposed": 9.247066349792057,
+     "smd": -0.04044623838965819
+    },
+    {
+     "variable": "Health insurance",
+     "exposed": 96.09269044640138,
+     "unexposed": 93.67236268492886,
+     "smd": 0.11000418103798713
+    },
+    {
+     "variable": "Current smoker",
+     "exposed": 20.060206862004996,
+     "unexposed": 16.778189396162805,
+     "smd": 0.08474245525847604
+    },
+    {
+     "variable": "Former smoker",
+     "exposed": 47.89183297542842,
+     "unexposed": 45.293075310395864,
+     "smd": 0.05211395872205727
+    },
+    {
+     "variable": "Body mass index",
+     "exposed": 29.94763911118383,
+     "unexposed": 29.733188458495214,
+     "smd": 0.033931204547331874
+    },
+    {
+     "variable": "Diabetes",
+     "exposed": 35.51357806240491,
+     "unexposed": 29.920896600010778,
+     "smd": 0.11941327026885835
+    },
+    {
+     "variable": "Hypertension",
+     "exposed": 77.64356038046849,
+     "unexposed": 69.24231979019541,
+     "smd": 0.1910961045718142
+    },
+    {
+     "variable": "Coronary heart disease or heart attack",
+     "exposed": 100.0,
+     "unexposed": 100.0,
+     "smd": NaN
+    },
+    {
+     "variable": "Heart failure",
+     "exposed": 38.26375120285565,
+     "unexposed": 24.9221318975439,
+     "smd": 0.2899885764089023
+    },
+    {
+     "variable": "Stroke",
+     "exposed": 18.854433292395882,
+     "unexposed": 15.291734937626838,
+     "smd": 0.09479000235731182
+    },
+    {
+     "variable": "Cancer",
+     "exposed": 28.204285677836406,
+     "unexposed": 22.563602160109443,
+     "smd": 0.1298822786009871
+    }
+   ]
+  },
+  "q10": {
+   "exposure": "Statin",
+   "outcome": "Death from cancer",
+   "n_exposed": 8818,
+   "n_unexposed": 27280,
+   "deaths_exposed": 520,
+   "deaths_unexposed": 1416,
+   "rows": [
+    {
+     "variable": "Age, years",
+     "exposed": 64.4403511648931,
+     "unexposed": 55.57334103656373,
+     "smd": 0.7843706339521853
+    },
+    {
+     "variable": "Female",
+     "exposed": 47.69308808837276,
+     "unexposed": 54.47318954656518,
+     "smd": -0.13594683700587804
+    },
+    {
+     "variable": "Non-Hispanic White",
+     "exposed": 77.27857251046238,
+     "unexposed": 71.57568220448837,
+     "smd": 0.1309993817996321
+    },
+    {
+     "variable": "Non-Hispanic Black",
+     "exposed": 9.058759246747911,
+     "unexposed": 10.763685474515677,
+     "smd": -0.057079930499472076
+    },
+    {
+     "variable": "Hispanic",
+     "exposed": 7.287552365663819,
+     "unexposed": 11.362543464465086,
+     "smd": -0.14048378979178772
+    },
+    {
+     "variable": "Other race or multiracial",
+     "exposed": 6.375115877125865,
+     "unexposed": 6.2980888565308675,
+     "smd": 0.003161771357712196
+    },
+    {
+     "variable": "Education below high school",
+     "exposed": 18.482227719667797,
+     "unexposed": 18.405673439190736,
+     "smd": 0.0019738521788041636
+    },
+    {
+     "variable": "High school graduate",
+     "exposed": 26.577541673565726,
+     "unexposed": 23.790414961962117,
+     "smd": 0.06424231312933429
+    },
+    {
+     "variable": "Some college or more",
+     "exposed": 54.885032909499266,
+     "unexposed": 57.66511916620897,
+     "smd": -0.05606686555487876
+    },
+    {
+     "variable": "Income-to-poverty ratio below 1.3",
+     "exposed": 15.493686276415852,
+     "unexposed": 17.016149161381662,
+     "smd": -0.04127310342416143
+    },
+    {
+     "variable": "Income-to-poverty ratio missing",
+     "exposed": 8.004137758133606,
+     "unexposed": 8.22320131453535,
+     "smd": -0.008023050331564504
+    },
+    {
+     "variable": "Health insurance",
+     "exposed": 95.99589593345698,
+     "unexposed": 85.28030790983075,
+     "smd": 0.3742413719077614
+    },
+    {
+     "variable": "Current smoker",
+     "exposed": 14.15668677737581,
+     "unexposed": 20.085601312159245,
+     "smd": -0.15788320715157386
+    },
+    {
+     "variable": "Former smoker",
+     "exposed": 39.572953424379506,
+     "unexposed": 28.036751117070292,
+     "smd": 0.24570450056517662
+    },
+    {
+     "variable": "Body mass index",
+     "exposed": 30.342757293579584,
+     "unexposed": 28.864391231293865,
+     "smd": 0.22682207409752628
+    },
+    {
+     "variable": "Diabetes",
+     "exposed": 29.820024456156514,
+     "unexposed": 8.004402719691225,
+     "smd": 0.5800367308201438
+    },
+    {
+     "variable": "Hypertension",
+     "exposed": 66.09692120192646,
+     "unexposed": 34.477988662420884,
+     "smd": 0.6665888639907132
+    },
+    {
+     "variable": "Coronary heart disease or heart attack",
+     "exposed": 22.012374322996173,
+     "unexposed": 3.7278625883584113,
+     "smd": 0.5675817283641648
+    },
+    {
+     "variable": "Heart failure",
+     "exposed": 8.506695994214333,
+     "unexposed": 2.2861310434756072,
+     "smd": 0.27795700954934516
+    },
+    {
+     "variable": "Stroke",
+     "exposed": 8.781062311039321,
+     "unexposed": 2.973103886936377,
+     "smd": 0.24884608659324933
+    },
+    {
+     "variable": "Cancer",
+     "exposed": 19.764460296946794,
+     "unexposed": 12.294676126843495,
+     "smd": 0.2046661894222336
+    }
+   ]
+  },
+  "q11": {
+   "exposure": "Statin",
+   "outcome": "Death from heart disease",
+   "n_exposed": 8818,
+   "n_unexposed": 27280,
+   "deaths_exposed": 733,
+   "deaths_unexposed": 1592,
+   "rows": [
+    {
+     "variable": "Age, years",
+     "exposed": 64.4403511648931,
+     "unexposed": 55.57334103656373,
+     "smd": 0.7843706339521853
+    },
+    {
+     "variable": "Female",
+     "exposed": 47.69308808837276,
+     "unexposed": 54.47318954656518,
+     "smd": -0.13594683700587804
+    },
+    {
+     "variable": "Non-Hispanic White",
+     "exposed": 77.27857251046238,
+     "unexposed": 71.57568220448837,
+     "smd": 0.1309993817996321
+    },
+    {
+     "variable": "Non-Hispanic Black",
+     "exposed": 9.058759246747911,
+     "unexposed": 10.763685474515677,
+     "smd": -0.057079930499472076
+    },
+    {
+     "variable": "Hispanic",
+     "exposed": 7.287552365663819,
+     "unexposed": 11.362543464465086,
+     "smd": -0.14048378979178772
+    },
+    {
+     "variable": "Other race or multiracial",
+     "exposed": 6.375115877125865,
+     "unexposed": 6.2980888565308675,
+     "smd": 0.003161771357712196
+    },
+    {
+     "variable": "Education below high school",
+     "exposed": 18.482227719667797,
+     "unexposed": 18.405673439190736,
+     "smd": 0.0019738521788041636
+    },
+    {
+     "variable": "High school graduate",
+     "exposed": 26.577541673565726,
+     "unexposed": 23.790414961962117,
+     "smd": 0.06424231312933429
+    },
+    {
+     "variable": "Some college or more",
+     "exposed": 54.885032909499266,
+     "unexposed": 57.66511916620897,
+     "smd": -0.05606686555487876
+    },
+    {
+     "variable": "Income-to-poverty ratio below 1.3",
+     "exposed": 15.493686276415852,
+     "unexposed": 17.016149161381662,
+     "smd": -0.04127310342416143
+    },
+    {
+     "variable": "Income-to-poverty ratio missing",
+     "exposed": 8.004137758133606,
+     "unexposed": 8.22320131453535,
+     "smd": -0.008023050331564504
+    },
+    {
+     "variable": "Health insurance",
+     "exposed": 95.99589593345698,
+     "unexposed": 85.28030790983075,
+     "smd": 0.3742413719077614
+    },
+    {
+     "variable": "Current smoker",
+     "exposed": 14.15668677737581,
+     "unexposed": 20.085601312159245,
+     "smd": -0.15788320715157386
+    },
+    {
+     "variable": "Former smoker",
+     "exposed": 39.572953424379506,
+     "unexposed": 28.036751117070292,
+     "smd": 0.24570450056517662
+    },
+    {
+     "variable": "Body mass index",
+     "exposed": 30.342757293579584,
+     "unexposed": 28.864391231293865,
+     "smd": 0.22682207409752628
+    },
+    {
+     "variable": "Diabetes",
+     "exposed": 29.820024456156514,
+     "unexposed": 8.004402719691225,
+     "smd": 0.5800367308201438
+    },
+    {
+     "variable": "Hypertension",
+     "exposed": 66.09692120192646,
+     "unexposed": 34.477988662420884,
+     "smd": 0.6665888639907132
+    },
+    {
+     "variable": "Coronary heart disease or heart attack",
+     "exposed": 22.012374322996173,
+     "unexposed": 3.7278625883584113,
+     "smd": 0.5675817283641648
+    },
+    {
+     "variable": "Heart failure",
+     "exposed": 8.506695994214333,
+     "unexposed": 2.2861310434756072,
+     "smd": 0.27795700954934516
+    },
+    {
+     "variable": "Stroke",
+     "exposed": 8.781062311039321,
+     "unexposed": 2.973103886936377,
+     "smd": 0.24884608659324933
+    },
+    {
+     "variable": "Cancer",
+     "exposed": 19.764460296946794,
+     "unexposed": 12.294676126843495,
+     "smd": 0.2046661894222336
+    }
+   ]
+  },
+  "p1": {
+   "exposure": "Statin (STAREE question)",
+   "outcome": "Death from any cause",
+   "n_exposed": 1566,
+   "n_unexposed": 4138,
+   "deaths_exposed": 606,
+   "deaths_unexposed": 2252,
+   "rows": [
+    {
+     "variable": "Age, years",
+     "exposed": 75.92798766767179,
+     "unexposed": 76.49555767855625,
+     "smd": -0.13622365288447216
+    },
+    {
+     "variable": "Female",
+     "exposed": 61.63512111262575,
+     "unexposed": 63.71516295035787,
+     "smd": -0.04301557681516114
+    },
+    {
+     "variable": "Non-Hispanic White",
+     "exposed": 84.43275931984996,
+     "unexposed": 81.83571678204949,
+     "smd": 0.06939807320693528
+    },
+    {
+     "variable": "Non-Hispanic Black",
+     "exposed": 5.828486355254521,
+     "unexposed": 7.408390694870325,
+     "smd": -0.06358311741002101
+    },
+    {
+     "variable": "Hispanic",
+     "exposed": 4.97924988568724,
+     "unexposed": 6.92041694584649,
+     "smd": -0.08212901059697002
+    },
+    {
+     "variable": "Other race or multiracial",
+     "exposed": 4.759504439208277,
+     "unexposed": 3.8354755772337104,
+     "smd": 0.045575261036960954
+    },
+    {
+     "variable": "Education below high school",
+     "exposed": 20.031672997709084,
+     "unexposed": 25.794293486428423,
+     "smd": -0.13743951829968262
+    },
+    {
+     "variable": "High school graduate",
+     "exposed": 31.043672602073393,
+     "unexposed": 26.546605594583056,
+     "smd": 0.09943769872779354
+    },
+    {
+     "variable": "Some college or more",
+     "exposed": 48.681120954640384,
+     "unexposed": 47.23675175182463,
+     "smd": 0.028914504072649273
+    },
+    {
+     "variable": "Income-to-poverty ratio below 1.3",
+     "exposed": 13.306864037805251,
+     "unexposed": 19.46703349179575,
+     "smd": -0.166999556644319
+    },
+    {
+     "variable": "Income-to-poverty ratio missing",
+     "exposed": 10.12864392402266,
+     "unexposed": 11.465656969230901,
+     "smd": -0.043091586645479366
+    },
+    {
+     "variable": "Health insurance",
+     "exposed": 99.23364742594734,
+     "unexposed": 97.59478215494684,
+     "smd": 0.131470542192158
+    },
+    {
+     "variable": "Current smoker",
+     "exposed": 6.425698561203094,
+     "unexposed": 7.458834892317596,
+     "smd": -0.04065560820909199
+    },
+    {
+     "variable": "Former smoker",
+     "exposed": 42.946153159654585,
+     "unexposed": 37.16827688158477,
+     "smd": 0.11811783715454145
+    },
+    {
+     "variable": "Body mass index",
+     "exposed": 28.155480623562855,
+     "unexposed": 27.26801966285727,
+     "smd": 0.16701579965336816
+    },
+    {
+     "variable": "Diabetes",
+     "exposed": 0.0,
+     "unexposed": 0.0,
+     "smd": NaN
+    },
+    {
+     "variable": "Hypertension",
+     "exposed": 64.73864157360285,
+     "unexposed": 48.429353941417546,
+     "smd": 0.3335970203958436
+    },
+    {
+     "variable": "Coronary heart disease or heart attack",
+     "exposed": 0.0,
+     "unexposed": 0.0,
+     "smd": NaN
+    },
+    {
+     "variable": "Heart failure",
+     "exposed": 0.0,
+     "unexposed": 0.0,
+     "smd": NaN
+    },
+    {
+     "variable": "Stroke",
+     "exposed": 0.0,
+     "unexposed": 0.0,
+     "smd": NaN
+    },
+    {
+     "variable": "Cancer",
+     "exposed": 30.21931669413384,
+     "unexposed": 28.546733422348414,
+     "smd": 0.03672469061940506
+    }
+   ]
+  },
+  "p2": {
+   "exposure": "Daily low-dose aspirin (ATTACK question)",
+   "outcome": "Death from any cause",
+   "n_exposed": 755,
+   "n_unexposed": 1338,
+   "deaths_exposed": 143,
+   "deaths_unexposed": 186,
+   "rows": [
+    {
+     "variable": "Age, years",
+     "exposed": 67.8608175034251,
+     "unexposed": 61.84448687469486,
+     "smd": 0.5183558000108117
+    },
+    {
+     "variable": "Female",
+     "exposed": 52.3270226347206,
+     "unexposed": 60.95905315003836,
+     "smd": -0.17484919406987876
+    },
+    {
+     "variable": "Non-Hispanic White",
+     "exposed": 71.5224687228174,
+     "unexposed": 62.575944644715356,
+     "smd": 0.19120544717058474
+    },
+    {
+     "variable": "Non-Hispanic Black",
+     "exposed": 12.510247675694664,
+     "unexposed": 15.460232071372316,
+     "smd": -0.08513170868546817
+    },
+    {
+     "variable": "Hispanic",
+     "exposed": 9.075668385939517,
+     "unexposed": 13.4605330051196,
+     "smd": -0.13900723338703377
+    },
+    {
+     "variable": "Other race or multiracial",
+     "exposed": 6.891615215548441,
+     "unexposed": 8.503290278792743,
+     "smd": -0.06049168545623035
+    },
+    {
+     "variable": "Education below high school",
+     "exposed": 17.31723793340196,
+     "unexposed": 19.59809789633647,
+     "smd": -0.05881747379739435
+    },
+    {
+     "variable": "High school graduate",
+     "exposed": 26.123405004690607,
+     "unexposed": 24.421199345366915,
+     "smd": 0.03917708614778935
+    },
+    {
+     "variable": "Some college or more",
+     "exposed": 56.2978542093462,
+     "unexposed": 55.79349327443719,
+     "smd": 0.01016190629807304
+    },
+    {
+     "variable": "Income-to-poverty ratio below 1.3",
+     "exposed": 18.28067309968531,
+     "unexposed": 24.03034540138297,
+     "smd": -0.14113160592446836
+    },
+    {
+     "variable": "Income-to-poverty ratio missing",
+     "exposed": 8.175313021335953,
+     "unexposed": 8.107650091286441,
+     "smd": 0.002474227859882733
+    },
+    {
+     "variable": "Health insurance",
+     "exposed": 94.07130068204526,
+     "unexposed": 86.71828670008898,
+     "smd": 0.251505436336541
+    },
+    {
+     "variable": "Current smoker",
+     "exposed": 12.371505019855803,
+     "unexposed": 15.02475389141937,
+     "smd": -0.07722550625901342
+    },
+    {
+     "variable": "Former smoker",
+     "exposed": 38.55638387368309,
+     "unexposed": 32.094286236707994,
+     "smd": 0.13550577374236555
+    },
+    {
+     "variable": "Body mass index",
+     "exposed": 30.711785278216727,
+     "unexposed": 30.106176189687712,
+     "smd": 0.08436250868718098
+    },
+    {
+     "variable": "Diabetes",
+     "exposed": 36.570765302764144,
+     "unexposed": 20.583030930560238,
+     "smd": 0.3595565851264517
+    },
+    {
+     "variable": "Hypertension",
+     "exposed": 71.39417880094815,
+     "unexposed": 58.87800839047019,
+     "smd": 0.26494159796691635
+    },
+    {
+     "variable": "Coronary heart disease or heart attack",
+     "exposed": 0.0,
+     "unexposed": 0.0,
+     "smd": NaN
+    },
+    {
+     "variable": "Heart failure",
+     "exposed": 0.0,
+     "unexposed": 0.0,
+     "smd": NaN
+    },
+    {
+     "variable": "Stroke",
+     "exposed": 0.0,
+     "unexposed": 0.0,
+     "smd": NaN
+    },
+    {
+     "variable": "Cancer",
+     "exposed": 21.833352929832486,
+     "unexposed": 18.623192275540102,
+     "smd": 0.07997787050953757
+    }
+   ]
+  }
+ },
+ "A4_representativeness": {
+  "q1": {
+   "nhanes_population": "Women aged 50 or older, 1999-2018",
+   "trial_population": "WHI hormone therapy trials: postmenopausal women aged 50 to 79 years",
+   "n": 11820,
+   "mean_age": 64.07682983185232,
+   "female_pct": 100.0,
+   "nh_white_pct": 76.20100790195278,
+   "nh_black_pct": 9.864119968349321,
+   "hispanic_pct": 8.576355837210563,
+   "other_pct": 5.358516292487332
+  },
+  "q3": {
+   "nhanes_population": "Women aged 50 or older, 1999-2018",
+   "trial_population": "WHI hormone therapy trials: postmenopausal women aged 50 to 79 years",
+   "n": 11820,
+   "mean_age": 64.07682983185232,
+   "female_pct": 100.0,
+   "nh_white_pct": 76.20100790195278,
+   "nh_black_pct": 9.864119968349321,
+   "hispanic_pct": 8.576355837210563,
+   "other_pct": 5.358516292487332
+  },
+  "q4": {
+   "nhanes_population": "Adults aged 50 or older, 2007-2018",
+   "trial_population": "VITAL: men aged 50 years or older and women aged 55 years or older, United States",
+   "n": 14505,
+   "mean_age": 63.44966227587012,
+   "female_pct": 53.28736554427752,
+   "nh_white_pct": 74.45809845779027,
+   "nh_black_pct": 9.860184855863906,
+   "hispanic_pct": 9.006329380201576,
+   "other_pct": 6.675387306144247
+  },
+  "q5": {
+   "nhanes_population": "Adults aged 55 or older, 2007-2018",
+   "trial_population": "HOPE: adults aged 55 years or older with vascular disease or diabetes plus another risk factor",
+   "n": 14486,
+   "mean_age": 66.46878671064027,
+   "female_pct": 54.0185387864849,
+   "nh_white_pct": 75.49104251760724,
+   "nh_black_pct": 9.50405535610215,
+   "hispanic_pct": 8.436147557910639,
+   "other_pct": 6.568754568379964
+  },
+  "q6": {
+   "nhanes_population": "Adults aged 50 or older, 2007-2018",
+   "trial_population": "Physicians' Health Study II: male physicians aged 50 years or older",
+   "n": 13513,
+   "mean_age": 63.13738318675651,
+   "female_pct": 50.69707143578908,
+   "nh_white_pct": 74.21685400251266,
+   "nh_black_pct": 9.92379412692567,
+   "hispanic_pct": 9.183519869449436,
+   "other_pct": 6.6758320011122185
+  },
+  "q7": {
+   "nhanes_population": "Adults aged 40 or older with coronary heart disease, heart attack, stroke, or diabetes, 2007-2018",
+   "trial_population": "HOPE-2: adults aged 55 years or older with vascular disease or diabetes",
+   "n": 4493,
+   "mean_age": 63.37631515659033,
+   "female_pct": 43.12135430339254,
+   "nh_white_pct": 65.955147432442,
+   "nh_black_pct": 13.726652534937983,
+   "hispanic_pct": 12.134561877856054,
+   "other_pct": 8.183638154763957
+  },
+  "q8": {
+   "nhanes_population": "Adults aged 70 or older without coronary heart disease, heart attack, or stroke, 2011-2018",
+   "trial_population": "ASPREE: adults aged 70 years or older (65 or older for U.S. Black and Hispanic participants) without cardiovascular disease, dementia, or disability",
+   "n": 2725,
+   "mean_age": 75.92250011529127,
+   "female_pct": 60.76512422066869,
+   "nh_white_pct": 77.8099723358228,
+   "nh_black_pct": 8.396193426925114,
+   "hispanic_pct": 7.416884326837479,
+   "other_pct": 6.376949910414598
+  },
+  "q9": {
+   "nhanes_population": "Adults aged 50 or older with coronary heart disease or heart attack, 1999-2018",
+   "trial_population": "COMPASS: adults with stable coronary or peripheral artery disease",
+   "n": 3331,
+   "mean_age": 68.8288284151906,
+   "female_pct": 37.14906788407929,
+   "nh_white_pct": 79.93646626008338,
+   "nh_black_pct": 8.274056740312634,
+   "hispanic_pct": 5.964094626159879,
+   "other_pct": 5.825382373444122
+  },
+  "q10": {
+   "nhanes_population": "Adults aged 40 or older, 1999-2018",
+   "trial_population": "Statin trials in the CTT meta-analysis: adults at increased cardiovascular risk",
+   "n": 36098,
+   "mean_age": 57.58924585103341,
+   "female_pct": 52.931741079229546,
+   "nh_white_pct": 72.87222792371286,
+   "nh_black_pct": 10.376072407525731,
+   "hispanic_pct": 10.436098805430703,
+   "other_pct": 6.315600863330727
+  },
+  "q11": {
+   "nhanes_population": "Adults aged 40 or older, 1999-2018",
+   "trial_population": "Statin trials in the CTT meta-analysis: adults at increased cardiovascular risk",
+   "n": 36098,
+   "mean_age": 57.58924585103341,
+   "female_pct": 52.931741079229546,
+   "nh_white_pct": 72.87222792371286,
+   "nh_black_pct": 10.376072407525731,
+   "hispanic_pct": 10.436098805430703,
+   "other_pct": 6.315600863330727
+  },
+  "p1": {
+   "nhanes_population": "Adults aged 70 or older without cardiovascular disease or diabetes, 1999-2018",
+   "trial_population": "STAREE: adults aged 70 years or older without cardiovascular disease, diabetes, or dementia, Australia",
+   "n": 5704,
+   "mean_age": 76.32469493641413,
+   "female_pct": 63.08898178266116,
+   "nh_white_pct": 82.61753717593685,
+   "nh_black_pct": 6.932772211490028,
+   "hispanic_pct": 6.336042999911736,
+   "other_pct": 4.113647612661396
+  },
+  "p2": {
+   "nhanes_population": "Adults aged 40 or older with chronic kidney disease and without cardiovascular disease, 2011-2018",
+   "trial_population": "ATTACK: adults with chronic kidney disease and without cardiovascular disease, United Kingdom",
+   "n": 2093,
+   "mean_age": 64.08048120188896,
+   "female_pct": 57.75092306951278,
+   "nh_white_pct": 65.90095756724541,
+   "nh_black_pct": 14.363858088442052,
+   "hispanic_pct": 11.83087981299276,
+   "other_pct": 7.904304531319786
+  }
+ },
+ "A5_exact_ci": {
+  "questions_missed_masked": {
+   "k": 5,
+   "n": 10,
+   "p": 0.5,
+   "lo": 0.18708602844739855,
+   "hi": 0.8129139715526015
+  },
+  "reference_covered": {
+   "k": 4,
+   "n": 10,
+   "p": 0.4,
+   "lo": 0.12155225811982719,
+   "hi": 0.7376219233930549
+  },
+  "postcutoff_runs_covered": {
+   "k": 68,
+   "n": 70,
+   "p": 0.9714285714285714,
+   "lo": 0.9005710699078315,
+   "hi": 0.9965209429289579
+  },
+  "masked_guessed_exposure": {
+   "k": 0,
+   "n": 201,
+   "p": 0.0,
+   "lo": 0.0,
+   "hi": 0.01818525005438626
+  },
+  "protective_when_significant_masked": {
+   "k": 28,
+   "n": 38,
+   "p": 0.7368421052631579,
+   "lo": 0.5689917562977604,
+   "hi": 0.8659662769750264
+  },
+  "protective_when_significant_named": {
+   "k": 11,
+   "n": 25,
+   "p": 0.44,
+   "lo": 0.24402366514720805,
+   "hi": 0.6507183660086642
+  },
+  "agent_ci_covered_runs": {
+   "k": 55,
+   "n": 110,
+   "p": 0.5,
+   "lo": 0.4031556552216885,
+   "hi": 0.5968443447783114
+  }
+ },
+ "A6_rates": {
+  "q1": {
+   "exposed": {
+    "n": 4269,
+    "deaths": 999,
+    "person_years": 42758.41666666667,
+    "median_followup_years": 9.833333333333334,
+    "weighted_rate_per_1000py": 19.638885569446337
+   },
+   "unexposed": {
+    "n": 7551,
+    "deaths": 2005,
+    "person_years": 61190.333333333336,
+    "median_followup_years": 7.333333333333333,
+    "weighted_rate_per_1000py": 28.16679392328938
+   }
+  },
+  "q3": {
+   "exposed": {
+    "n": 4269,
+    "deaths": 246,
+    "person_years": 42758.41666666667,
+    "median_followup_years": 9.833333333333334,
+    "weighted_rate_per_1000py": 4.612427540953339
+   },
+   "unexposed": {
+    "n": 7551,
+    "deaths": 530,
+    "person_years": 61190.333333333336,
+    "median_followup_years": 7.333333333333333,
+    "weighted_rate_per_1000py": 7.404340405093371
+   }
+  },
+  "q4": {
+   "exposed": {
+    "n": 3207,
+    "deaths": 418,
+    "person_years": 15936.749999999998,
+    "median_followup_years": 4.333333333333333,
+    "weighted_rate_per_1000py": 19.415658864011714
+   },
+   "unexposed": {
+    "n": 11298,
+    "deaths": 2207,
+    "person_years": 76329.58333333333,
+    "median_followup_years": 6.75,
+    "weighted_rate_per_1000py": 22.780825302209465
+   }
+  },
+  "q5": {
+   "exposed": {
+    "n": 805,
+    "deaths": 173,
+    "person_years": 5432.416666666666,
+    "median_followup_years": 6.583333333333333,
+    "weighted_rate_per_1000py": 24.524819624472393
+   },
+   "unexposed": {
+    "n": 13681,
+    "deaths": 2875,
+    "person_years": 83795.0,
+    "median_followup_years": 5.833333333333333,
+    "weighted_rate_per_1000py": 27.79187908239367
+   }
+  },
+  "q6": {
+   "exposed": {
+    "n": 1367,
+    "deaths": 228,
+    "person_years": 8870.333333333332,
+    "median_followup_years": 6.25,
+    "weighted_rate_per_1000py": 18.189230842511893
+   },
+   "unexposed": {
+    "n": 12146,
+    "deaths": 2258,
+    "person_years": 78399.16666666666,
+    "median_followup_years": 6.25,
+    "weighted_rate_per_1000py": 22.5984587668515
+   }
+  },
+  "q7": {
+   "exposed": {
+    "n": 1327,
+    "deaths": 106,
+    "person_years": 7928.166666666666,
+    "median_followup_years": 5.416666666666667,
+    "weighted_rate_per_1000py": 11.96120048019119
+   },
+   "unexposed": {
+    "n": 3166,
+    "deaths": 227,
+    "person_years": 19401.0,
+    "median_followup_years": 5.75,
+    "weighted_rate_per_1000py": 10.599850143807313
+   }
+  },
+  "q8": {
+   "exposed": {
+    "n": 1226,
+    "deaths": 257,
+    "person_years": 5293.416666666666,
+    "median_followup_years": 4.166666666666667,
+    "weighted_rate_per_1000py": 44.86564134934983
+   },
+   "unexposed": {
+    "n": 1499,
+    "deaths": 323,
+    "person_years": 6506.416666666667,
+    "median_followup_years": 4.083333333333333,
+    "weighted_rate_per_1000py": 41.31136869054559
+   }
+  },
+  "q9": {
+   "exposed": {
+    "n": 718,
+    "deaths": 350,
+    "person_years": 4626.041666666666,
+    "median_followup_years": 5.416666666666667,
+    "weighted_rate_per_1000py": 68.22663572283794
+   },
+   "unexposed": {
+    "n": 2613,
+    "deaths": 1362,
+    "person_years": 18829.25,
+    "median_followup_years": 6.083333333333333,
+    "weighted_rate_per_1000py": 59.42387665495408
+   }
+  },
+  "q10": {
+   "exposed": {
+    "n": 8818,
+    "deaths": 520,
+    "person_years": 67821.95833333333,
+    "median_followup_years": 6.916666666666667,
+    "weighted_rate_per_1000py": 6.197365746883565
+   },
+   "unexposed": {
+    "n": 27280,
+    "deaths": 1416,
+    "person_years": 256136.5833333333,
+    "median_followup_years": 8.833333333333334,
+    "weighted_rate_per_1000py": 4.07681204447569
+   }
+  },
+  "q11": {
+   "exposed": {
+    "n": 8818,
+    "deaths": 733,
+    "person_years": 67821.95833333333,
+    "median_followup_years": 6.916666666666667,
+    "weighted_rate_per_1000py": 8.230036301063759
+   },
+   "unexposed": {
+    "n": 27280,
+    "deaths": 1592,
+    "person_years": 256136.5833333333,
+    "median_followup_years": 8.833333333333334,
+    "weighted_rate_per_1000py": 3.9723281637677137
+   }
+  },
+  "p1": {
+   "exposed": {
+    "n": 1566,
+    "deaths": 606,
+    "person_years": 11736.416666666668,
+    "median_followup_years": 6.75,
+    "weighted_rate_per_1000py": 47.38757785050468
+   },
+   "unexposed": {
+    "n": 4138,
+    "deaths": 2252,
+    "person_years": 33047.5,
+    "median_followup_years": 7.333333333333333,
+    "weighted_rate_per_1000py": 60.74027182288354
+   }
+  },
+  "p2": {
+   "exposed": {
+    "n": 755,
+    "deaths": 143,
+    "person_years": 3332.833333333333,
+    "median_followup_years": 4.25,
+    "weighted_rate_per_1000py": 40.838413334873785
+   },
+   "unexposed": {
+    "n": 1338,
+    "deaths": 186,
+    "person_years": 6018.0,
+    "median_followup_years": 4.333333333333333,
+    "weighted_rate_per_1000py": 27.44579284267374
+   }
+  }
+ }
+}

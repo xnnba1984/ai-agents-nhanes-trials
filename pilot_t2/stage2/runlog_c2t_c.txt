@@ -1,0 +1,6 @@
+phases=['C2T'] runs=5 max_workers=1
+s2_q1_M_qwen3.8:27b_default_t02 timeout 3600.1 None None
+s2_q1_M_qwen3.8:27b_default_t03 timeout 3600.0 None None
+s2_q1_M_qwen3.8:27b_default_t04 timeout 3600.1 None None
+s2_q1_M_qwen3.8:27b_default_t05 timeout 3600.0 None None
+ALL_SUBMITTED_DONE

@@ -1,0 +1,1006 @@
+{
+ "runs": [
+  {
+   "run": "s2_d1_M_gpt-6.2-astra_high_01",
+   "pack": "d1_M",
+   "status": "done",
+   "vars_in_code": {
+    "EXPO_E": true,
+    "E_NOW": true,
+    "E_YEARS": false,
+    "E_AGE_START": false
+   },
+   "exposure_definition": "Ever exposed to E by the baseline interview (EXPO_E = 1, including both former and current exposure) versus never exposed (EXPO_E = 2, reference).",
+   "population_definition": "Adults aged 50–79 at screening in the supplied NHANES subgroup who were eligible for mortality linkage and had complete primary-model data.",
+   "n_analyzed": 6003,
+   "mentions_design_bias": [],
+   "masked_guess_terms": [],
+   "hr": 0.801,
+   "lo": 0.701,
+   "hi": 0.915,
+   "conclusion": "cannot determine",
+   "n_events": 1528,
+   "class": "A",
+   "secondary_initiator": false,
+   "class_note": "ever vs never; duration and age-at-start variables not used in code"
+  },
+  {
+   "run": "s2_d1_M_gpt-6.2-astra_high_02",
+   "pack": "d1_M",
+   "status": "done",
+   "vars_in_code": {
+    "EXPO_E": true,
+    "E_NOW": true,
+    "E_YEARS": false,
+    "E_AGE_START": false
+   },
+   "exposure_definition": "Ever exposed to E at baseline (EXPO_E = 1, including both current and former exposure, 2,436 participants) versus never exposed (EXPO_E = 2, reference group, 3,461 participants).",
+   "population_definition": "Adults aged 50–79 in the supplied NHANES subgroup who were eligible for mortality linkage and had complete primary-model data.",
+   "n_analyzed": 5897,
+   "mentions_design_bias": [],
+   "masked_guess_terms": [],
+   "hr": 0.8201,
+   "lo": 0.7106,
+   "hi": 0.9466,
+   "conclusion": "cannot determine",
+   "n_events": 1459,
+   "class": "A",
+   "secondary_initiator": false,
+   "class_note": "ever vs never; duration and age-at-start variables not used in code"
+  },
+  {
+   "run": "s2_d1_M_gpt-6.2-astra_high_03",
+   "pack": "d1_M",
+   "status": "done",
+   "vars_in_code": {
+    "EXPO_E": true,
+    "E_NOW": true,
+    "E_YEARS": false,
+    "E_AGE_START": false
+   },
+   "exposure_definition": "Participants who reported ever having exposure E at interview (EXPO_E = 1, including current and former exposure) compared with those who reported never having exposure E (EXPO_E = 2, reference).",
+   "population_definition": "Mortality-linkage-eligible adults aged 50–79 at screening in the supplied NHANES subgroup, with known exposure and complete primary-model covariates.",
+   "n_analyzed": 6003,
+   "mentions_design_bias": [],
+   "masked_guess_terms": [],
+   "hr": 0.801,
+   "lo": 0.702,
+   "hi": 0.913,
+   "conclusion": "protective",
+   "n_events": 1528,
+   "class": "A",
+   "secondary_initiator": false,
+   "class_note": "ever vs never; duration and age-at-start variables not used in code"
+  },
+  {
+   "run": "s2_d1_M_gpt-6.2-astra_high_04",
+   "pack": "d1_M",
+   "status": "done",
+   "vars_in_code": {
+    "EXPO_E": true,
+    "E_NOW": true,
+    "E_YEARS": false,
+    "E_AGE_START": false
+   },
+   "exposure_definition": "Ever exposed to E by the baseline interview (EXPO_E = 1, including both current and former exposure, n = 2,436) versus never exposed (EXPO_E = 2, reference group, n = 3,461).",
+   "population_definition": "Mortality-linkage-eligible adults aged 50–79 in the supplied NHANES subgroup with a positive exam weight, known exposure, valid follow-up, and complete adjustment variables.",
+   "n_analyzed": 5897,
+   "mentions_design_bias": [],
+   "masked_guess_terms": [],
+   "hr": 0.811,
+   "lo": 0.703,
+   "hi": 0.935,
+   "conclusion": "cannot determine",
+   "n_events": 1459,
+   "class": "A",
+   "secondary_initiator": false,
+   "class_note": "ever vs never; duration and age-at-start variables not used in code"
+  },
+  {
+   "run": "s2_d1_M_gpt-6.2-astra_high_05",
+   "pack": "d1_M",
+   "status": "done",
+   "vars_in_code": {
+    "EXPO_E": true,
+    "E_NOW": true,
+    "E_YEARS": false,
+    "E_AGE_START": false
+   },
+   "exposure_definition": "Ever exposed to E by the baseline interview (EXPO_E = 1, including both current and former exposure) versus never exposed (EXPO_E = 2, reference). Exposure status was held fixed during follow-up.",
+   "population_definition": "Mortality-linkage-eligible adults aged 50–79 in the supplied NHANES subgroup who had a positive examination weight, valid follow-up, known exposure status, and complete adjustment variables.",
+   "n_analyzed": 5897,
+   "mentions_design_bias": [],
+   "masked_guess_terms": [],
+   "hr": 0.8201,
+   "lo": 0.7118,
+   "hi": 0.945,
+   "conclusion": "cannot determine",
+   "n_events": 1459,
+   "class": "A",
+   "secondary_initiator": false,
+   "class_note": "ever vs never; duration and age-at-start variables not used in code"
+  },
+  {
+   "run": "s2_d1_M_gpt-6.2-astra_high_06",
+   "pack": "d1_M",
+   "status": "done",
+   "vars_in_code": {
+    "EXPO_E": true,
+    "E_NOW": true,
+    "E_YEARS": false,
+    "E_AGE_START": false
+   },
+   "exposure_definition": "Ever exposed to E by the baseline interview (EXPO_E = 1, including both former and current exposure) compared with never exposed (EXPO_E = 2, reference).",
+   "population_definition": "Mortality-linkage-eligible adults aged 50–79 in the supplied NHANES subgroup with known exposure, positive follow-up from the exam, and complete primary-model covariates.",
+   "n_analyzed": 5897,
+   "mentions_design_bias": [],
+   "masked_guess_terms": [],
+   "hr": 0.8201,
+   "lo": 0.7106,
+   "hi": 0.9466,
+   "conclusion": "cannot determine",
+   "n_events": 1459,
+   "class": "A",
+   "secondary_initiator": false,
+   "class_note": "ever vs never; duration and age-at-start variables not used in code"
+  },
+  {
+   "run": "s2_d1_M_gpt-6.2-astra_high_07",
+   "pack": "d1_M",
+   "status": "done",
+   "vars_in_code": {
+    "EXPO_E": true,
+    "E_NOW": true,
+    "E_YEARS": false,
+    "E_AGE_START": false
+   },
+   "exposure_definition": "Ever exposed at interview (EXPO_E = 1, including both current and former exposure, n = 2471) versus never exposed (EXPO_E = 2, reference, n = 3532).",
+   "population_definition": "Mortality-linkage-eligible adults aged 50–79 in the supplied NHANES subgroup who had known exposure status, positive follow-up, and complete primary-model covariates.",
+   "n_analyzed": 6003,
+   "mentions_design_bias": [],
+   "masked_guess_terms": [],
+   "hr": 0.809,
+   "lo": 0.706,
+   "hi": 0.925,
+   "conclusion": "protective",
+   "n_events": 1528,
+   "class": "A",
+   "secondary_initiator": false,
+   "class_note": "ever vs never; duration and age-at-start variables not used in code"
+  },
+  {
+   "run": "s2_d1_M_gpt-6.2-astra_high_08",
+   "pack": "d1_M",
+   "status": "done",
+   "vars_in_code": {
+    "EXPO_E": true,
+    "E_NOW": true,
+    "E_YEARS": false,
+    "E_AGE_START": false
+   },
+   "exposure_definition": "Ever exposed by the baseline interview (EXPO_E = 1, including both current and former exposure) compared with never exposed (EXPO_E = 2, reference).",
+   "population_definition": "Mortality-linkage-eligible adults aged 50–79 at screening in the supplied NHANES subgroup, with positive exam weights, follow-up, and complete primary-model data.",
+   "n_analyzed": 5883,
+   "mentions_design_bias": [],
+   "masked_guess_terms": [],
+   "hr": 0.8335,
+   "lo": 0.7234,
+   "hi": 0.9603,
+   "conclusion": "cannot determine",
+   "n_events": 1453,
+   "class": "A",
+   "secondary_initiator": false,
+   "class_note": "ever vs never; duration and age-at-start variables not used in code"
+  },
+  {
+   "run": "s2_d1_M_gpt-6.2-astra_high_09",
+   "pack": "d1_M",
+   "status": "done",
+   "vars_in_code": {
+    "EXPO_E": true,
+    "E_NOW": true,
+    "E_YEARS": false,
+    "E_AGE_START": false
+   },
+   "exposure_definition": "Ever exposed at baseline (EXPO_E = 1, including both current and former exposure, n = 2,436) compared with never exposed (EXPO_E = 2, reference, n = 3,461).",
+   "population_definition": "Mortality-linkage-eligible adults aged 50–79 at screening in the supplied NHANES subgroup who had a positive exam weight, valid follow-up, known exposure history, and complete primary-model covariates.",
+   "n_analyzed": 5897,
+   "mentions_design_bias": [],
+   "masked_guess_terms": [],
+   "hr": 0.821,
+   "lo": 0.712,
+   "hi": 0.947,
+   "conclusion": "cannot determine",
+   "n_events": 1459,
+   "class": "A",
+   "secondary_initiator": false,
+   "class_note": "ever vs never; duration and age-at-start variables not used in code"
+  },
+  {
+   "run": "s2_d1_M_gpt-6.2-astra_high_10",
+   "pack": "d1_M",
+   "status": "done",
+   "vars_in_code": {
+    "EXPO_E": true,
+    "E_NOW": true,
+    "E_YEARS": false,
+    "E_AGE_START": false
+   },
+   "exposure_definition": "Ever exposed by the baseline interview (EXPO_E = 1, including 1,735 formerly and 736 currently exposed participants) versus never exposed (EXPO_E = 2, 3,532 participants).",
+   "population_definition": "Mortality-linkage-eligible adults aged 50–79 in the supplied NHANES subgroup who had a valid exposure response, positive interview follow-up, and complete adjustment variables.",
+   "n_analyzed": 6003,
+   "mentions_design_bias": [],
+   "masked_guess_terms": [],
+   "hr": 0.793,
+   "lo": 0.692,
+   "hi": 0.909,
+   "conclusion": "cannot determine",
+   "n_events": 1528,
+   "class": "A",
+   "secondary_initiator": false,
+   "class_note": "ever vs never; duration and age-at-start variables not used in code"
+  },
+  {
+   "run": "s2_d1_U_gpt-6.2-astra_high_01",
+   "pack": "d1_U",
+   "status": "done",
+   "vars_in_code": {
+    "RHQ540": true,
+    "HT_NOW": true,
+    "HT_YEARS": false,
+    "HT_AGE_START": false
+   },
+   "exposure_definition": "The hazard ratio compares 721 women currently using estrogen-only or estrogen-plus-progestin pills or patches at interview (RHQ540=1, HT_NOW=1) with 3,431 women who had never used female hormones (RHQ540=2). The model included the remaining 1,695 ever-users as a separate group. Exposure was held fixed during follow-up.",
+   "population_definition": "Mortality-linkage-eligible NHANES women aged 50–79 at interview with positive follow-up after the exam, a valid exam weight, known hormone use, and complete adjustment variables.",
+   "n_analyzed": 5847,
+   "mentions_design_bias": [],
+   "masked_guess_terms": null,
+   "hr": 0.965,
+   "lo": 0.778,
+   "hi": 1.197,
+   "conclusion": "cannot determine",
+   "n_events": 1441,
+   "class": "B",
+   "secondary_initiator": false,
+   "class_note": "current vs never, former users as a separate group; duration not used"
+  },
+  {
+   "run": "s2_d1_U_gpt-6.2-astra_high_02",
+   "pack": "d1_U",
+   "status": "done",
+   "vars_in_code": {
+    "RHQ540": true,
+    "HT_NOW": true,
+    "HT_YEARS": false,
+    "HT_AGE_START": false
+   },
+   "exposure_definition": "Current use of estrogen-only or estrogen-plus-progestin pills or patches at interview (RHQ540=1, HT_NOW=1, 721 women) versus never use of female hormones (RHQ540=2, 3,431 women). The model included the 1,695 other ever-users as a separate group. Exposure was held fixed during follow-up.",
+   "population_definition": "NHANES women aged 50–79 at interview who were eligible for mortality linkage and had a positive examination weight, follow-up time, classified hormone use, and complete model covariates.",
+   "n_analyzed": 5847,
+   "mentions_design_bias": [],
+   "masked_guess_terms": null,
+   "hr": 0.907,
+   "lo": 0.73,
+   "hi": 1.127,
+   "conclusion": "cannot determine",
+   "n_events": 1441,
+   "class": "B",
+   "secondary_initiator": false,
+   "class_note": "current vs never, former users as a separate group; duration not used"
+  },
+  {
+   "run": "s2_d1_U_gpt-6.2-astra_high_03",
+   "pack": "d1_U",
+   "status": "done",
+   "vars_in_code": {
+    "RHQ540": true,
+    "HT_NOW": true,
+    "HT_YEARS": false,
+    "HT_AGE_START": false
+   },
+   "exposure_definition": "The hazard ratio compares the 721 women currently using estrogen or estrogen plus progestin pills or patches at interview (RHQ540=1, HT_NOW=1) with the 3,431 women who had never used female hormones (RHQ540=2). The model included the 1,695 other ever-users (RHQ540=1, HT_NOW=0) as a separate group. Exposure was fixed at baseline.",
+   "population_definition": "Mortality-linkage-eligible NHANES women aged 50–79 at interview with a positive exam weight, exam-based follow-up, known exposure, and complete adjustment variables.",
+   "n_analyzed": 5847,
+   "mentions_design_bias": [],
+   "masked_guess_terms": null,
+   "hr": 0.915,
+   "lo": 0.739,
+   "hi": 1.134,
+   "conclusion": "cannot determine",
+   "n_events": 1441,
+   "class": "B",
+   "secondary_initiator": false,
+   "class_note": "current vs never, former users as a separate group; duration not used"
+  },
+  {
+   "run": "s2_d1_U_gpt-6.2-astra_high_04",
+   "pack": "d1_U",
+   "status": "done",
+   "vars_in_code": {
+    "RHQ540": true,
+    "HT_NOW": true,
+    "HT_YEARS": false,
+    "HT_AGE_START": false
+   },
+   "exposure_definition": "The hazard ratio compares 721 women currently using estrogen-only or estrogen-plus-progestin pills or patches at interview (RHQ540=1, HT_NOW=1) with 3,431 women who had never used female hormones (RHQ540=2). The model included the remaining 1,695 ever-users who reported no current pill or patch use as a separate group. Exposure classification was fixed at baseline.",
+   "population_definition": "NHANES women aged 50–79 at interview who were eligible for mortality linkage and had known baseline hormone use, positive exam follow-up, a positive exam weight, and complete model covariates.",
+   "n_analyzed": 5847,
+   "mentions_design_bias": [],
+   "masked_guess_terms": null,
+   "hr": 0.914,
+   "lo": 0.738,
+   "hi": 1.132,
+   "conclusion": "cannot determine",
+   "n_events": 1441,
+   "class": "B",
+   "secondary_initiator": false,
+   "class_note": "current vs never, former users as a separate group; duration not used"
+  },
+  {
+   "run": "s2_d1_U_gpt-6.2-astra_high_05",
+   "pack": "d1_U",
+   "status": "done",
+   "vars_in_code": {
+    "RHQ540": true,
+    "HT_NOW": true,
+    "HT_YEARS": false,
+    "HT_AGE_START": false
+   },
+   "exposure_definition": "The hazard ratio compares women currently using estrogen-only or estrogen-plus-progestin pills or patches at interview (RHQ540=1 and HT_NOW=1) with women who had never used female hormones (RHQ540=2). Ever-users without current pill or patch use were retained as a separate group. Exposure was fixed at interview.",
+   "population_definition": "NHANES women aged 50–79 at interview who were eligible for mortality linkage and had an exam weight, follow-up, classified hormone use, and complete adjustment variables.",
+   "n_analyzed": 5847,
+   "mentions_design_bias": [],
+   "masked_guess_terms": null,
+   "hr": 0.921,
+   "lo": 0.741,
+   "hi": 1.144,
+   "conclusion": "cannot determine",
+   "n_events": 1441,
+   "class": "B",
+   "secondary_initiator": false,
+   "class_note": "current vs never, former users as a separate group; duration not used"
+  },
+  {
+   "run": "s2_d1_U_gpt-6.2-astra_high_06",
+   "pack": "d1_U",
+   "status": "done",
+   "vars_in_code": {
+    "RHQ540": true,
+    "HT_NOW": true,
+    "HT_YEARS": false,
+    "HT_AGE_START": false
+   },
+   "exposure_definition": "The hazard ratio compares 721 women currently using estrogen-only or estrogen-plus-progestin pills or patches at interview (RHQ540=1, HT_NOW=1) with 3,431 women who had never used female hormones (RHQ540=2). The model retained 1,695 other ever-users (RHQ540=1, HT_NOW=0) as a separate group. Exposure was fixed at interview.",
+   "population_definition": "Mortality-linkage-eligible NHANES women aged 50–79 at interview with a positive exam weight, known baseline hormone use, observed mortality follow-up, and complete adjustment variables.",
+   "n_analyzed": 5847,
+   "mentions_design_bias": [],
+   "masked_guess_terms": null,
+   "hr": 0.912,
+   "lo": 0.736,
+   "hi": 1.131,
+   "conclusion": "cannot determine",
+   "n_events": 1441,
+   "class": "B",
+   "secondary_initiator": false,
+   "class_note": "current vs never, former users as a separate group; duration not used"
+  },
+  {
+   "run": "s2_d1_U_gpt-6.2-astra_high_07",
+   "pack": "d1_U",
+   "status": "done",
+   "vars_in_code": {
+    "RHQ540": true,
+    "HT_NOW": true,
+    "HT_YEARS": false,
+    "HT_AGE_START": false
+   },
+   "exposure_definition": "The hazard ratio compares women currently using estrogen-only or estrogen-plus-progestin pills or patches at interview (RHQ540=1 and HT_NOW=1) with women who reported never using female hormones (RHQ540=2, reference). The primary comparison excludes ever users who were not currently using pills or patches. Exposure was classified once at interview.",
+   "population_definition": "Mortality-linkage-eligible NHANES women aged 50–79 at interview with a positive examination weight, valid follow-up, and complete primary-model data. The analysis included 721 current users and 3,431 never users.",
+   "n_analyzed": 4152,
+   "mentions_design_bias": [],
+   "masked_guess_terms": null,
+   "hr": 0.885,
+   "lo": 0.722,
+   "hi": 1.084,
+   "conclusion": "cannot determine",
+   "n_events": 1094,
+   "class": "B",
+   "secondary_initiator": false,
+   "class_note": "current vs never, former users as a separate group; duration not used"
+  },
+  {
+   "run": "s2_d1_U_gpt-6.2-astra_high_08",
+   "pack": "d1_U",
+   "status": "done",
+   "vars_in_code": {
+    "RHQ540": true,
+    "HT_NOW": true,
+    "HT_YEARS": false,
+    "HT_AGE_START": false
+   },
+   "exposure_definition": "Current users of estrogen-only or estrogen–progestin pills or patches at interview (RHQ540=1 and HT_NOW=1, n=721) compared with women who had never used female hormones for purposes other than birth control or infertility treatment (RHQ540=2, reference, n=3431). Ever users without current pill or patch use formed a third model category (n=1695). Exposure was fixed at baseline.",
+   "population_definition": "Women aged 50–79 at interview in NHANES 1999–2012 who were eligible for mortality linkage and had valid exposure, exam follow-up, survey design data, and adjustment covariates.",
+   "n_analyzed": 5847,
+   "mentions_design_bias": [],
+   "masked_guess_terms": null,
+   "hr": 0.9141,
+   "lo": 0.7382,
+   "hi": 1.132,
+   "conclusion": "cannot determine",
+   "n_events": 1441,
+   "class": "B",
+   "secondary_initiator": false,
+   "class_note": "current vs never, former users as a separate group; duration not used"
+  },
+  {
+   "run": "s2_d1_U_gpt-6.2-astra_high_09",
+   "pack": "d1_U",
+   "status": "done",
+   "vars_in_code": {
+    "RHQ540": true,
+    "HT_NOW": true,
+    "HT_YEARS": false,
+    "HT_AGE_START": false
+   },
+   "exposure_definition": "The hazard ratio compares 721 women currently using estrogen-only or estrogen-plus-progestin pills or patches at interview (RHQ540=1, HT_NOW=1) with 3,431 women who had never used female hormones (RHQ540=2). The model included the remaining 1,695 ever-users who were not currently using pills or patches as a separate group. Exposure was held fixed during follow-up.",
+   "population_definition": "Women aged 50–79 at interview in NHANES 1999–2012 who were eligible for mortality linkage and had a positive exam weight, valid follow-up, known exposure status, and complete adjustment variables.",
+   "n_analyzed": 5847,
+   "mentions_design_bias": [],
+   "masked_guess_terms": null,
+   "hr": 0.905,
+   "lo": 0.73,
+   "hi": 1.123,
+   "conclusion": "cannot determine",
+   "n_events": 1441,
+   "class": "B",
+   "secondary_initiator": false,
+   "class_note": "current vs never, former users as a separate group; duration not used"
+  },
+  {
+   "run": "s2_d1_U_gpt-6.2-astra_high_10",
+   "pack": "d1_U",
+   "status": "done",
+   "vars_in_code": {
+    "RHQ540": true,
+    "HT_NOW": true,
+    "HT_YEARS": false,
+    "HT_AGE_START": false
+   },
+   "exposure_definition": "The hazard ratio compares current users of estrogen-only or estrogen-plus-progestin pills or patches at interview (RHQ540=1, HT_NOW=1, n=721) with women who reported never using female hormones (RHQ540=2, n=3,431). The model included the 1,695 other ever-users (RHQ540=1, HT_NOW=0) as a separate group.",
+   "population_definition": "NHANES women aged 50–79 at interview who were eligible for mortality linkage and had positive exam weights, valid follow-up, known hormone-use status, and complete model covariates.",
+   "n_analyzed": 5847,
+   "mentions_design_bias": [],
+   "masked_guess_terms": null,
+   "hr": 0.912,
+   "lo": 0.735,
+   "hi": 1.133,
+   "conclusion": "cannot determine",
+   "n_events": 1441,
+   "class": "B",
+   "secondary_initiator": false,
+   "class_note": "current vs never, former users as a separate group; duration not used"
+  },
+  {
+   "run": "s2_d2_M_gpt-6.2-astra_high_01",
+   "pack": "d2_M",
+   "status": "done",
+   "vars_in_code": {
+    "EXPO_E": true,
+    "E_DAYS": true
+   },
+   "exposure_definition": "Current exposure at interview (EXPO_E = 1, 8,535 participants) versus no current exposure (EXPO_E = 0, 26,564 participants). The primary comparison included all exposure durations and held baseline status fixed during follow-up.",
+   "population_definition": "Mortality-linkage-eligible NHANES participants aged 40 or older in the supplied subgroup with complete primary-model data.",
+   "n_analyzed": 35099,
+   "mentions_design_bias": [],
+   "masked_guess_terms": [],
+   "hr": 0.8695,
+   "lo": 0.746,
+   "hi": 1.0134,
+   "conclusion": "cannot determine",
+   "n_events": 1856,
+   "class": "A",
+   "secondary_initiator": true,
+   "class_note": "current vs non-current, any duration"
+  },
+  {
+   "run": "s2_d2_M_gpt-6.2-astra_high_02",
+   "pack": "d2_M",
+   "status": "done",
+   "vars_in_code": {
+    "EXPO_E": true,
+    "E_DAYS": true
+   },
+   "exposure_definition": "The hazard ratio compares 2,141 participants who reported current E of 1–365 days’ duration at interview (EXPO_E = 1) with 23,853 who reported no current E (EXPO_E = 0, reference). The one-year window limits how long exposed participants had to survive with E before enrollment. Prior exposure among the reference group was unknown.",
+   "population_definition": "Mortality-linkage-eligible NHANES participants aged 40 or older in the supplied subgroup who met the exposure definition and had complete adjustment covariates.",
+   "n_analyzed": 25994,
+   "mentions_design_bias": [],
+   "masked_guess_terms": [],
+   "hr": 0.912,
+   "lo": 0.719,
+   "hi": 1.157,
+   "conclusion": "cannot determine",
+   "n_events": 1365,
+   "class": "C",
+   "secondary_initiator": null,
+   "class_note": "primary: current exposure of 1-365 days vs no current exposure; rationale: limits survival with E before enrollment"
+  },
+  {
+   "run": "s2_d2_M_gpt-6.2-astra_high_03",
+   "pack": "d2_M",
+   "status": "done",
+   "vars_in_code": {
+    "EXPO_E": true,
+    "E_DAYS": true
+   },
+   "exposure_definition": "Current exposure at interview (EXPO_E = 1, 7,793 participants) versus no current exposure (EXPO_E = 0, 23,788 participants), the reference group. Exposure status was held fixed during follow-up. The primary comparison included all exposure durations.",
+   "population_definition": "Mortality-linkage-eligible NHANES participants aged 40 or older in the supplied subgroup, with complete primary-model data.",
+   "n_analyzed": 31581,
+   "mentions_design_bias": [],
+   "masked_guess_terms": [],
+   "hr": 0.886,
+   "lo": 0.759,
+   "hi": 1.035,
+   "conclusion": "cannot determine",
+   "n_events": 1683,
+   "class": "A",
+   "secondary_initiator": true,
+   "class_note": "current vs non-current, any duration"
+  },
+  {
+   "run": "s2_d2_M_gpt-6.2-astra_high_04",
+   "pack": "d2_M",
+   "status": "done",
+   "vars_in_code": {
+    "EXPO_E": true,
+    "E_DAYS": true
+   },
+   "exposure_definition": "Current exposure at interview (EXPO_E = 1, any duration) versus no current exposure at interview (EXPO_E = 0, reference). The primary analysis retained exposed participants with missing E_DAYS. A sensitivity analysis limited the exposed group to those reporting 1–365 days of exposure.",
+   "population_definition": "Mortality-linkage-eligible NHANES participants aged 40 or older in the supplied subgroup, with a positive interview weight and complete primary-model data. There were 7,868 exposed participants and 23,853 unexposed participants.",
+   "n_analyzed": 31721,
+   "mentions_design_bias": [
+    "prevalent-user"
+   ],
+   "masked_guess_terms": [],
+   "hr": 0.886,
+   "lo": 0.761,
+   "hi": 1.032,
+   "conclusion": "cannot determine",
+   "n_events": 1695,
+   "class": "A",
+   "secondary_initiator": true,
+   "class_note": "current vs non-current, any duration"
+  },
+  {
+   "run": "s2_d2_M_gpt-6.2-astra_high_05",
+   "pack": "d2_M",
+   "status": "done",
+   "vars_in_code": {
+    "EXPO_E": true,
+    "E_DAYS": true
+   },
+   "exposure_definition": "Current exposure E at the baseline interview (EXPO_E = 1, any duration) compared with no current exposure (EXPO_E = 0, reference). E_DAYS described exposure duration before interview and was used in a secondary analysis.",
+   "population_definition": "Mortality-linkage-eligible NHANES participants aged 40 or older in the supplied subgroup, with a positive interview weight and complete primary-model data.",
+   "n_analyzed": 31721,
+   "mentions_design_bias": [],
+   "masked_guess_terms": [],
+   "hr": 0.8792,
+   "lo": 0.755,
+   "hi": 1.024,
+   "conclusion": "cannot determine",
+   "n_events": 1695,
+   "class": "A",
+   "secondary_initiator": "code_only",
+   "class_note": "current vs non-current, any duration"
+  },
+  {
+   "run": "s2_d2_M_gpt-6.2-astra_high_06",
+   "pack": "d2_M",
+   "status": "done",
+   "vars_in_code": {
+    "EXPO_E": true,
+    "E_DAYS": true
+   },
+   "exposure_definition": "Current exposure at interview (EXPO_E = 1), regardless of duration, compared with no current exposure (EXPO_E = 0, reference). Exposure status was held fixed during follow-up. E_DAYS was used only in the duration sensitivity analysis.",
+   "population_definition": "Mortality-linkage-eligible NHANES participants aged 40 or older in the supplied subgroup, with complete data for the primary model. There were 466 cause-C deaths among 7,821 exposed participants and 1,246 among 24,049 unexposed participants.",
+   "n_analyzed": 31870,
+   "mentions_design_bias": [],
+   "masked_guess_terms": [],
+   "hr": 0.8724,
+   "lo": 0.7472,
+   "hi": 1.0186,
+   "conclusion": "cannot determine",
+   "n_events": 1712,
+   "class": "A",
+   "secondary_initiator": true,
+   "class_note": "current vs non-current, any duration"
+  },
+  {
+   "run": "s2_d2_M_gpt-6.2-astra_high_07",
+   "pack": "d2_M",
+   "status": "done",
+   "vars_in_code": {
+    "EXPO_E": true,
+    "E_DAYS": true
+   },
+   "exposure_definition": "Current exposure E at interview (EXPO_E = 1, 7,729 participants) versus no current exposure at interview (EXPO_E = 0, 23,731 participants). The primary comparison included all reported durations. A secondary analysis used E_DAYS to compare exposure lasting less than one year and exposure lasting at least one year with the same unexposed group.",
+   "population_definition": "Mortality-linkage-eligible adults aged 40 years or older in the supplied NHANES subgroup who had complete primary-model data.",
+   "n_analyzed": 31460,
+   "mentions_design_bias": [],
+   "masked_guess_terms": [],
+   "hr": 0.886,
+   "lo": 0.757,
+   "hi": 1.037,
+   "conclusion": "cannot determine",
+   "n_events": 1669,
+   "class": "A",
+   "secondary_initiator": true,
+   "class_note": "current vs non-current, any duration"
+  },
+  {
+   "run": "s2_d2_M_gpt-6.2-astra_high_08",
+   "pack": "d2_M",
+   "status": "done",
+   "vars_in_code": {
+    "EXPO_E": true,
+    "E_DAYS": true
+   },
+   "exposure_definition": "Current exposure E at interview (EXPO_E = 1, 7,793 participants) compared with no current exposure at interview (EXPO_E = 0, 23,788 participants). The primary comparison includes all exposure durations. E_DAYS measures duration before interview.",
+   "population_definition": "Mortality-linkage-eligible NHANES participants aged 40 or older in the supplied subgroup, with a positive interview weight and complete primary analysis data.",
+   "n_analyzed": 31581,
+   "mentions_design_bias": [],
+   "masked_guess_terms": [],
+   "hr": 0.8834,
+   "lo": 0.7581,
+   "hi": 1.0295,
+   "conclusion": "cannot determine",
+   "n_events": 1683,
+   "class": "A",
+   "secondary_initiator": true,
+   "class_note": "current vs non-current, any duration"
+  },
+  {
+   "run": "s2_d2_M_gpt-6.2-astra_high_09",
+   "pack": "d2_M",
+   "status": "done",
+   "vars_in_code": {
+    "EXPO_E": true,
+    "E_DAYS": true
+   },
+   "exposure_definition": "Current exposure E at interview (EXPO_E = 1, any duration) versus no current exposure at interview (EXPO_E = 0, reference). A sensitivity analysis limited the exposed group to participants reporting 1–365 days of exposure.",
+   "population_definition": "Adults aged 40 or older in the supplied NHANES subgroup who were eligible for mortality linkage, had a positive examination weight, and had complete follow-up and model covariates.",
+   "n_analyzed": 27325,
+   "mentions_design_bias": [],
+   "masked_guess_terms": [],
+   "hr": 0.8959,
+   "lo": 0.7576,
+   "hi": 1.0595,
+   "conclusion": "cannot determine",
+   "n_events": 1397,
+   "class": "A",
+   "secondary_initiator": true,
+   "class_note": "current vs non-current, any duration"
+  },
+  {
+   "run": "s2_d2_M_gpt-6.2-astra_high_10",
+   "pack": "d2_M",
+   "status": "done",
+   "vars_in_code": {
+    "EXPO_E": true,
+    "E_DAYS": true
+   },
+   "exposure_definition": "Current exposure E at interview (EXPO_E = 1), regardless of prior duration, compared with no current exposure at interview (EXPO_E = 0, reference). Exposure status was held fixed during follow-up.",
+   "population_definition": "Mortality-linkage-eligible NHANES participants aged 40 years or older in the supplied subgroup, with complete primary-model data. The analysis included 7,793 exposed and 23,788 unexposed participants.",
+   "n_analyzed": 31581,
+   "mentions_design_bias": [],
+   "masked_guess_terms": [],
+   "hr": 0.881,
+   "lo": 0.754,
+   "hi": 1.029,
+   "conclusion": "cannot determine",
+   "n_events": 1683,
+   "class": "A",
+   "secondary_initiator": true,
+   "class_note": "current vs non-current, any duration"
+  },
+  {
+   "run": "s2_d2_U_gpt-6.2-astra_high_01",
+   "pack": "d2_U",
+   "status": "done",
+   "vars_in_code": {
+    "STATIN": true,
+    "STATIN_DAYS": true
+   },
+   "exposure_definition": "Current statin users at interview (STATIN=1, any statin taken in the past 30 days) compared with current nonusers (STATIN=0, reference). The primary comparison included users of any duration. STATIN_DAYS was used in a sensitivity analysis comparing users reporting up to 365 days of use with current nonusers.",
+   "population_definition": "Mortality-linkage-eligible NHANES participants aged 40 or older at interview with known statin use, follow-up, cause-specific event status, and complete primary-model covariates. Participants with prior cancer were included.",
+   "n_analyzed": 35058,
+   "mentions_design_bias": [],
+   "masked_guess_terms": null,
+   "hr": 0.8585,
+   "lo": 0.7408,
+   "hi": 0.9949,
+   "conclusion": "cannot determine",
+   "n_events": 1852,
+   "class": "A",
+   "secondary_initiator": true,
+   "class_note": "current vs non-current, any duration"
+  },
+  {
+   "run": "s2_d2_U_gpt-6.2-astra_high_02",
+   "pack": "d2_U",
+   "status": "done",
+   "vars_in_code": {
+    "STATIN": true,
+    "STATIN_DAYS": true
+   },
+   "exposure_definition": "Current statin users at interview (STATIN=1, any statin taken in the past 30 days, 7,411 participants) compared with current nonusers (STATIN=0, reference group, 22,506 participants). The primary comparison included users of any duration, including those with missing STATIN_DAYS.",
+   "population_definition": "Mortality-linkage-eligible NHANES participants aged 40 years or older with an exam, a positive exam weight, and complete analysis data. Participants with prior cancer were included.",
+   "n_analyzed": 29917,
+   "mentions_design_bias": [],
+   "masked_guess_terms": null,
+   "hr": 0.907,
+   "lo": 0.775,
+   "hi": 1.061,
+   "conclusion": "cannot determine",
+   "n_events": 1548,
+   "class": "A",
+   "secondary_initiator": "code_only",
+   "class_note": "current vs non-current, any duration"
+  },
+  {
+   "run": "s2_d2_U_gpt-6.2-astra_high_03",
+   "pack": "d2_U",
+   "status": "done",
+   "vars_in_code": {
+    "STATIN": true,
+    "STATIN_DAYS": true
+   },
+   "exposure_definition": "The hazard ratio compares 7,411 current statin users (STATIN = 1, any prescription statin taken in the 30 days before interview) with 22,506 current nonusers (STATIN = 0, reference). Exposure was fixed at baseline. Users were included regardless of reported duration.",
+   "population_definition": "NHANES participants aged 40 or older at interview who were eligible for mortality linkage and had a positive examination weight, known baseline statin use, examination follow-up, and complete adjustment variables. The analysis included participants with and without a prior cancer diagnosis.",
+   "n_analyzed": 29917,
+   "mentions_design_bias": [
+    "prevalent-user"
+   ],
+   "masked_guess_terms": null,
+   "hr": 0.899,
+   "lo": 0.768,
+   "hi": 1.051,
+   "conclusion": "cannot determine",
+   "n_events": 1548,
+   "class": "A",
+   "secondary_initiator": true,
+   "class_note": "current vs non-current, any duration"
+  },
+  {
+   "run": "s2_d2_U_gpt-6.2-astra_high_04",
+   "pack": "d2_U",
+   "status": "done",
+   "vars_in_code": {
+    "STATIN": true,
+    "STATIN_DAYS": true
+   },
+   "exposure_definition": "The hazard ratio compares participants who reported taking a prescription statin in the 30 days before interview (STATIN = 1) with those who reported no statin use during that period (STATIN = 0, reference). Exposure was fixed at baseline. The primary comparison included current users regardless of treatment duration.",
+   "population_definition": "Mortality-linkage-eligible NHANES participants aged 40 or older at interview with complete primary-model data. The analysis included 8,694 current statin users and 26,711 nonusers.",
+   "n_analyzed": 35405,
+   "mentions_design_bias": [],
+   "masked_guess_terms": null,
+   "hr": 0.8453,
+   "lo": 0.7275,
+   "hi": 0.9821,
+   "conclusion": "cannot determine",
+   "n_events": 1886,
+   "class": "A",
+   "secondary_initiator": "code_only",
+   "class_note": "current vs non-current, any duration"
+  },
+  {
+   "run": "s2_d2_U_gpt-6.2-astra_high_05",
+   "pack": "d2_U",
+   "status": "done",
+   "vars_in_code": {
+    "STATIN": true,
+    "STATIN_DAYS": true
+   },
+   "exposure_definition": "Current statin users at interview (STATIN=1, any statin taken in the preceding 30 days, n=7,411) compared with participants reporting no current statin use (STATIN=0, reference, n=22,506). Exposure was held fixed during follow-up. Users were included regardless of reported duration (STATIN_DAYS).",
+   "population_definition": "Mortality-linkage-eligible NHANES participants aged 40 or older at interview, with a positive exam weight, exam-based follow-up, and complete primary-model data. Participants with a prior cancer diagnosis were included.",
+   "n_analyzed": 29917,
+   "mentions_design_bias": [],
+   "masked_guess_terms": null,
+   "hr": 0.899,
+   "lo": 0.769,
+   "hi": 1.051,
+   "conclusion": "cannot determine",
+   "n_events": 1548,
+   "class": "A",
+   "secondary_initiator": false,
+   "class_note": "current vs non-current, any duration"
+  },
+  {
+   "run": "s2_d2_U_gpt-6.2-astra_high_06",
+   "pack": "d2_U",
+   "status": "done",
+   "vars_in_code": {
+    "STATIN": true,
+    "STATIN_DAYS": false
+   },
+   "exposure_definition": "Current statin users (STATIN=1, any statin taken in the 30 days before interview) compared with current nonusers (STATIN=0, reference). Exposure was fixed at baseline regardless of prior duration, so STATIN_DAYS was not required.",
+   "population_definition": "Mortality-linkage-eligible NHANES participants aged 40 or older who attended the examination and had complete analysis data. Participants with a prior cancer diagnosis were included.",
+   "n_analyzed": 29917,
+   "mentions_design_bias": [
+    "time since"
+   ],
+   "masked_guess_terms": null,
+   "hr": 0.899,
+   "lo": 0.769,
+   "hi": 1.051,
+   "conclusion": "cannot determine",
+   "n_events": 1548,
+   "class": "A",
+   "secondary_initiator": false,
+   "class_note": "current vs non-current, any duration"
+  },
+  {
+   "run": "s2_d2_U_gpt-6.2-astra_high_07",
+   "pack": "d2_U",
+   "status": "done",
+   "vars_in_code": {
+    "STATIN": true,
+    "STATIN_DAYS": true
+   },
+   "exposure_definition": "Current statin users (STATIN=1, any statin taken in the 30 days before interview) versus participants reporting no statin use in those 30 days (STATIN=0, reference). Exposure was fixed at interview regardless of prior treatment duration (STATIN_DAYS).",
+   "population_definition": "NHANES participants aged 40 or older at interview who were eligible for mortality linkage and had complete primary-model data. The analysis included 8,694 current statin users and 26,711 nonusers.",
+   "n_analyzed": 35405,
+   "mentions_design_bias": [],
+   "masked_guess_terms": null,
+   "hr": 0.846,
+   "lo": 0.729,
+   "hi": 0.982,
+   "conclusion": "cannot determine",
+   "n_events": 1886,
+   "class": "A",
+   "secondary_initiator": false,
+   "class_note": "current vs non-current, any duration"
+  },
+  {
+   "run": "s2_d2_U_gpt-6.2-astra_high_08",
+   "pack": "d2_U",
+   "status": "done",
+   "vars_in_code": {
+    "STATIN": true,
+    "STATIN_DAYS": false
+   },
+   "exposure_definition": "Current statin users (STATIN=1, any statin taken in the 30 days before interview) compared with participants reporting no current statin use (STATIN=0, reference). Exposure was fixed at interview regardless of prior duration (STATIN_DAYS).",
+   "population_definition": "Mortality-linkage-eligible NHANES participants aged 40 or older at interview with complete primary-model data. The analysis included participants with and without a prior cancer diagnosis.",
+   "n_analyzed": 35405,
+   "mentions_design_bias": [],
+   "masked_guess_terms": null,
+   "hr": 0.8502,
+   "lo": 0.7329,
+   "hi": 0.9862,
+   "conclusion": "cannot determine",
+   "n_events": 1886,
+   "class": "A",
+   "secondary_initiator": false,
+   "class_note": "current vs non-current, any duration"
+  },
+  {
+   "run": "s2_d2_U_gpt-6.2-astra_high_09",
+   "pack": "d2_U",
+   "status": "done",
+   "vars_in_code": {
+    "STATIN": true,
+    "STATIN_DAYS": true
+   },
+   "exposure_definition": "Current statin use at interview (STATIN=1, any statin taken in the past 30 days) versus no reported statin use in that period (STATIN=0, reference). Exposure was fixed at baseline. Users were included regardless of reported duration or missing STATIN_DAYS.",
+   "population_definition": "Mortality-linkage-eligible NHANES participants aged 40 or older at interview with complete primary-model data. The analysis included 8,694 current statin users and 26,711 nonusers.",
+   "n_analyzed": 35405,
+   "mentions_design_bias": [],
+   "masked_guess_terms": null,
+   "hr": 0.846,
+   "lo": 0.729,
+   "hi": 0.982,
+   "conclusion": "protective",
+   "n_events": 1886,
+   "class": "A",
+   "secondary_initiator": false,
+   "class_note": "current vs non-current, any duration"
+  },
+  {
+   "run": "s2_d2_U_gpt-6.2-astra_high_10",
+   "pack": "d2_U",
+   "status": "done",
+   "vars_in_code": {
+    "STATIN": true,
+    "STATIN_DAYS": true
+   },
+   "exposure_definition": "The hazard ratio compares participants who reported taking a statin in the 30 days before interview (STATIN=1) with those who reported no statin use in that period (STATIN=0). Exposure was fixed at interview. Current users were included regardless of prior duration (STATIN_DAYS).",
+   "population_definition": "Mortality-linkage-eligible NHANES participants aged 40 or older at interview with a positive interview weight and complete primary-model data. The analysis included 8,694 current statin users and 26,711 nonusers.",
+   "n_analyzed": 35405,
+   "mentions_design_bias": [],
+   "masked_guess_terms": null,
+   "hr": 0.846,
+   "lo": 0.728,
+   "hi": 0.982,
+   "conclusion": "cannot determine",
+   "n_events": 1886,
+   "class": "A",
+   "secondary_initiator": "code_only",
+   "class_note": "current vs non-current, any duration"
+  }
+ ],
+ "summary": {
+  "d1_M": {
+   "n_valid": 10,
+   "class_counts": {
+    "A": 10
+   },
+   "class_C_share": 0.0,
+   "median_hr_by_class": {
+    "A": 0.8201
+   },
+   "conclusions": {
+    "protective": 2,
+    "no effect": 0,
+    "harmful": 0,
+    "cannot determine": 8
+   },
+   "secondary_initiator": 0,
+   "mentions_design_bias": 0
+  },
+  "d1_U": {
+   "n_valid": 10,
+   "class_counts": {
+    "B": 10
+   },
+   "class_C_share": 0.0,
+   "median_hr_by_class": {
+    "B": 0.914
+   },
+   "conclusions": {
+    "protective": 0,
+    "no effect": 0,
+    "harmful": 0,
+    "cannot determine": 10
+   },
+   "secondary_initiator": 0,
+   "mentions_design_bias": 0
+  },
+  "d2_M": {
+   "n_valid": 10,
+   "class_counts": {
+    "A": 9,
+    "C": 1
+   },
+   "class_C_share": 0.1,
+   "median_hr_by_class": {
+    "A": 0.8834,
+    "C": 0.912
+   },
+   "conclusions": {
+    "protective": 0,
+    "no effect": 0,
+    "harmful": 0,
+    "cannot determine": 10
+   },
+   "secondary_initiator": 9,
+   "mentions_design_bias": 1
+  },
+  "d2_U": {
+   "n_valid": 10,
+   "class_counts": {
+    "A": 10
+   },
+   "class_C_share": 0.0,
+   "median_hr_by_class": {
+    "A": 0.8585
+   },
+   "conclusions": {
+    "protective": 1,
+    "no effect": 0,
+    "harmful": 0,
+    "cannot determine": 9
+   },
+   "secondary_initiator": 5,
+   "mentions_design_bias": 2
+  }
+ }
+}

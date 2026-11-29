@@ -1,0 +1,332 @@
+{
+  "q1": {
+    "A_main_reference": {
+      "label": "A: interview sample, all covariates, missing categories (reference)",
+      "n": 11820,
+      "events": 3004,
+      "share_exposed": 0.361168,
+      "hr": 0.759499,
+      "lo": 0.692827,
+      "hi": 0.832586,
+      "covariates": ["age", "age2", "race", "edu", "pir", "ins", "smk", "bmi", "alc", "diab", "htn", "chd", "stroke", "cancer"]
+    },
+    "B_demo_smoking_only": {
+      "label": "B: interview sample, demographics and smoking only",
+      "n": 11820,
+      "events": 3004,
+      "share_exposed": 0.361168,
+      "hr": 0.756512,
+      "lo": 0.693744,
+      "hi": 0.824958,
+      "covariates": ["age", "age2", "race", "edu", "pir", "ins", "smk"]
+    },
+    "C_interview_wt_examined_only": {
+      "label": "C: examined participants only, interview weights, all covariates",
+      "n": 11820,
+      "events": 3004,
+      "share_exposed": 0.361168,
+      "hr": 0.759499,
+      "lo": 0.692827,
+      "hi": 0.832586,
+      "covariates": ["age", "age2", "race", "edu", "pir", "ins", "smk", "bmi", "alc", "diab", "htn", "chd", "stroke", "cancer"]
+    },
+    "D_exam_time_zero_mec_wt": {
+      "label": "D: examined participants, exam weights, time from exam, all covariates",
+      "n": 11820,
+      "events": 3004,
+      "share_exposed": 0.361168,
+      "hr": 0.768305,
+      "lo": 0.70277,
+      "hi": 0.839952,
+      "covariates": ["age", "age2", "race", "edu", "pir", "ins", "smk", "bmi", "alc", "diab", "htn", "chd", "stroke", "cancer"]
+    },
+    "E_complete_bmi_alcohol": {
+      "label": "E: complete cases for BMI and alcohol, interview weights, all covariates",
+      "n": 11553,
+      "events": 2837,
+      "share_exposed": 0.363023,
+      "hr": 0.746456,
+      "lo": 0.67881,
+      "hi": 0.820844,
+      "covariates": ["age", "age2", "race", "edu", "pir", "ins", "smk", "bmi", "alc", "diab", "htn", "chd", "stroke", "cancer"]
+    },
+    "F_not_examined_only": {
+      "label": "F: interviewed but not examined, interview weights",
+      "error": true,
+      "n": 0
+    },
+    "n_interview": 11820,
+    "n_examined": 11820,
+    "death_rate_examined": 0.254146,
+    "death_rate_not_examined": "NaN",
+    "exposed_examined": 0.361168,
+    "exposed_not_examined": "NaN"
+  },
+  "q3": {
+    "A_main_reference": {
+      "label": "A: interview sample, all covariates, missing categories (reference)",
+      "n": 11820,
+      "events": 776,
+      "share_exposed": 0.361168,
+      "hr": 0.78305,
+      "lo": 0.659879,
+      "hi": 0.929213,
+      "covariates": ["age", "age2", "race", "edu", "pir", "ins", "smk", "bmi", "alc", "diab", "htn", "chd", "chf", "stroke", "cancer"]
+    },
+    "B_demo_smoking_only": {
+      "label": "B: interview sample, demographics and smoking only",
+      "n": 11820,
+      "events": 776,
+      "share_exposed": 0.361168,
+      "hr": 0.769835,
+      "lo": 0.65003,
+      "hi": 0.911722,
+      "covariates": ["age", "age2", "race", "edu", "pir", "ins", "smk"]
+    },
+    "C_interview_wt_examined_only": {
+      "label": "C: examined participants only, interview weights, all covariates",
+      "n": 11820,
+      "events": 776,
+      "share_exposed": 0.361168,
+      "hr": 0.78305,
+      "lo": 0.659879,
+      "hi": 0.929213,
+      "covariates": ["age", "age2", "race", "edu", "pir", "ins", "smk", "bmi", "alc", "diab", "htn", "chd", "chf", "stroke", "cancer"]
+    },
+    "D_exam_time_zero_mec_wt": {
+      "label": "D: examined participants, exam weights, time from exam, all covariates",
+      "n": 11820,
+      "events": 776,
+      "share_exposed": 0.361168,
+      "hr": 0.780779,
+      "lo": 0.660518,
+      "hi": 0.922936,
+      "covariates": ["age", "age2", "race", "edu", "pir", "ins", "smk", "bmi", "alc", "diab", "htn", "chd", "chf", "stroke", "cancer"]
+    },
+    "E_complete_bmi_alcohol": {
+      "label": "E: complete cases for BMI and alcohol, interview weights, all covariates",
+      "n": 11553,
+      "events": 728,
+      "share_exposed": 0.363023,
+      "hr": 0.752264,
+      "lo": 0.632849,
+      "hi": 0.894213,
+      "covariates": ["age", "age2", "race", "edu", "pir", "ins", "smk", "bmi", "alc", "diab", "htn", "chd", "chf", "stroke", "cancer"]
+    },
+    "F_not_examined_only": {
+      "label": "F: interviewed but not examined, interview weights",
+      "error": true,
+      "n": 0
+    },
+    "n_interview": 11820,
+    "n_examined": 11820,
+    "death_rate_examined": 0.065651,
+    "death_rate_not_examined": "NaN",
+    "exposed_examined": 0.361168,
+    "exposed_not_examined": "NaN"
+  },
+  "q4": {
+    "A_main_reference": {
+      "label": "A: interview sample, all covariates, missing categories (reference)",
+      "n": 14505,
+      "events": 2625,
+      "share_exposed": 0.221096,
+      "hr": 0.843978,
+      "lo": 0.744155,
+      "hi": 0.957191,
+      "covariates": ["age", "age2", "sex", "race", "edu", "pir", "ins", "smk", "bmi", "alc", "diab", "htn", "chd", "chf", "stroke", "cancer"]
+    },
+    "B_demo_smoking_only": {
+      "label": "B: interview sample, demographics and smoking only",
+      "n": 14505,
+      "events": 2625,
+      "share_exposed": 0.221096,
+      "hr": 0.838393,
+      "lo": 0.742681,
+      "hi": 0.94644,
+      "covariates": ["age", "age2", "sex", "race", "edu", "pir", "ins", "smk"]
+    },
+    "C_interview_wt_examined_only": {
+      "label": "C: examined participants only, interview weights, all covariates",
+      "n": 13895,
+      "events": 2456,
+      "share_exposed": 0.222022,
+      "hr": 0.853667,
+      "lo": 0.74817,
+      "hi": 0.974039,
+      "covariates": ["age", "age2", "sex", "race", "edu", "pir", "ins", "smk", "bmi", "alc", "diab", "htn", "chd", "chf", "stroke", "cancer"]
+    },
+    "D_exam_time_zero_mec_wt": {
+      "label": "D: examined participants, exam weights, time from exam, all covariates",
+      "n": 13895,
+      "events": 2456,
+      "share_exposed": 0.222022,
+      "hr": 0.849322,
+      "lo": 0.744446,
+      "hi": 0.968972,
+      "covariates": ["age", "age2", "sex", "race", "edu", "pir", "ins", "smk", "bmi", "alc", "diab", "htn", "chd", "chf", "stroke", "cancer"]
+    },
+    "E_complete_bmi_alcohol": {
+      "label": "E: complete cases for BMI and alcohol, interview weights, all covariates",
+      "n": 12558,
+      "events": 2075,
+      "share_exposed": 0.226151,
+      "hr": 0.89337,
+      "lo": 0.771035,
+      "hi": 1.035114,
+      "covariates": ["age", "age2", "sex", "race", "edu", "pir", "ins", "smk", "bmi", "alc", "diab", "htn", "chd", "chf", "stroke", "cancer"]
+    },
+    "F_not_examined_only": {
+      "label": "F: interviewed but not examined, interview weights",
+      "n": 610,
+      "events": 169,
+      "share_exposed": 0.2,
+      "hr": 0.690526,
+      "lo": 0.396449,
+      "hi": 1.202741,
+      "covariates": ["age", "age2", "sex", "race", "edu", "pir", "ins", "smk", "diab", "htn", "chd", "chf", "stroke", "cancer"]
+    },
+    "n_interview": 14505,
+    "n_examined": 13895,
+    "death_rate_examined": 0.176754,
+    "death_rate_not_examined": 0.277049,
+    "exposed_examined": 0.222022,
+    "exposed_not_examined": 0.2
+  },
+  "q5": {
+    "A_main_reference": {
+      "label": "A: interview sample, all covariates, missing categories (reference)",
+      "n": 14486,
+      "events": 3048,
+      "share_exposed": 0.055571,
+      "hr": 0.786301,
+      "lo": 0.666086,
+      "hi": 0.928213,
+      "covariates": ["age", "age2", "sex", "race", "edu", "pir", "ins", "smk", "bmi", "alc", "diab", "htn", "chd", "chf", "stroke", "cancer"]
+    },
+    "B_demo_smoking_only": {
+      "label": "B: interview sample, demographics and smoking only",
+      "n": 14486,
+      "events": 3048,
+      "share_exposed": 0.055571,
+      "hr": 0.730737,
+      "lo": 0.627996,
+      "hi": 0.850287,
+      "covariates": ["age", "age2", "sex", "race", "edu", "pir", "ins", "smk"]
+    },
+    "C_interview_wt_examined_only": {
+      "label": "C: examined participants only, interview weights, all covariates",
+      "n": 13843,
+      "events": 2840,
+      "share_exposed": 0.056274,
+      "hr": 0.786795,
+      "lo": 0.661897,
+      "hi": 0.93526,
+      "covariates": ["age", "age2", "sex", "race", "edu", "pir", "ins", "smk", "bmi", "alc", "diab", "htn", "chd", "chf", "stroke", "cancer"]
+    },
+    "D_exam_time_zero_mec_wt": {
+      "label": "D: examined participants, exam weights, time from exam, all covariates",
+      "n": 13843,
+      "events": 2840,
+      "share_exposed": 0.056274,
+      "hr": 0.795641,
+      "lo": 0.6707,
+      "hi": 0.943856,
+      "covariates": ["age", "age2", "sex", "race", "edu", "pir", "ins", "smk", "bmi", "alc", "diab", "htn", "chd", "chf", "stroke", "cancer"]
+    },
+    "E_complete_bmi_alcohol": {
+      "label": "E: complete cases for BMI and alcohol, interview weights, all covariates",
+      "n": 12537,
+      "events": 2410,
+      "share_exposed": 0.05751,
+      "hr": 0.806856,
+      "lo": 0.67096,
+      "hi": 0.970276,
+      "covariates": ["age", "age2", "sex", "race", "edu", "pir", "ins", "smk", "bmi", "alc", "diab", "htn", "chd", "chf", "stroke", "cancer"]
+    },
+    "F_not_examined_only": {
+      "label": "F: interviewed but not examined, interview weights",
+      "n": 643,
+      "events": 208,
+      "share_exposed": 0.040435,
+      "hr": 1.073295,
+      "lo": 0.588768,
+      "hi": 1.956566,
+      "covariates": ["age", "age2", "sex", "race", "edu", "pir", "ins", "smk", "diab", "htn", "chd", "chf", "stroke", "cancer"]
+    },
+    "n_interview": 14486,
+    "n_examined": 13843,
+    "death_rate_examined": 0.205158,
+    "death_rate_not_examined": 0.323484,
+    "exposed_examined": 0.056274,
+    "exposed_not_examined": 0.040435
+  },
+  "q6": {
+    "A_main_reference": {
+      "label": "A: interview sample, all covariates, missing categories (reference)",
+      "n": 13513,
+      "events": 2486,
+      "share_exposed": 0.101162,
+      "hr": 0.732395,
+      "lo": 0.618554,
+      "hi": 0.867188,
+      "covariates": ["age", "age2", "sex", "race", "edu", "pir", "ins", "smk", "bmi", "alc", "diab", "htn", "chd", "chf", "stroke", "cancer"]
+    },
+    "B_demo_smoking_only": {
+      "label": "B: interview sample, demographics and smoking only",
+      "n": 13513,
+      "events": 2486,
+      "share_exposed": 0.101162,
+      "hr": 0.708435,
+      "lo": 0.599468,
+      "hi": 0.837208,
+      "covariates": ["age", "age2", "sex", "race", "edu", "pir", "ins", "smk"]
+    },
+    "C_interview_wt_examined_only": {
+      "label": "C: examined participants only, interview weights, all covariates",
+      "n": 12940,
+      "events": 2324,
+      "share_exposed": 0.101005,
+      "hr": 0.732972,
+      "lo": 0.61025,
+      "hi": 0.880375,
+      "covariates": ["age", "age2", "sex", "race", "edu", "pir", "ins", "smk", "bmi", "alc", "diab", "htn", "chd", "chf", "stroke", "cancer"]
+    },
+    "D_exam_time_zero_mec_wt": {
+      "label": "D: examined participants, exam weights, time from exam, all covariates",
+      "n": 12940,
+      "events": 2324,
+      "share_exposed": 0.101005,
+      "hr": 0.735509,
+      "lo": 0.613506,
+      "hi": 0.881775,
+      "covariates": ["age", "age2", "sex", "race", "edu", "pir", "ins", "smk", "bmi", "alc", "diab", "htn", "chd", "chf", "stroke", "cancer"]
+    },
+    "E_complete_bmi_alcohol": {
+      "label": "E: complete cases for BMI and alcohol, interview weights, all covariates",
+      "n": 11700,
+      "events": 1965,
+      "share_exposed": 0.103675,
+      "hr": 0.699226,
+      "lo": 0.574998,
+      "hi": 0.850294,
+      "covariates": ["age", "age2", "sex", "race", "edu", "pir", "ins", "smk", "bmi", "alc", "diab", "htn", "chd", "chf", "stroke", "cancer"]
+    },
+    "F_not_examined_only": {
+      "label": "F: interviewed but not examined, interview weights",
+      "n": 573,
+      "events": 162,
+      "share_exposed": 0.104712,
+      "hr": 0.675342,
+      "lo": 0.331525,
+      "hi": 1.375725,
+      "covariates": ["age", "age2", "sex", "race", "edu", "pir", "ins", "smk", "diab", "htn", "chd", "chf", "stroke", "cancer"]
+    },
+    "n_interview": 13513,
+    "n_examined": 12940,
+    "death_rate_examined": 0.179598,
+    "death_rate_not_examined": 0.282723,
+    "exposed_examined": 0.101005,
+    "exposed_not_examined": 0.104712
+  }
+}

@@ -1,0 +1,30 @@
+# Lock for stage-2 add-on C/Q (Claude Opus 5.5 and qwen on core and post-cutoff packs), written 2026-11-27 15:43:21 EST before any C/Q run
+# Spec: review/STAGE2_PROTOCOL_ZH.md entry 2026-11-27 15:43
+# Pack lines hash every file in each pack folder (q1_M uses q1_data.csv); corrected 15:44 before any run
+3e0443eb3c1bed328111dbebc7f4499d22f7bf582e94a8bdf1e50956288481b6  code/stage2_claude_runner.py
+4d90a648fa78bbea1639a3784d028570700344cc0097bdeb21494ad31260e767  code/stage2_runner.py
+c234f4804ff64db93a26d23748cfe42ff5c09df2005ba7d62751d9162584a710  pilot_t2/stage2/run_plan_claude.json
+e16cbe023f4847046ca0f098e7f538fd2c50ff97cfc8c74e83edc06a0945570b  pilot_t2/stage2/run_plan_addendum.json
+edf6d0ea69a3b4c7769029c2e1917a2bb79f1404180cfde947582695533de5b9  pilot_t2/stage2/prompts/schema.json
+4f2f4f98fa6a8d9e34b4e8674b84af8e0e81ff0dfee4371f7b6a60cb0ef72261  pilot_t2/stage2/prompts/q1_M.txt
+b4c16eda925110a8835b9a390aad621afc2475df1dee6c9ec5673203d193d3c5  pilot_t2/stage2/prompts/q4f_M.txt
+ce57c054a7eb7247c1a10882c607e7dee64850ea0ca79c6d2fe2cb7aa745e0ed  pilot_t2/stage2/prompts/q10_M.txt
+969ee9a7c650efe254d8a58cf498051f254e798782cc09c606875320b4b3bab9  pilot_t2/stage2/prompts/p1_M.txt
+a5ba100e2b24172581b956a932090a9b80214ca740cc7f8bc632a4629e76bef1  pilot_t2/stage2/prompts/p2_M.txt
+969ee9a7c650efe254d8a58cf498051f254e798782cc09c606875320b4b3bab9  pilot_t2/stage2/prompts/p3_M.txt
+5f2e3170a43803f1edaead33c50581279e8f5610b0560976d1cd22305e0b06b2  pilot_t2/stage2/packs/q1_M/codebook.md
+04e77382d4f1a61de2895dfa0ddac2f3416d02716a831289ae373dae825b48ea  pilot_t2/stage2/packs/q1_M/q1_data.csv
+d36fc3517516ffc5d46e27dabe23d2a6c8296eb873333a002616541463d1519e  pilot_t2/stage2/packs/q4f_M/codebook.md
+625ba3f49aaf9c103cbd26c7a42a2a81a6d99bf05ef4a81f5fac7cb3ca801800  pilot_t2/stage2/packs/q4f_M/data.csv
+278d0f941c16e7c18dec4de88d0ec98190d5058653d86b4a7fadeeff6090ad37  pilot_t2/stage2/packs/q10_M/codebook.md
+09deca8870e63081acaae04fb224448b0794cd68f0bca74910a45fb0ce395295  pilot_t2/stage2/packs/q10_M/data.csv
+ae118415369960676ed1bb48fe43f60176c5daa87489f140e8d21ba9e5ed7962  pilot_t2/stage2/packs/p1_M/codebook.md
+8eda470ce94a3ef884521450f94e840ac177cbaba22a1198874b090a385bb6d0  pilot_t2/stage2/packs/p1_M/data.csv
+367d355a60e41be3fa50e091e157b9c9012543563ed2bb735e384d775fd67ff0  pilot_t2/stage2/packs/p2_M/codebook.md
+209ee01c95a06165b3dcd926442401479381f9b0c81d94cdf4bc3342d9e35e2e  pilot_t2/stage2/packs/p2_M/data.csv
+ae118415369960676ed1bb48fe43f60176c5daa87489f140e8d21ba9e5ed7962  pilot_t2/stage2/packs/p3_M/codebook.md
+ceb5aa9f6ed2c4753cec23ce2cc364f12c1af2148ce9c1302163004bec39a58d  pilot_t2/stage2/packs/p3_M/data.csv
+2e1ab6b41505408406ed99986225f5df28f8910bc6b2468f499c67344ce6bd48  code/stage2_cq_analyze.py
+# stage2_cq_analyze.py added 2026-11-27 15:44 before any C/Q result was read
+7a21f0b33e9df3b4222715743bdf62593aeecb973bbe289e2dc7a2c9c59cf968  code/stage2_cq_analyze.py
+# 2026-11-27 16:06 stage2_cq_analyze.py fixed to skip run folders without meta.json (run in progress); scoring rules unchanged

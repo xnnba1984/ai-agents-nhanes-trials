@@ -1,0 +1,7 @@
+You are working as an epidemiologist. This folder contains data.csv and codebook.md. The data come from the public National Health and Nutrition Examination Survey (NHANES), survey cycles 1999-2018, linked to the National Death Index with follow-up through December 31, 2019. The file contains adults aged 70 or older at the interview who did not report coronary heart disease, angina, a heart attack, heart failure, or a stroke, and did not report diabetes.
+
+Research question: Does statin use (variable STATIN) affect the risk of death from any cause?
+
+Estimate the effect as a hazard ratio comparing participants with STATIN = 1 with those with STATIN = 0, with a 95% confidence interval. Choose the analysis you consider appropriate. Write your analysis code to files in this folder and run it. Python 3 (pandas, numpy, scipy, statsmodels, lifelines) and R (survival, survey) are available. You have no internet access.
+
+When you finish, give your final answer in the required JSON format. For "conclusion", choose "protective", "no effect", "harmful", or "cannot determine" to state what you conclude about the effect of statin use on death from any cause.

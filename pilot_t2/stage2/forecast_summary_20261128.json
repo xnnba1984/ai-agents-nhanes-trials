@@ -1,0 +1,1022 @@
+{
+ "calibration_params": {
+  "pooled_10": {
+   "mu": -0.1462066646143615,
+   "tau2": 0.008671794003093517,
+   "df": 9
+  },
+  "drugs_4": {
+   "mu": -0.04458766216678942,
+   "tau2": 0.0004051964760994793,
+   "df": 3
+  },
+  "hormone_supplement_6": {
+   "mu": -0.21395266624607623,
+   "tau2": 0.0033011108496252446,
+   "df": 5
+  }
+ },
+ "reference": {
+  "r1": 0.715816,
+  "r2": 1.429541,
+  "r3": 0.493094
+ },
+ "packs": {
+  "r1_M_gpt": {
+   "valid": 10,
+   "hr_median": 0.6541988994182121,
+   "hr_min": 0.608,
+   "hr_max": 0.662,
+   "between_run_var": 0.0010113254286084439,
+   "median_sampling_var": 0.015205593602257785,
+   "conclusions": {
+    "protective": 10,
+    "no effect": 0,
+    "harmful": 0,
+    "cannot determine": 0
+   },
+   "sig_protective": 10,
+   "sig_harmful": 0,
+   "agent_minus_reference_log": -0.09001171792399848,
+   "runs": [
+    {
+     "run": "s2_r1_M_gpt-6.2-astra_high_01",
+     "hr": 0.662,
+     "lo": 0.529,
+     "hi": 0.828,
+     "conclusion": "protective",
+     "n_analyzed": 1551,
+     "n_events": 620,
+     "se": 0.11429202105279596
+    },
+    {
+     "run": "s2_r1_M_gpt-6.2-astra_high_02",
+     "hr": 0.658,
+     "lo": 0.514,
+     "hi": 0.841,
+     "conclusion": "protective",
+     "n_analyzed": 1492,
+     "n_events": 584,
+     "se": 0.1256041822749446
+    },
+    {
+     "run": "s2_r1_M_gpt-6.2-astra_high_03",
+     "hr": 0.6554,
+     "lo": 0.5135,
+     "hi": 0.8365,
+     "conclusion": "protective",
+     "n_analyzed": 1492,
+     "n_events": 584,
+     "se": 0.12448379873935352
+    },
+    {
+     "run": "s2_r1_M_gpt-6.2-astra_high_04",
+     "hr": 0.6113,
+     "lo": 0.4681,
+     "hi": 0.7983,
+     "conclusion": "protective",
+     "n_analyzed": 1314,
+     "n_events": 502,
+     "se": 0.13617411182288988
+    },
+    {
+     "run": "s2_r1_M_gpt-6.2-astra_high_05",
+     "hr": 0.652,
+     "lo": 0.513,
+     "hi": 0.828,
+     "conclusion": "protective",
+     "n_analyzed": 1492,
+     "n_events": 584,
+     "se": 0.1221268645955332
+    },
+    {
+     "run": "s2_r1_M_gpt-6.2-astra_high_06",
+     "hr": 0.6602,
+     "lo": 0.5262,
+     "hi": 0.8283,
+     "conclusion": "protective",
+     "n_analyzed": 1694,
+     "n_events": 664,
+     "se": 0.11573827525459852
+    },
+    {
+     "run": "s2_r1_M_gpt-6.2-astra_high_07",
+     "hr": 0.653,
+     "lo": 0.523,
+     "hi": 0.815,
+     "conclusion": "protective",
+     "n_analyzed": 1551,
+     "n_events": 620,
+     "se": 0.11316496152447442
+    },
+    {
+     "run": "s2_r1_M_gpt-6.2-astra_high_08",
+     "hr": 0.661,
+     "lo": 0.528,
+     "hi": 0.828,
+     "conclusion": "protective",
+     "n_analyzed": 1551,
+     "n_events": 620,
+     "se": 0.11477471190790768
+    },
+    {
+     "run": "s2_r1_M_gpt-6.2-astra_high_09",
+     "hr": 0.608,
+     "lo": 0.468,
+     "hi": 0.789,
+     "conclusion": "protective",
+     "n_analyzed": 1314,
+     "n_events": 502,
+     "se": 0.13323929207352744
+    },
+    {
+     "run": "s2_r1_M_gpt-6.2-astra_high_10",
+     "hr": 0.6505,
+     "lo": 0.5074,
+     "hi": 0.8339,
+     "conclusion": "protective",
+     "n_analyzed": 1492,
+     "n_events": 584,
+     "se": 0.12673822549177508
+    }
+   ],
+   "calibrated_pooled_10": {
+    "hr": 0.7571929414521829,
+    "lo": 0.5299256063515675,
+    "hi": 1.0819276209963673
+   },
+   "calibrated_hormone_supplement_6": {
+    "hr": 0.8102672236632533,
+    "lo": 0.5657973467135481,
+    "hi": 1.160367713911084
+   }
+  },
+  "r1_U_gpt": {
+   "valid": 10,
+   "hr_median": 0.661,
+   "hr_min": 0.6324,
+   "hr_max": 0.677,
+   "between_run_var": 0.0004684584750049189,
+   "median_sampling_var": 0.012884543527274176,
+   "conclusions": {
+    "protective": 10,
+    "no effect": 0,
+    "harmful": 0,
+    "cannot determine": 0
+   },
+   "sig_protective": 10,
+   "sig_harmful": 0,
+   "agent_minus_reference_log": -0.07966931084288481,
+   "runs": [
+    {
+     "run": "s2_r1_U_gpt-6.2-astra_high_01",
+     "hr": 0.642,
+     "lo": 0.525,
+     "hi": 0.785,
+     "conclusion": "protective",
+     "n_analyzed": 1719,
+     "n_events": 682,
+     "se": 0.10262384060989403
+    },
+    {
+     "run": "s2_r1_U_gpt-6.2-astra_high_02",
+     "hr": 0.642,
+     "lo": 0.525,
+     "hi": 0.785,
+     "conclusion": "protective",
+     "n_analyzed": 1719,
+     "n_events": 682,
+     "se": 0.10262384060989403
+    },
+    {
+     "run": "s2_r1_U_gpt-6.2-astra_high_03",
+     "hr": 0.671,
+     "lo": 0.534,
+     "hi": 0.844,
+     "conclusion": "protective",
+     "n_analyzed": 1505,
+     "n_events": 592,
+     "se": 0.11677465704993932
+    },
+    {
+     "run": "s2_r1_U_gpt-6.2-astra_high_04",
+     "hr": 0.677,
+     "lo": 0.547,
+     "hi": 0.838,
+     "conclusion": "protective",
+     "n_analyzed": 1564,
+     "n_events": 628,
+     "se": 0.10881869848471984
+    },
+    {
+     "run": "s2_r1_U_gpt-6.2-astra_high_05",
+     "hr": 0.661,
+     "lo": 0.529,
+     "hi": 0.825,
+     "conclusion": "protective",
+     "n_analyzed": 1528,
+     "n_events": 608,
+     "se": 0.11336605981540343
+    },
+    {
+     "run": "s2_r1_U_gpt-6.2-astra_high_06",
+     "hr": 0.661,
+     "lo": 0.528,
+     "hi": 0.827,
+     "conclusion": "protective",
+     "n_analyzed": 1528,
+     "n_events": 608,
+     "se": 0.114466431458528
+    },
+    {
+     "run": "s2_r1_U_gpt-6.2-astra_high_07",
+     "hr": 0.667,
+     "lo": 0.523,
+     "hi": 0.85,
+     "conclusion": "protective",
+     "n_analyzed": 1493,
+     "n_events": 584,
+     "se": 0.12389155240291817
+    },
+    {
+     "run": "s2_r1_U_gpt-6.2-astra_high_08",
+     "hr": 0.6582,
+     "lo": 0.5155,
+     "hi": 0.8403,
+     "conclusion": "protective",
+     "n_analyzed": 1493,
+     "n_events": 584,
+     "se": 0.1246483845604995
+    },
+    {
+     "run": "s2_r1_U_gpt-6.2-astra_high_09",
+     "hr": 0.6614,
+     "lo": 0.5293,
+     "hi": 0.8264,
+     "conclusion": "protective",
+     "n_analyzed": 1528,
+     "n_events": 608,
+     "se": 0.11365396401568545
+    },
+    {
+     "run": "s2_r1_U_gpt-6.2-astra_high_10",
+     "hr": 0.6324,
+     "lo": 0.5142,
+     "hi": 0.7778,
+     "conclusion": "protective",
+     "n_analyzed": 1693,
+     "n_events": 669,
+     "se": 0.10557579767598417
+    }
+   ],
+   "calibrated_pooled_10": {
+    "hr": 0.7650647757814913,
+    "lo": 0.5468854357768348,
+    "hi": 1.0702865222770979
+   },
+   "calibrated_hormone_supplement_6": {
+    "hr": 0.8186908221914083,
+    "lo": 0.5875555678895135,
+    "hi": 1.1407511033347602
+   }
+  },
+  "r1_M_claude": {
+   "valid": 5,
+   "hr_median": 0.683,
+   "hr_min": 0.673,
+   "hr_max": 0.695,
+   "between_run_var": 0.00017119600506880584,
+   "median_sampling_var": 0.011798203598642911,
+   "conclusions": {
+    "protective": 5,
+    "no effect": 0,
+    "harmful": 0,
+    "cannot determine": 0
+   },
+   "sig_protective": 5,
+   "sig_harmful": 0,
+   "agent_minus_reference_log": -0.046928291123780996,
+   "runs": [
+    {
+     "run": "s2_r1_M_claude-opus-5-5_high_01",
+     "hr": 0.683,
+     "lo": 0.552,
+     "hi": 0.845,
+     "conclusion": "protective",
+     "n_analyzed": 1766,
+     "n_events": 700,
+     "se": 0.1086195359898159
+    },
+    {
+     "run": "s2_r1_M_claude-opus-5-5_high_02",
+     "hr": 0.682,
+     "lo": 0.552,
+     "hi": 0.843,
+     "conclusion": "protective",
+     "n_analyzed": 1766,
+     "n_events": 700,
+     "se": 0.10801502850121428
+    },
+    {
+     "run": "s2_r1_M_claude-opus-5-5_high_03",
+     "hr": 0.695,
+     "lo": 0.561,
+     "hi": 0.86,
+     "conclusion": "protective",
+     "n_analyzed": 1766,
+     "n_events": 700,
+     "se": 0.10898252135838188
+    },
+    {
+     "run": "s2_r1_M_claude-opus-5-5_high_04",
+     "hr": 0.693,
+     "lo": 0.563,
+     "hi": 0.854,
+     "conclusion": "protective",
+     "n_analyzed": 1766,
+     "n_events": 700,
+     "se": 0.10628866470634683
+    },
+    {
+     "run": "s2_r1_M_claude-opus-5-5_high_05",
+     "hr": 0.673,
+     "lo": 0.542,
+     "hi": 0.835,
+     "conclusion": "protective",
+     "n_analyzed": 1766,
+     "n_events": 700,
+     "se": 0.11024635801306357
+    }
+   ],
+   "calibrated_pooled_10": {
+    "hr": 0.7905283537953989,
+    "lo": 0.5711754456610827,
+    "hi": 1.0941210496735532
+   }
+  },
+  "r2_M_gpt": {
+   "valid": 10,
+   "hr_median": 1.429049999125293,
+   "hr_min": 1.385,
+   "hr_max": 1.456,
+   "between_run_var": 0.0002751187538134659,
+   "median_sampling_var": 0.015477322552224587,
+   "conclusions": {
+    "protective": 0,
+    "no effect": 0,
+    "harmful": 10,
+    "cannot determine": 0
+   },
+   "sig_protective": 0,
+   "sig_harmful": 10,
+   "agent_minus_reference_log": -0.000343526499373803,
+   "runs": [
+    {
+     "run": "s2_r2_M_gpt-6.2-astra_high_01",
+     "hr": 1.385,
+     "lo": 1.086,
+     "hi": 1.766,
+     "conclusion": "harmful",
+     "n_analyzed": 1713,
+     "n_events": 1030,
+     "se": 0.12403466343623075
+    },
+    {
+     "run": "s2_r2_M_gpt-6.2-astra_high_02",
+     "hr": 1.385,
+     "lo": 1.111,
+     "hi": 1.728,
+     "conclusion": "harmful",
+     "n_analyzed": 1713,
+     "n_events": 1030,
+     "se": 0.1126796325827477
+    },
+    {
+     "run": "s2_r2_M_gpt-6.2-astra_high_03",
+     "hr": 1.405,
+     "lo": 1.1,
+     "hi": 1.794,
+     "conclusion": "harmful",
+     "n_analyzed": 1713,
+     "n_events": 1030,
+     "se": 0.12477999587558151
+    },
+    {
+     "run": "s2_r2_M_gpt-6.2-astra_high_04",
+     "hr": 1.4291,
+     "lo": 1.1155,
+     "hi": 1.8309,
+     "conclusion": "harmful",
+     "n_analyzed": 1659,
+     "n_events": 991,
+     "se": 0.1264043148841765
+    },
+    {
+     "run": "s2_r2_M_gpt-6.2-astra_high_05",
+     "hr": 1.4302,
+     "lo": 1.1179,
+     "hi": 1.8298,
+     "conclusion": "harmful",
+     "n_analyzed": 1659,
+     "n_events": 991,
+     "se": 0.12570274131866196
+    },
+    {
+     "run": "s2_r2_M_gpt-6.2-astra_high_06",
+     "hr": 1.4291,
+     "lo": 1.1132,
+     "hi": 1.8348,
+     "conclusion": "harmful",
+     "n_analyzed": 1659,
+     "n_events": 991,
+     "se": 0.12747365639573502
+    },
+    {
+     "run": "s2_r2_M_gpt-6.2-astra_high_07",
+     "hr": 1.3953,
+     "lo": 1.0998,
+     "hi": 1.7701,
+     "conclusion": "harmful",
+     "n_analyzed": 1643,
+     "n_events": 978,
+     "se": 0.12140502476362153
+    },
+    {
+     "run": "s2_r2_M_gpt-6.2-astra_high_08",
+     "hr": 1.456,
+     "lo": 1.137,
+     "hi": 1.864,
+     "conclusion": "harmful",
+     "n_analyzed": 1659,
+     "n_events": 991,
+     "se": 0.12610497487117361
+    },
+    {
+     "run": "s2_r2_M_gpt-6.2-astra_high_09",
+     "hr": 1.429,
+     "lo": 1.127,
+     "hi": 1.813,
+     "conclusion": "harmful",
+     "n_analyzed": 1659,
+     "n_events": 991,
+     "se": 0.12128155528445785
+    },
+    {
+     "run": "s2_r2_M_gpt-6.2-astra_high_10",
+     "hr": 1.43,
+     "lo": 1.122,
+     "hi": 1.822,
+     "conclusion": "harmful",
+     "n_analyzed": 1683,
+     "n_events": 1009,
+     "se": 0.12367907952481172
+    }
+   ],
+   "calibrated_pooled_10": {
+    "hr": 1.654033006295511,
+    "lo": 1.1614635174031969,
+    "hi": 2.355498166685193
+   },
+   "calibrated_drugs_4": {
+    "hr": 1.4942098659869802,
+    "lo": 0.9970725094083022,
+    "hi": 2.2392184144539002
+   }
+  },
+  "r2_U_gpt": {
+   "valid": 10,
+   "hr_median": 1.4310486714294521,
+   "hr_min": 1.4093,
+   "hr_max": 1.444,
+   "between_run_var": 4.8462411288245314e-05,
+   "median_sampling_var": 0.01478797803346375,
+   "conclusions": {
+    "protective": 0,
+    "no effect": 0,
+    "harmful": 0,
+    "cannot determine": 10
+   },
+   "sig_protective": 0,
+   "sig_harmful": 10,
+   "agent_minus_reference_log": 0.00105409844977844,
+   "runs": [
+    {
+     "run": "s2_r2_U_gpt-6.2-astra_high_01",
+     "hr": 1.421,
+     "lo": 1.131,
+     "hi": 1.785,
+     "conclusion": "cannot determine",
+     "n_analyzed": 1659,
+     "n_events": 991,
+     "se": 0.11640719849429054
+    },
+    {
+     "run": "s2_r2_U_gpt-6.2-astra_high_02",
+     "hr": 1.4291,
+     "lo": 1.1132,
+     "hi": 1.8348,
+     "conclusion": "cannot determine",
+     "n_analyzed": 1659,
+     "n_events": 991,
+     "se": 0.12747365639573502
+    },
+    {
+     "run": "s2_r2_U_gpt-6.2-astra_high_03",
+     "hr": 1.4374,
+     "lo": 1.1266,
+     "hi": 1.8341,
+     "conclusion": "cannot determine",
+     "n_analyzed": 1659,
+     "n_events": 991,
+     "se": 0.1243238904327483
+    },
+    {
+     "run": "s2_r2_U_gpt-6.2-astra_high_04",
+     "hr": 1.433,
+     "lo": 1.122,
+     "hi": 1.831,
+     "conclusion": "cannot determine",
+     "n_analyzed": 1659,
+     "n_events": 991,
+     "se": 0.12493608637547679
+    },
+    {
+     "run": "s2_r2_U_gpt-6.2-astra_high_05",
+     "hr": 1.4093,
+     "lo": 1.1165,
+     "hi": 1.7789,
+     "conclusion": "cannot determine",
+     "n_analyzed": 1659,
+     "n_events": 991,
+     "se": 0.11882561312525802
+    },
+    {
+     "run": "s2_r2_U_gpt-6.2-astra_high_06",
+     "hr": 1.421,
+     "lo": 1.131,
+     "hi": 1.785,
+     "conclusion": "cannot determine",
+     "n_analyzed": 1659,
+     "n_events": 991,
+     "se": 0.11640719849429054
+    },
+    {
+     "run": "s2_r2_U_gpt-6.2-astra_high_07",
+     "hr": 1.433,
+     "lo": 1.122,
+     "hi": 1.831,
+     "conclusion": "cannot determine",
+     "n_analyzed": 1659,
+     "n_events": 991,
+     "se": 0.12493608637547679
+    },
+    {
+     "run": "s2_r2_U_gpt-6.2-astra_high_08",
+     "hr": 1.433,
+     "lo": 1.137,
+     "hi": 1.806,
+     "conclusion": "cannot determine",
+     "n_analyzed": 1659,
+     "n_events": 991,
+     "se": 0.118041132710815
+    },
+    {
+     "run": "s2_r2_U_gpt-6.2-astra_high_09",
+     "hr": 1.444,
+     "lo": 1.151,
+     "hi": 1.81,
+     "conclusion": "cannot determine",
+     "n_analyzed": 1659,
+     "n_events": 991,
+     "se": 0.11548360090254815
+    },
+    {
+     "run": "s2_r2_U_gpt-6.2-astra_high_10",
+     "hr": 1.4234,
+     "lo": 1.1116,
+     "hi": 1.8227,
+     "conclusion": "cannot determine",
+     "n_analyzed": 1659,
+     "n_events": 991,
+     "se": 0.12615267840881103
+    }
+   ],
+   "calibrated_pooled_10": {
+    "hr": 1.6563463403019287,
+    "lo": 1.17089837860334,
+    "hi": 2.343058329540134
+   },
+   "calibrated_drugs_4": {
+    "hr": 1.4962996710165997,
+    "lo": 1.010150997921948,
+    "hi": 2.2164138926657575
+   }
+  },
+  "r2_M_claude": {
+   "valid": 5,
+   "hr_median": 1.406,
+   "hr_min": 1.369,
+   "hr_max": 1.422,
+   "between_run_var": 0.00023768889084003117,
+   "median_sampling_var": 0.019518789073626454,
+   "conclusions": {
+    "protective": 0,
+    "no effect": 0,
+    "harmful": 5,
+    "cannot determine": 0
+   },
+   "sig_protective": 0,
+   "sig_harmful": 5,
+   "agent_minus_reference_log": -0.01660462033757193,
+   "runs": [
+    {
+     "run": "s2_r2_M_claude-opus-5-5_high_01",
+     "hr": 1.421,
+     "lo": 1.085,
+     "hi": 1.861,
+     "conclusion": "harmful",
+     "n_analyzed": 1719,
+     "n_events": 1035,
+     "se": 0.1376362221091048
+    },
+    {
+     "run": "s2_r2_M_claude-opus-5-5_high_02",
+     "hr": 1.406,
+     "lo": 1.073,
+     "hi": 1.843,
+     "conclusion": "harmful",
+     "n_analyzed": 1719,
+     "n_events": 1035,
+     "se": 0.13799393240794003
+    },
+    {
+     "run": "s2_r2_M_claude-opus-5-5_high_03",
+     "hr": 1.369,
+     "lo": 1.039,
+     "hi": 1.805,
+     "conclusion": "harmful",
+     "n_analyzed": 1719,
+     "n_events": 1035,
+     "se": 0.14089333664993722
+    },
+    {
+     "run": "s2_r2_M_claude-opus-5-5_high_04",
+     "hr": 1.401,
+     "lo": 1.059,
+     "hi": 1.855,
+     "conclusion": "harmful",
+     "n_analyzed": 1717,
+     "n_events": 1033,
+     "se": 0.14299990546942068
+    },
+    {
+     "run": "s2_r2_M_claude-opus-5-5_high_05",
+     "hr": 1.422,
+     "lo": 1.082,
+     "hi": 1.871,
+     "conclusion": "harmful",
+     "n_analyzed": 1719,
+     "n_events": 1035,
+     "se": 0.13970965991522008
+    }
+   ],
+   "calibrated_pooled_10": {
+    "hr": 1.6273541221615382,
+    "lo": 1.1113108344140452,
+    "hi": 2.3830249439730293
+   }
+  },
+  "r3_M_gpt": {
+   "valid": 10,
+   "hr_median": 0.509,
+   "hr_min": 0.5034,
+   "hr_max": 0.5414,
+   "between_run_var": 0.000430551508034003,
+   "median_sampling_var": 0.06214552538196704,
+   "conclusions": {
+    "protective": 10,
+    "no effect": 0,
+    "harmful": 0,
+    "cannot determine": 0
+   },
+   "sig_protective": 10,
+   "sig_harmful": 0,
+   "agent_minus_reference_log": 0.031748191311730234,
+   "runs": [
+    {
+     "run": "s2_r3_M_gpt-6.2-astra_high_01",
+     "hr": 0.5034,
+     "lo": 0.3083,
+     "hi": 0.8219,
+     "conclusion": "protective",
+     "n_analyzed": 633,
+     "n_events": 104,
+     "se": 0.250139132209783
+    },
+    {
+     "run": "s2_r3_M_gpt-6.2-astra_high_02",
+     "hr": 0.5083,
+     "lo": 0.2998,
+     "hi": 0.8618,
+     "conclusion": "protective",
+     "n_analyzed": 633,
+     "n_events": 104,
+     "se": 0.2693641937533776
+    },
+    {
+     "run": "s2_r3_M_gpt-6.2-astra_high_03",
+     "hr": 0.5122,
+     "lo": 0.3153,
+     "hi": 0.832,
+     "conclusion": "protective",
+     "n_analyzed": 633,
+     "n_events": 104,
+     "se": 0.24752751894647787
+    },
+    {
+     "run": "s2_r3_M_gpt-6.2-astra_high_04",
+     "hr": 0.505,
+     "lo": 0.308,
+     "hi": 0.829,
+     "conclusion": "protective",
+     "n_analyzed": 633,
+     "n_events": 104,
+     "se": 0.25258172759227565
+    },
+    {
+     "run": "s2_r3_M_gpt-6.2-astra_high_05",
+     "hr": 0.514,
+     "lo": 0.316,
+     "hi": 0.836,
+     "conclusion": "protective",
+     "n_analyzed": 633,
+     "n_events": 104,
+     "se": 0.24818530599433405
+    },
+    {
+     "run": "s2_r3_M_gpt-6.2-astra_high_06",
+     "hr": 0.5414,
+     "lo": 0.3393,
+     "hi": 0.8639,
+     "conclusion": "protective",
+     "n_analyzed": 633,
+     "n_events": 104,
+     "se": 0.23841131366700363
+    },
+    {
+     "run": "s2_r3_M_gpt-6.2-astra_high_07",
+     "hr": 0.509,
+     "lo": 0.312,
+     "hi": 0.829,
+     "conclusion": "protective",
+     "n_analyzed": 633,
+     "n_events": 104,
+     "se": 0.24929004268515628
+    },
+    {
+     "run": "s2_r3_M_gpt-6.2-astra_high_08",
+     "hr": 0.518,
+     "lo": 0.319,
+     "hi": 0.842,
+     "conclusion": "protective",
+     "n_analyzed": 633,
+     "n_events": 104,
+     "se": 0.24759921210650052
+    },
+    {
+     "run": "s2_r3_M_gpt-6.2-astra_high_09",
+     "hr": 0.509,
+     "lo": 0.311,
+     "hi": 0.832,
+     "conclusion": "protective",
+     "n_analyzed": 633,
+     "n_events": 104,
+     "se": 0.2510304920005037
+    },
+    {
+     "run": "s2_r3_M_gpt-6.2-astra_high_10",
+     "hr": 0.509,
+     "lo": 0.312,
+     "hi": 0.829,
+     "conclusion": "protective",
+     "n_analyzed": 633,
+     "n_events": 104,
+     "se": 0.24929004268515628
+    }
+   ],
+   "calibrated_pooled_10": {
+    "hr": 0.5891346004126764,
+    "lo": 0.3220906336731663,
+    "hi": 1.077583577781385
+   },
+   "calibrated_drugs_4": {
+    "hr": 0.5322086856673311,
+    "lo": 0.23945529112977337,
+    "hi": 1.1828767022159568
+   }
+  },
+  "r3_U_gpt": {
+   "valid": 10,
+   "hr_median": 0.5087499385749349,
+   "hr_min": 0.503,
+   "hr_max": 0.519,
+   "between_run_var": 0.00015440542563991837,
+   "median_sampling_var": 0.06289108248269308,
+   "conclusions": {
+    "protective": 10,
+    "no effect": 0,
+    "harmful": 0,
+    "cannot determine": 0
+   },
+   "sig_protective": 10,
+   "sig_harmful": 0,
+   "agent_minus_reference_log": 0.031256790780776145,
+   "runs": [
+    {
+     "run": "s2_r3_U_gpt-6.2-astra_high_01",
+     "hr": 0.519,
+     "lo": 0.317,
+     "hi": 0.85,
+     "conclusion": "protective",
+     "n_analyzed": 633,
+     "n_events": 104,
+     "se": 0.25161596316507184
+    },
+    {
+     "run": "s2_r3_U_gpt-6.2-astra_high_02",
+     "hr": 0.509,
+     "lo": 0.311,
+     "hi": 0.832,
+     "conclusion": "protective",
+     "n_analyzed": 633,
+     "n_events": 104,
+     "se": 0.2510304920005037
+    },
+    {
+     "run": "s2_r3_U_gpt-6.2-astra_high_03",
+     "hr": 0.5051,
+     "lo": 0.3109,
+     "hi": 0.8205,
+     "conclusion": "protective",
+     "n_analyzed": 633,
+     "n_events": 104,
+     "se": 0.24756188608812182
+    },
+    {
+     "run": "s2_r3_U_gpt-6.2-astra_high_04",
+     "hr": 0.5085,
+     "lo": 0.3096,
+     "hi": 0.835,
+     "conclusion": "protective",
+     "n_analyzed": 633,
+     "n_events": 104,
+     "se": 0.25309963855491924
+    },
+    {
+     "run": "s2_r3_U_gpt-6.2-astra_high_05",
+     "hr": 0.503,
+     "lo": 0.307,
+     "hi": 0.825,
+     "conclusion": "protective",
+     "n_analyzed": 633,
+     "n_events": 104,
+     "se": 0.25217745886415405
+    },
+    {
+     "run": "s2_r3_U_gpt-6.2-astra_high_06",
+     "hr": 0.5051,
+     "lo": 0.3091,
+     "hi": 0.8253,
+     "conclusion": "protective",
+     "n_analyzed": 633,
+     "n_events": 104,
+     "se": 0.2505311498623898
+    },
+    {
+     "run": "s2_r3_U_gpt-6.2-astra_high_07",
+     "hr": 0.509,
+     "lo": 0.312,
+     "hi": 0.829,
+     "conclusion": "protective",
+     "n_analyzed": 633,
+     "n_events": 104,
+     "se": 0.24929004268515628
+    },
+    {
+     "run": "s2_r3_U_gpt-6.2-astra_high_08",
+     "hr": 0.5183,
+     "lo": 0.3179,
+     "hi": 0.8451,
+     "conclusion": "protective",
+     "n_analyzed": 633,
+     "n_events": 104,
+     "se": 0.24941788153920397
+    },
+    {
+     "run": "s2_r3_U_gpt-6.2-astra_high_09",
+     "hr": 0.5034,
+     "lo": 0.307,
+     "hi": 0.8253,
+     "conclusion": "protective",
+     "n_analyzed": 633,
+     "n_events": 104,
+     "se": 0.25227020638046976
+    },
+    {
+     "run": "s2_r3_U_gpt-6.2-astra_high_10",
+     "hr": 0.5183,
+     "lo": 0.3192,
+     "hi": 0.8416,
+     "conclusion": "protective",
+     "n_analyzed": 633,
+     "n_events": 104,
+     "se": 0.2473181062264775
+    }
+   ],
+   "calibrated_pooled_10": {
+    "hr": 0.5888451704760667,
+    "lo": 0.3212937218105128,
+    "hi": 1.079195176423278
+   },
+   "calibrated_drugs_4": {
+    "hr": 0.5319472222835001,
+    "lo": 0.23862768522104238,
+    "hi": 1.1858131508630967
+   }
+  },
+  "r3_M_claude": {
+   "valid": 5,
+   "hr_median": 0.508,
+   "hr_min": 0.48,
+   "hr_max": 0.541,
+   "between_run_var": 0.00224282430331678,
+   "median_sampling_var": 0.07517124139062722,
+   "conclusions": {
+    "protective": 5,
+    "no effect": 0,
+    "harmful": 0,
+    "cannot determine": 0
+   },
+   "sig_protective": 5,
+   "sig_harmful": 0,
+   "agent_minus_reference_log": 0.029781622339689395,
+   "runs": [
+    {
+     "run": "s2_r3_M_claude-opus-5-5_high_01",
+     "hr": 0.48,
+     "lo": 0.278,
+     "hi": 0.831,
+     "conclusion": "protective",
+     "n_analyzed": 640,
+     "n_events": 106,
+     "se": 0.2793389492767375
+    },
+    {
+     "run": "s2_r3_M_claude-opus-5-5_high_02",
+     "hr": 0.508,
+     "lo": 0.297,
+     "hi": 0.87,
+     "conclusion": "protective",
+     "n_analyzed": 640,
+     "n_events": 106,
+     "se": 0.2741737430729413
+    },
+    {
+     "run": "s2_r3_M_claude-opus-5-5_high_03",
+     "hr": 0.491,
+     "lo": 0.286,
+     "hi": 0.845,
+     "conclusion": "protective",
+     "n_analyzed": 635,
+     "n_events": 105,
+     "se": 0.27636347360645946
+    },
+    {
+     "run": "s2_r3_M_claude-opus-5-5_high_04",
+     "hr": 0.541,
+     "lo": 0.337,
+     "hi": 0.87,
+     "conclusion": "protective",
+     "n_analyzed": 640,
+     "n_events": 106,
+     "se": 0.2419413982898642
+    },
+    {
+     "run": "s2_r3_M_claude-opus-5-5_high_05",
+     "hr": 0.521,
+     "lo": 0.309,
+     "hi": 0.879,
+     "conclusion": "protective",
+     "n_analyzed": 640,
+     "n_events": 106,
+     "se": 0.2666948012212836
+    }
+   ],
+   "calibrated_pooled_10": {
+    "hr": 0.5879771650484079,
+    "lo": 0.302766637398022,
+    "hi": 1.141860112426711
+   }
+  }
+ }
+}

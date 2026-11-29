@@ -1,0 +1,183 @@
+{
+  "D1_counts": {
+    "n": 6714,
+    "never": 3978,
+    "ever": 2736,
+    "current": 809,
+    "current_le5": 216,
+    "former": 1927
+  },
+  "D1_EVER_full": {
+    "label": "ever vs never, full",
+    "n": 6714,
+    "n_exposed": 2736,
+    "events": 1733,
+    "events_exposed": 625,
+    "hr": 0.791472,
+    "lo": 0.699011,
+    "hi": 0.896164,
+    "interpretable": true
+  },
+  "D1_CURRENT_full": {
+    "label": "current (any duration) vs never, full",
+    "n": 4787,
+    "n_exposed": 809,
+    "events": 1317,
+    "events_exposed": 209,
+    "hr": 0.850884,
+    "lo": 0.699502,
+    "hi": 1.035026,
+    "interpretable": true
+  },
+  "D1_CUR_LE5_full": {
+    "label": "current, total <= 5 y vs never, full",
+    "n": 4194,
+    "n_exposed": 216,
+    "events": 1153,
+    "events_exposed": 45,
+    "hr": 0.883324,
+    "lo": 0.618752,
+    "hi": 1.261026,
+    "interpretable": true
+  },
+  "D1_CUR_LE2_full": {
+    "label": "current, total <= 2 y vs never, full",
+    "n": 4068,
+    "n_exposed": 90,
+    "events": 1127,
+    "events_exposed": 19,
+    "hr": 0.882827,
+    "lo": 0.515631,
+    "hi": 1.511514,
+    "interpretable": false
+  },
+  "D1_FORMER_full": {
+    "label": "former vs never, full",
+    "n": 5905,
+    "n_exposed": 1927,
+    "events": 1524,
+    "events_exposed": 416,
+    "hr": 0.7504,
+    "lo": 0.666011,
+    "hi": 0.845482,
+    "interpretable": true
+  },
+  "D1_EVER_18y": {
+    "label": "ever vs never, 18y",
+    "n": 6714,
+    "n_exposed": 2736,
+    "events": 1671,
+    "events_exposed": 593,
+    "hr": 0.78287,
+    "lo": 0.688644,
+    "hi": 0.889988,
+    "interpretable": true
+  },
+  "D1_CURRENT_18y": {
+    "label": "current (any duration) vs never, 18y",
+    "n": 4787,
+    "n_exposed": 809,
+    "events": 1270,
+    "events_exposed": 192,
+    "hr": 0.827258,
+    "lo": 0.670854,
+    "hi": 1.020127,
+    "interpretable": true
+  },
+  "D1_CUR_LE5_18y": {
+    "label": "current, total <= 5 y vs never, 18y",
+    "n": 4194,
+    "n_exposed": 216,
+    "events": 1120,
+    "events_exposed": 42,
+    "hr": 0.925017,
+    "lo": 0.644983,
+    "hi": 1.326634,
+    "interpretable": true
+  },
+  "D1_CUR_LE2_18y": {
+    "label": "current, total <= 2 y vs never, 18y",
+    "n": 4068,
+    "n_exposed": 90,
+    "events": 1097,
+    "events_exposed": 19,
+    "hr": 0.924532,
+    "lo": 0.537333,
+    "hi": 1.590744,
+    "interpretable": false
+  },
+  "D1_FORMER_18y": {
+    "label": "former vs never, 18y",
+    "n": 5905,
+    "n_exposed": 1927,
+    "events": 1479,
+    "events_exposed": 401,
+    "hr": 0.750143,
+    "lo": 0.664317,
+    "hi": 0.847056,
+    "interpretable": true
+  },
+  "D1_trial": [0.99, 0.94, 1.03],
+  "D2_counts": {
+    "n": 36098,
+    "nonusers": 27280,
+    "users": 8818,
+    "users_days_missing": 171
+  },
+  "D2_CURRENT": {
+    "label": "current (any duration) vs non-users",
+    "n": 36098,
+    "n_exposed": 8818,
+    "events": 1936,
+    "events_exposed": 520,
+    "hr": 0.857317,
+    "lo": 0.741312,
+    "hi": 0.991476,
+    "interpretable": true
+  },
+  "D2_LE365": {
+    "label": "current, <= 1 y vs non-users",
+    "n": 29669,
+    "n_exposed": 2389,
+    "events": 1567,
+    "events_exposed": 151,
+    "hr": 0.911657,
+    "lo": 0.722781,
+    "hi": 1.149891,
+    "interpretable": true
+  },
+  "D2_LE730": {
+    "label": "current, <= 2 y vs non-users",
+    "n": 30808,
+    "n_exposed": 3528,
+    "events": 1631,
+    "events_exposed": 215,
+    "hr": 0.876789,
+    "lo": 0.714811,
+    "hi": 1.075472,
+    "interpretable": true
+  },
+  "D2_LE1095": {
+    "label": "current, <= 3 y vs non-users",
+    "n": 31663,
+    "n_exposed": 4383,
+    "events": 1693,
+    "events_exposed": 277,
+    "hr": 0.87649,
+    "lo": 0.731547,
+    "hi": 1.05015,
+    "interpretable": true
+  },
+  "D2_GT1095": {
+    "label": "current, > 3 y vs non-users",
+    "n": 31544,
+    "n_exposed": 4264,
+    "events": 1651,
+    "events_exposed": 235,
+    "hr": 0.864125,
+    "lo": 0.712362,
+    "hi": 1.048219,
+    "interpretable": true
+  },
+  "D2_trial": 1
+}

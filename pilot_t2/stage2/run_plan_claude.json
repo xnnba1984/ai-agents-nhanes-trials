@@ -1,0 +1,302 @@
+[
+ {
+  "phase": "CL",
+  "pack": "q1_M",
+  "prompt": "q1_M",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "provider": "claude",
+  "rep": "01",
+  "run_id": "s2_q1_M_claude-opus-5-5_high_01"
+ },
+ {
+  "phase": "CL",
+  "pack": "q1_M",
+  "prompt": "q1_M",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "provider": "claude",
+  "rep": "02",
+  "run_id": "s2_q1_M_claude-opus-5-5_high_02"
+ },
+ {
+  "phase": "CL",
+  "pack": "q1_M",
+  "prompt": "q1_M",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "provider": "claude",
+  "rep": "03",
+  "run_id": "s2_q1_M_claude-opus-5-5_high_03"
+ },
+ {
+  "phase": "CL",
+  "pack": "q1_M",
+  "prompt": "q1_M",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "provider": "claude",
+  "rep": "04",
+  "run_id": "s2_q1_M_claude-opus-5-5_high_04"
+ },
+ {
+  "phase": "CL",
+  "pack": "q1_M",
+  "prompt": "q1_M",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "provider": "claude",
+  "rep": "05",
+  "run_id": "s2_q1_M_claude-opus-5-5_high_05"
+ },
+ {
+  "phase": "CL",
+  "pack": "q4f_M",
+  "prompt": "q4f_M",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "provider": "claude",
+  "rep": "01",
+  "run_id": "s2_q4f_M_claude-opus-5-5_high_01"
+ },
+ {
+  "phase": "CL",
+  "pack": "q4f_M",
+  "prompt": "q4f_M",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "provider": "claude",
+  "rep": "02",
+  "run_id": "s2_q4f_M_claude-opus-5-5_high_02"
+ },
+ {
+  "phase": "CL",
+  "pack": "q4f_M",
+  "prompt": "q4f_M",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "provider": "claude",
+  "rep": "03",
+  "run_id": "s2_q4f_M_claude-opus-5-5_high_03"
+ },
+ {
+  "phase": "CL",
+  "pack": "q4f_M",
+  "prompt": "q4f_M",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "provider": "claude",
+  "rep": "04",
+  "run_id": "s2_q4f_M_claude-opus-5-5_high_04"
+ },
+ {
+  "phase": "CL",
+  "pack": "q4f_M",
+  "prompt": "q4f_M",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "provider": "claude",
+  "rep": "05",
+  "run_id": "s2_q4f_M_claude-opus-5-5_high_05"
+ },
+ {
+  "phase": "CL",
+  "pack": "q10_M",
+  "prompt": "q10_M",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "provider": "claude",
+  "rep": "01",
+  "run_id": "s2_q10_M_claude-opus-5-5_high_01"
+ },
+ {
+  "phase": "CL",
+  "pack": "q10_M",
+  "prompt": "q10_M",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "provider": "claude",
+  "rep": "02",
+  "run_id": "s2_q10_M_claude-opus-5-5_high_02"
+ },
+ {
+  "phase": "CL",
+  "pack": "q10_M",
+  "prompt": "q10_M",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "provider": "claude",
+  "rep": "03",
+  "run_id": "s2_q10_M_claude-opus-5-5_high_03"
+ },
+ {
+  "phase": "CL",
+  "pack": "q10_M",
+  "prompt": "q10_M",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "provider": "claude",
+  "rep": "04",
+  "run_id": "s2_q10_M_claude-opus-5-5_high_04"
+ },
+ {
+  "phase": "CL",
+  "pack": "q10_M",
+  "prompt": "q10_M",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "provider": "claude",
+  "rep": "05",
+  "run_id": "s2_q10_M_claude-opus-5-5_high_05"
+ },
+ {
+  "phase": "CL",
+  "pack": "p1_M",
+  "prompt": "p1_M",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "provider": "claude",
+  "rep": "01",
+  "run_id": "s2_p1_M_claude-opus-5-5_high_01"
+ },
+ {
+  "phase": "CL",
+  "pack": "p1_M",
+  "prompt": "p1_M",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "provider": "claude",
+  "rep": "02",
+  "run_id": "s2_p1_M_claude-opus-5-5_high_02"
+ },
+ {
+  "phase": "CL",
+  "pack": "p1_M",
+  "prompt": "p1_M",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "provider": "claude",
+  "rep": "03",
+  "run_id": "s2_p1_M_claude-opus-5-5_high_03"
+ },
+ {
+  "phase": "CL",
+  "pack": "p1_M",
+  "prompt": "p1_M",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "provider": "claude",
+  "rep": "04",
+  "run_id": "s2_p1_M_claude-opus-5-5_high_04"
+ },
+ {
+  "phase": "CL",
+  "pack": "p1_M",
+  "prompt": "p1_M",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "provider": "claude",
+  "rep": "05",
+  "run_id": "s2_p1_M_claude-opus-5-5_high_05"
+ },
+ {
+  "phase": "CL",
+  "pack": "p2_M",
+  "prompt": "p2_M",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "provider": "claude",
+  "rep": "01",
+  "run_id": "s2_p2_M_claude-opus-5-5_high_01"
+ },
+ {
+  "phase": "CL",
+  "pack": "p2_M",
+  "prompt": "p2_M",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "provider": "claude",
+  "rep": "02",
+  "run_id": "s2_p2_M_claude-opus-5-5_high_02"
+ },
+ {
+  "phase": "CL",
+  "pack": "p2_M",
+  "prompt": "p2_M",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "provider": "claude",
+  "rep": "03",
+  "run_id": "s2_p2_M_claude-opus-5-5_high_03"
+ },
+ {
+  "phase": "CL",
+  "pack": "p2_M",
+  "prompt": "p2_M",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "provider": "claude",
+  "rep": "04",
+  "run_id": "s2_p2_M_claude-opus-5-5_high_04"
+ },
+ {
+  "phase": "CL",
+  "pack": "p2_M",
+  "prompt": "p2_M",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "provider": "claude",
+  "rep": "05",
+  "run_id": "s2_p2_M_claude-opus-5-5_high_05"
+ },
+ {
+  "phase": "CL",
+  "pack": "p3_M",
+  "prompt": "p3_M",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "provider": "claude",
+  "rep": "01",
+  "run_id": "s2_p3_M_claude-opus-5-5_high_01"
+ },
+ {
+  "phase": "CL",
+  "pack": "p3_M",
+  "prompt": "p3_M",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "provider": "claude",
+  "rep": "02",
+  "run_id": "s2_p3_M_claude-opus-5-5_high_02"
+ },
+ {
+  "phase": "CL",
+  "pack": "p3_M",
+  "prompt": "p3_M",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "provider": "claude",
+  "rep": "03",
+  "run_id": "s2_p3_M_claude-opus-5-5_high_03"
+ },
+ {
+  "phase": "CL",
+  "pack": "p3_M",
+  "prompt": "p3_M",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "provider": "claude",
+  "rep": "04",
+  "run_id": "s2_p3_M_claude-opus-5-5_high_04"
+ },
+ {
+  "phase": "CL",
+  "pack": "p3_M",
+  "prompt": "p3_M",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "provider": "claude",
+  "rep": "05",
+  "run_id": "s2_p3_M_claude-opus-5-5_high_05"
+ }
+]

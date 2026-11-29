@@ -1,0 +1,12 @@
+phases=['H'] runs=10 max_workers=3
+s2_q1_M_gpt-6.2-astra_high_slim_h02 done 91.5 144756 3181
+s2_q1_M_gpt-6.2-astra_high_slim_h01 done 138.7 330786 4209
+s2_q1_M_gpt-6.2-astra_high_slim_h03 done 135.5 255727 4396
+s2_q1_M_gpt-6.2-astra_high_slim_h04 done 127.0 242849 4112
+s2_q4_M_gpt-6.2-astra_high_slim_h01 done 92.5 141464 3452
+s2_q1_M_gpt-6.2-astra_high_slim_h05 done 158.8 350332 4845
+s2_q4_M_gpt-6.2-astra_high_slim_h03 done 96.7 164184 3256
+s2_q4_M_gpt-6.2-astra_high_slim_h02 done 123.1 253312 3653
+s2_q4_M_gpt-6.2-astra_high_slim_h04 done 95.8 142939 3289
+s2_q4_M_gpt-6.2-astra_high_slim_h05 done 88.0 157516 3199
+ALL_SUBMITTED_DONE

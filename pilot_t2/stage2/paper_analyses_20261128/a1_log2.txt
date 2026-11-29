@@ -1,0 +1,11 @@
+q8   n=  2725 ev=  580 MI HR 1.023 (0.838-1.247) fmi 0.008 | max missing 0.138 (pirc)
+q9   n=  3331 ev= 1712 MI HR 0.993 (0.867-1.138) fmi 0.009 | max missing 0.143 (alc)
+q10  n= 36098 ev= 1936 MI HR 0.851 (0.735-0.984) fmi 0.002 | max missing 0.129 (alc)
+q11  n= 36098 ev= 2325 MI HR 0.816 (0.721-0.922) fmi 0.005 | max missing 0.129 (alc)
+p1   n=  5704 ev= 2858 MI HR 0.909 (0.820-1.008) fmi 0.016 | max missing 0.158 (alc)
+p2   n=  2093 ev=  329 MI HR 1.061 (0.774-1.456) fmi 0.003 | max missing 0.107 (pirc)
+Warning messages:
+1: Number of logged events: 2 
+2: Number of logged events: 1 
+3: Number of logged events: 4 
+4: Number of logged events: 3 

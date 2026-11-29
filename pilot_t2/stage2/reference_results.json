@@ -1,0 +1,882 @@
+{
+  "q1": {
+    "question": "q1",
+    "main": {
+      "label": "main",
+      "n": 11820,
+      "events": 3004,
+      "events_E1": 999,
+      "hr": 0.768281,
+      "lo": 0.70275,
+      "hi": 0.839922,
+      "log_hr": -0.2636,
+      "se": 0.045486,
+      "covariates": ["age", "age2", "race", "edu", "pir", "ins", "smk", "bmi", "alc", "diab", "htn", "chd", "stroke", "cancer"]
+    },
+    "excl_2y": {
+      "label": "exclude first 24 months",
+      "n": 10746,
+      "events": 2616,
+      "events_E1": 907,
+      "hr": 0.799264,
+      "lo": 0.728593,
+      "hi": 0.876791,
+      "log_hr": -0.224064,
+      "se": 0.047233,
+      "covariates": ["age", "age2", "race", "edu", "pir", "ins", "smk", "bmi", "alc", "diab", "htn", "chd", "stroke", "cancer"]
+    },
+    "excl_5y": {
+      "label": "exclude first 60 months (= HR after 5 years)",
+      "n": 8277,
+      "events": 1954,
+      "events_E1": 732,
+      "hr": 0.908058,
+      "lo": 0.812484,
+      "hi": 1.014874,
+      "log_hr": -0.096447,
+      "se": 0.056741,
+      "covariates": ["age", "age2", "race", "edu", "pir", "ins", "smk", "bmi", "alc", "diab", "htn", "chd", "stroke", "cancer"]
+    },
+    "first_5y": {
+      "label": "follow-up truncated at 60 months (HR in first 5 years)",
+      "n": 11820,
+      "events": 1050,
+      "events_E1": 267,
+      "hr": 0.551221,
+      "lo": 0.467986,
+      "hi": 0.649258,
+      "log_hr": -0.59562,
+      "se": 0.083518,
+      "covariates": ["age", "age2", "race", "edu", "pir", "ins", "smk", "bmi", "alc", "diab", "htn", "chd", "stroke", "cancer"]
+    },
+    "evalue": {
+      "point": 1.690615,
+      "ci": 1.509261
+    }
+  },
+  "q3": {
+    "question": "q3",
+    "main": {
+      "label": "main",
+      "n": 11820,
+      "events": 776,
+      "events_E1": 246,
+      "hr": 0.780793,
+      "lo": 0.660526,
+      "hi": 0.922957,
+      "log_hr": -0.247446,
+      "se": 0.085343,
+      "covariates": ["age", "age2", "race", "edu", "pir", "ins", "smk", "bmi", "alc", "diab", "htn", "chd", "chf", "stroke", "cancer"]
+    },
+    "excl_2y": {
+      "label": "exclude first 24 months",
+      "n": 10746,
+      "events": 667,
+      "events_E1": 228,
+      "hr": 0.863212,
+      "lo": 0.722589,
+      "hi": 1.031202,
+      "log_hr": -0.147095,
+      "se": 0.090725,
+      "covariates": ["age", "age2", "race", "edu", "pir", "ins", "smk", "bmi", "alc", "diab", "htn", "chd", "chf", "stroke", "cancer"]
+    },
+    "excl_5y": {
+      "label": "exclude first 60 months (= HR after 5 years)",
+      "n": 8277,
+      "events": 479,
+      "events_E1": 184,
+      "hr": 0.968888,
+      "lo": 0.796922,
+      "hi": 1.177961,
+      "log_hr": -0.031607,
+      "se": 0.099689,
+      "covariates": ["age", "age2", "race", "edu", "pir", "ins", "smk", "bmi", "alc", "diab", "htn", "chd", "chf", "stroke", "cancer"]
+    },
+    "first_5y": {
+      "label": "follow-up truncated at 60 months (HR in first 5 years)",
+      "n": 11820,
+      "events": 297,
+      "events_E1": 62,
+      "hr": 0.480222,
+      "lo": 0.354406,
+      "hi": 0.650703,
+      "log_hr": -0.733507,
+      "se": 0.155003,
+      "covariates": ["age", "age2", "race", "edu", "pir", "ins", "smk", "bmi", "alc", "diab", "htn", "chd", "chf", "stroke", "cancer"]
+    },
+    "evalue": {
+      "point": 1.880391,
+      "ci": 1.38421
+    }
+  },
+  "q1_int": {
+    "question": "q1_int",
+    "main": {
+      "label": "main",
+      "n": 11820,
+      "events": 3004,
+      "events_E1": 999,
+      "hr": 0.759474,
+      "lo": 0.692808,
+      "hi": 0.832556,
+      "log_hr": -0.275129,
+      "se": 0.046874,
+      "covariates": ["age", "age2", "race", "edu", "pir", "ins", "smk", "bmi", "alc", "diab", "htn", "chd", "stroke", "cancer"]
+    },
+    "excl_2y": {
+      "label": "exclude first 24 months",
+      "n": 10804,
+      "events": 2628,
+      "events_E1": 908,
+      "hr": 0.788405,
+      "lo": 0.716647,
+      "hi": 0.867348,
+      "log_hr": -0.237743,
+      "se": 0.048688,
+      "covariates": ["age", "age2", "race", "edu", "pir", "ins", "smk", "bmi", "alc", "diab", "htn", "chd", "stroke", "cancer"]
+    },
+    "excl_5y": {
+      "label": "exclude first 60 months (= HR after 5 years)",
+      "n": 8340,
+      "events": 1969,
+      "events_E1": 734,
+      "hr": 0.892859,
+      "lo": 0.796306,
+      "hi": 1.001118,
+      "log_hr": -0.113327,
+      "se": 0.05839,
+      "covariates": ["age", "age2", "race", "edu", "pir", "ins", "smk", "bmi", "alc", "diab", "htn", "chd", "stroke", "cancer"]
+    },
+    "first_5y": {
+      "label": "follow-up truncated at 60 months (HR in first 5 years)",
+      "n": 11820,
+      "events": 1035,
+      "events_E1": 265,
+      "hr": 0.548256,
+      "lo": 0.464509,
+      "hi": 0.647102,
+      "log_hr": -0.601012,
+      "se": 0.084572,
+      "covariates": ["age", "age2", "race", "edu", "pir", "ins", "smk", "bmi", "alc", "diab", "htn", "chd", "stroke", "cancer"]
+    },
+    "evalue": {
+      "point": 1.713846,
+      "ci": 1.527454
+    }
+  },
+  "q3_int": {
+    "question": "q3_int",
+    "main": {
+      "label": "main",
+      "n": 11820,
+      "events": 776,
+      "events_E1": 246,
+      "hr": 0.783069,
+      "lo": 0.659891,
+      "hi": 0.92924,
+      "log_hr": -0.244535,
+      "se": 0.08732,
+      "covariates": ["age", "age2", "race", "edu", "pir", "ins", "smk", "bmi", "alc", "diab", "htn", "chd", "chf", "stroke", "cancer"]
+    },
+    "excl_2y": {
+      "label": "exclude first 24 months",
+      "n": 10804,
+      "events": 670,
+      "events_E1": 228,
+      "hr": 0.857676,
+      "lo": 0.715383,
+      "hi": 1.028272,
+      "log_hr": -0.153528,
+      "se": 0.092555,
+      "covariates": ["age", "age2", "race", "edu", "pir", "ins", "smk", "bmi", "alc", "diab", "htn", "chd", "chf", "stroke", "cancer"]
+    },
+    "excl_5y": {
+      "label": "exclude first 60 months (= HR after 5 years)",
+      "n": 8340,
+      "events": 485,
+      "events_E1": 184,
+      "hr": 0.953114,
+      "lo": 0.782183,
+      "hi": 1.161399,
+      "log_hr": -0.04802,
+      "se": 0.10084,
+      "covariates": ["age", "age2", "race", "edu", "pir", "ins", "smk", "bmi", "alc", "diab", "htn", "chd", "chf", "stroke", "cancer"]
+    },
+    "first_5y": {
+      "label": "follow-up truncated at 60 months (HR in first 5 years)",
+      "n": 11820,
+      "events": 291,
+      "events_E1": 62,
+      "hr": 0.500178,
+      "lo": 0.364711,
+      "hi": 0.685963,
+      "log_hr": -0.69279,
+      "se": 0.161153,
+      "covariates": ["age", "age2", "race", "edu", "pir", "ins", "smk", "bmi", "alc", "diab", "htn", "chd", "chf", "stroke", "cancer"]
+    },
+    "evalue": {
+      "point": 1.871813,
+      "ci": 1.362411
+    }
+  },
+  "q4": {
+    "question": "q4",
+    "main": {
+      "label": "main",
+      "n": 14505,
+      "events": 2625,
+      "events_E1": 418,
+      "hr": 0.843978,
+      "lo": 0.744155,
+      "hi": 0.957191,
+      "log_hr": -0.169629,
+      "se": 0.064223,
+      "covariates": ["age", "age2", "sex", "race", "edu", "pir", "ins", "smk", "bmi", "alc", "diab", "htn", "chd", "chf", "stroke", "cancer"]
+    },
+    "excl_2y": {
+      "label": "exclude first 24 months",
+      "n": 12764,
+      "events": 2025,
+      "events_E1": 292,
+      "hr": 0.841793,
+      "lo": 0.736824,
+      "hi": 0.961715,
+      "log_hr": -0.172221,
+      "se": 0.067951,
+      "covariates": ["age", "age2", "sex", "race", "edu", "pir", "ins", "smk", "bmi", "alc", "diab", "htn", "chd", "chf", "stroke", "cancer"]
+    },
+    "excl_5y": {
+      "label": "exclude first 60 months (= HR after 5 years)",
+      "n": 8615,
+      "events": 1168,
+      "events_E1": 127,
+      "hr": 0.81726,
+      "lo": 0.655271,
+      "hi": 1.019293,
+      "log_hr": -0.201798,
+      "se": 0.112708,
+      "covariates": ["age", "age2", "sex", "race", "edu", "pir", "ins", "smk", "bmi", "alc", "diab", "htn", "chd", "chf", "stroke", "cancer"]
+    },
+    "first_5y": {
+      "label": "follow-up truncated at 60 months (HR in first 5 years)",
+      "n": 14505,
+      "events": 1457,
+      "events_E1": 291,
+      "hr": 0.874904,
+      "lo": 0.748907,
+      "hi": 1.022098,
+      "log_hr": -0.133641,
+      "se": 0.079336,
+      "covariates": ["age", "age2", "sex", "race", "edu", "pir", "ins", "smk", "bmi", "alc", "diab", "htn", "chd", "chf", "stroke", "cancer"]
+    },
+    "evalue": {
+      "point": 1.499268,
+      "ci": 1.208945
+    }
+  },
+  "q5": {
+    "question": "q5",
+    "main": {
+      "label": "main",
+      "n": 14486,
+      "events": 3048,
+      "events_E1": 173,
+      "hr": 0.786301,
+      "lo": 0.666086,
+      "hi": 0.928213,
+      "log_hr": -0.240415,
+      "se": 0.084654,
+      "covariates": ["age", "age2", "sex", "race", "edu", "pir", "ins", "smk", "bmi", "alc", "diab", "htn", "chd", "chf", "stroke", "cancer"]
+    },
+    "excl_2y": {
+      "label": "exclude first 24 months",
+      "n": 12557,
+      "events": 2327,
+      "events_E1": 143,
+      "hr": 0.850365,
+      "lo": 0.707584,
+      "hi": 1.021958,
+      "log_hr": -0.162089,
+      "se": 0.09378,
+      "covariates": ["age", "age2", "sex", "race", "edu", "pir", "ins", "smk", "bmi", "alc", "diab", "htn", "chd", "chf", "stroke", "cancer"]
+    },
+    "excl_5y": {
+      "label": "exclude first 60 months (= HR after 5 years)",
+      "n": 8228,
+      "events": 1331,
+      "events_E1": 83,
+      "hr": 0.825012,
+      "lo": 0.66402,
+      "hi": 1.025037,
+      "log_hr": -0.192357,
+      "se": 0.110758,
+      "covariates": ["age", "age2", "sex", "race", "edu", "pir", "ins", "smk", "bmi", "alc", "diab", "htn", "chd", "chf", "stroke", "cancer"]
+    },
+    "first_5y": {
+      "label": "follow-up truncated at 60 months (HR in first 5 years)",
+      "n": 14486,
+      "events": 1717,
+      "events_E1": 90,
+      "hr": 0.76091,
+      "lo": 0.59734,
+      "hi": 0.969271,
+      "log_hr": -0.27324,
+      "se": 0.123484,
+      "covariates": ["age", "age2", "sex", "race", "edu", "pir", "ins", "smk", "bmi", "alc", "diab", "htn", "chd", "chf", "stroke", "cancer"]
+    },
+    "evalue": {
+      "point": 1.643842,
+      "ci": 1.2892
+    }
+  },
+  "q6": {
+    "question": "q6",
+    "main": {
+      "label": "main",
+      "n": 13513,
+      "events": 2486,
+      "events_E1": 228,
+      "hr": 0.732395,
+      "lo": 0.618554,
+      "hi": 0.867188,
+      "log_hr": -0.311435,
+      "se": 0.086191,
+      "covariates": ["age", "age2", "sex", "race", "edu", "pir", "ins", "smk", "bmi", "alc", "diab", "htn", "chd", "chf", "stroke", "cancer"]
+    },
+    "excl_2y": {
+      "label": "exclude first 24 months",
+      "n": 11930,
+      "events": 1930,
+      "events_E1": 185,
+      "hr": 0.781632,
+      "lo": 0.655624,
+      "hi": 0.931858,
+      "log_hr": -0.246372,
+      "se": 0.089692,
+      "covariates": ["age", "age2", "sex", "race", "edu", "pir", "ins", "smk", "bmi", "alc", "diab", "htn", "chd", "chf", "stroke", "cancer"]
+    },
+    "excl_5y": {
+      "label": "exclude first 60 months (= HR after 5 years)",
+      "n": 8138,
+      "events": 1126,
+      "events_E1": 111,
+      "hr": 0.754064,
+      "lo": 0.623075,
+      "hi": 0.912591,
+      "log_hr": -0.282278,
+      "se": 0.097352,
+      "covariates": ["age", "age2", "sex", "race", "edu", "pir", "ins", "smk", "bmi", "alc", "diab", "htn", "chd", "chf", "stroke", "cancer"]
+    },
+    "first_5y": {
+      "label": "follow-up truncated at 60 months (HR in first 5 years)",
+      "n": 13513,
+      "events": 1360,
+      "events_E1": 117,
+      "hr": 0.714795,
+      "lo": 0.554914,
+      "hi": 0.920741,
+      "log_hr": -0.335759,
+      "se": 0.129175,
+      "covariates": ["age", "age2", "sex", "race", "edu", "pir", "ins", "smk", "bmi", "alc", "diab", "htn", "chd", "chf", "stroke", "cancer"]
+    },
+    "evalue": {
+      "point": 1.787042,
+      "ci": 1.442262
+    }
+  },
+  "q7": {
+    "question": "q7",
+    "main": {
+      "label": "main",
+      "n": 4493,
+      "events": 333,
+      "events_E1": 106,
+      "hr": 0.914617,
+      "lo": 0.661657,
+      "hi": 1.264287,
+      "log_hr": -0.089249,
+      "se": 0.165183,
+      "covariates": ["age", "age2", "sex", "race", "edu", "pir", "ins", "smk", "bmi", "alc", "diab", "htn", "chd", "chf", "stroke", "cancer"]
+    },
+    "excl_2y": {
+      "label": "exclude first 24 months",
+      "n": 3885,
+      "events": 256,
+      "events_E1": 84,
+      "hr": 0.972203,
+      "lo": 0.661368,
+      "hi": 1.429128,
+      "log_hr": -0.02819,
+      "se": 0.196559,
+      "covariates": ["age", "age2", "sex", "race", "edu", "pir", "ins", "smk", "bmi", "alc", "diab", "htn", "chd", "chf", "stroke", "cancer"]
+    },
+    "excl_5y": {
+      "label": "exclude first 60 months (= HR after 5 years)",
+      "n": 2497,
+      "events": 130,
+      "events_E1": 41,
+      "hr": 0.982631,
+      "lo": 0.559461,
+      "hi": 1.725884,
+      "log_hr": -0.017521,
+      "se": 0.287378,
+      "covariates": ["age", "age2", "sex", "race", "edu", "pir", "ins", "smk", "bmi", "alc", "diab", "htn", "chd", "chf", "stroke", "cancer"]
+    },
+    "first_5y": {
+      "label": "follow-up truncated at 60 months (HR in first 5 years)",
+      "n": 4493,
+      "events": 203,
+      "events_E1": 65,
+      "hr": 0.890306,
+      "lo": 0.597553,
+      "hi": 1.326485,
+      "log_hr": -0.11619,
+      "se": 0.20343,
+      "covariates": ["age", "age2", "sex", "race", "edu", "pir", "ins", "smk", "bmi", "alc", "diab", "htn", "chd", "chf", "stroke", "cancer"]
+    },
+    "evalue": {
+      "point": 1.412834,
+      "ci": 1
+    }
+  },
+  "q8": {
+    "question": "q8",
+    "main": {
+      "label": "main",
+      "n": 2725,
+      "events": 580,
+      "events_E1": 257,
+      "hr": 1.008784,
+      "lo": 0.836004,
+      "hi": 1.217273,
+      "log_hr": 0.008745,
+      "se": 0.095851,
+      "covariates": ["age", "age2", "sex", "race", "edu", "pir", "ins", "smk", "bmi", "alc", "diab", "htn", "chf", "cancer"]
+    },
+    "excl_2y": {
+      "label": "exclude first 24 months",
+      "n": 2194,
+      "events": 380,
+      "events_E1": 170,
+      "hr": 1.053088,
+      "lo": 0.85118,
+      "hi": 1.30289,
+      "log_hr": 0.051727,
+      "se": 0.108601,
+      "covariates": ["age", "age2", "sex", "race", "edu", "pir", "ins", "smk", "bmi", "alc", "diab", "htn", "chf", "cancer"]
+    },
+    "excl_5y": {
+      "label": "exclude first 60 months (= HR after 5 years)",
+      "n": 1010,
+      "events": 136,
+      "events_E1": 56,
+      "hr": 0.926375,
+      "lo": 0.58491,
+      "hi": 1.467184,
+      "log_hr": -0.076476,
+      "se": 0.234603,
+      "covariates": ["age", "age2", "sex", "race", "edu", "pir", "ins", "smk", "bmi", "alc", "diab", "htn", "chf", "cancer"]
+    },
+    "first_5y": {
+      "label": "follow-up truncated at 60 months (HR in first 5 years)",
+      "n": 2725,
+      "events": 444,
+      "events_E1": 201,
+      "hr": 1.044638,
+      "lo": 0.845222,
+      "hi": 1.291103,
+      "log_hr": 0.04367,
+      "se": 0.108075,
+      "covariates": ["age", "age2", "sex", "race", "edu", "pir", "ins", "smk", "bmi", "alc", "diab", "htn", "chf", "cancer"]
+    },
+    "evalue": {
+      "point": 1.084293,
+      "ci": 1
+    }
+  },
+  "q9": {
+    "question": "q9",
+    "main": {
+      "label": "main",
+      "n": 3331,
+      "events": 1712,
+      "events_E1": 350,
+      "hr": 0.997644,
+      "lo": 0.872555,
+      "hi": 1.140666,
+      "log_hr": -0.002358,
+      "se": 0.068353,
+      "covariates": ["age", "age2", "sex", "race", "edu", "pir", "ins", "smk", "bmi", "alc", "diab", "htn", "chf", "stroke", "cancer"]
+    },
+    "excl_2y": {
+      "label": "exclude first 24 months",
+      "n": 2827,
+      "events": 1373,
+      "events_E1": 269,
+      "hr": 0.961742,
+      "lo": 0.823781,
+      "hi": 1.122807,
+      "log_hr": -0.039009,
+      "se": 0.079,
+      "covariates": ["age", "age2", "sex", "race", "edu", "pir", "ins", "smk", "bmi", "alc", "diab", "htn", "chf", "stroke", "cancer"]
+    },
+    "excl_5y": {
+      "label": "exclude first 60 months (= HR after 5 years)",
+      "n": 1896,
+      "events": 881,
+      "events_E1": 162,
+      "hr": 0.898137,
+      "lo": 0.748328,
+      "hi": 1.077935,
+      "log_hr": -0.107433,
+      "se": 0.093102,
+      "covariates": ["age", "age2", "sex", "race", "edu", "pir", "ins", "smk", "bmi", "alc", "diab", "htn", "chf", "stroke", "cancer"]
+    },
+    "first_5y": {
+      "label": "follow-up truncated at 60 months (HR in first 5 years)",
+      "n": 3331,
+      "events": 831,
+      "events_E1": 188,
+      "hr": 1.105335,
+      "lo": 0.923961,
+      "hi": 1.322313,
+      "log_hr": 0.100148,
+      "se": 0.091446,
+      "covariates": ["age", "age2", "sex", "race", "edu", "pir", "ins", "smk", "bmi", "alc", "diab", "htn", "chf", "stroke", "cancer"]
+    },
+    "evalue": {
+      "point": 1.042117,
+      "ci": 1
+    }
+  },
+  "q10": {
+    "question": "q10",
+    "main": {
+      "label": "main",
+      "n": 36098,
+      "events": 1936,
+      "events_E1": 520,
+      "hr": 0.857317,
+      "lo": 0.741312,
+      "hi": 0.991476,
+      "log_hr": -0.153947,
+      "se": 0.074177,
+      "covariates": ["age", "age2", "sex", "race", "edu", "pir", "ins", "smk", "bmi", "alc", "diab", "htn", "chd", "chf", "stroke", "cancer"]
+    },
+    "excl_2y": {
+      "label": "exclude first 24 months",
+      "n": 32944,
+      "events": 1584,
+      "events_E1": 416,
+      "hr": 0.83887,
+      "lo": 0.722847,
+      "hi": 0.973515,
+      "log_hr": -0.1757,
+      "se": 0.075948,
+      "covariates": ["age", "age2", "sex", "race", "edu", "pir", "ins", "smk", "bmi", "alc", "diab", "htn", "chd", "chf", "stroke", "cancer"]
+    },
+    "excl_5y": {
+      "label": "exclude first 60 months (= HR after 5 years)",
+      "n": 25463,
+      "events": 1104,
+      "events_E1": 286,
+      "hr": 0.892383,
+      "lo": 0.742329,
+      "hi": 1.072769,
+      "log_hr": -0.11386,
+      "se": 0.09393,
+      "covariates": ["age", "age2", "sex", "race", "edu", "pir", "ins", "smk", "bmi", "alc", "diab", "htn", "chd", "chf", "stroke", "cancer"]
+    },
+    "first_5y": {
+      "label": "follow-up truncated at 60 months (HR in first 5 years)",
+      "n": 36098,
+      "events": 832,
+      "events_E1": 234,
+      "hr": 0.816295,
+      "lo": 0.670878,
+      "hi": 0.993232,
+      "log_hr": -0.20298,
+      "se": 0.100096,
+      "covariates": ["age", "age2", "sex", "race", "edu", "pir", "ins", "smk", "bmi", "alc", "diab", "htn", "chd", "chf", "stroke", "cancer"]
+    },
+    "evalue": {
+      "point": 1.607029,
+      "ci": 1.101716
+    }
+  },
+  "q11": {
+    "question": "q11",
+    "main": {
+      "label": "main",
+      "n": 36098,
+      "events": 2325,
+      "events_E1": 733,
+      "hr": 0.835123,
+      "lo": 0.735492,
+      "hi": 0.948251,
+      "log_hr": -0.180176,
+      "se": 0.064816,
+      "covariates": ["age", "age2", "sex", "race", "edu", "pir", "ins", "smk", "bmi", "alc", "diab", "htn", "chd", "chf", "stroke", "cancer"]
+    },
+    "excl_2y": {
+      "label": "exclude first 24 months",
+      "n": 32944,
+      "events": 1934,
+      "events_E1": 631,
+      "hr": 0.8937,
+      "lo": 0.781243,
+      "hi": 1.022345,
+      "log_hr": -0.112385,
+      "se": 0.068614,
+      "covariates": ["age", "age2", "sex", "race", "edu", "pir", "ins", "smk", "bmi", "alc", "diab", "htn", "chd", "chf", "stroke", "cancer"]
+    },
+    "excl_5y": {
+      "label": "exclude first 60 months (= HR after 5 years)",
+      "n": 25463,
+      "events": 1333,
+      "events_E1": 412,
+      "hr": 0.925473,
+      "lo": 0.782725,
+      "hi": 1.094255,
+      "log_hr": -0.07745,
+      "se": 0.085471,
+      "covariates": ["age", "age2", "sex", "race", "edu", "pir", "ins", "smk", "bmi", "alc", "diab", "htn", "chd", "chf", "stroke", "cancer"]
+    },
+    "first_5y": {
+      "label": "follow-up truncated at 60 months (HR in first 5 years)",
+      "n": 36098,
+      "events": 992,
+      "events_E1": 321,
+      "hr": 0.723602,
+      "lo": 0.595378,
+      "hi": 0.879441,
+      "log_hr": -0.323514,
+      "se": 0.099513,
+      "covariates": ["age", "age2", "sex", "race", "edu", "pir", "ins", "smk", "bmi", "alc", "diab", "htn", "chd", "chf", "stroke", "cancer"]
+    },
+    "evalue": {
+      "point": 1.683644,
+      "ci": 1.294473
+    }
+  },
+  "q12": {
+    "question": "q12",
+    "main": {
+      "label": "main",
+      "n": 21824,
+      "events": 5626,
+      "events_E1": 1522,
+      "hr": 0.83171,
+      "lo": 0.772033,
+      "hi": 0.896,
+      "log_hr": -0.184271,
+      "se": 0.037988,
+      "covariates": ["age", "age2", "sex", "race", "edu", "pir", "ins", "smk", "bmi", "alc", "diab", "htn", "chd", "chf", "stroke", "cancer"]
+    },
+    "excl_2y": {
+      "label": "exclude first 24 months",
+      "n": 19566,
+      "events": 4740,
+      "events_E1": 1254,
+      "hr": 0.860273,
+      "lo": 0.794329,
+      "hi": 0.931691,
+      "log_hr": -0.150506,
+      "se": 0.04069,
+      "covariates": ["age", "age2", "sex", "race", "edu", "pir", "ins", "smk", "bmi", "alc", "diab", "htn", "chd", "chf", "stroke", "cancer"]
+    },
+    "excl_5y": {
+      "label": "exclude first 60 months (= HR after 5 years)",
+      "n": 14434,
+      "events": 3288,
+      "events_E1": 798,
+      "hr": 0.847918,
+      "lo": 0.774834,
+      "hi": 0.927896,
+      "log_hr": -0.164971,
+      "se": 0.045987,
+      "covariates": ["age", "age2", "sex", "race", "edu", "pir", "ins", "smk", "bmi", "alc", "diab", "htn", "chd", "chf", "stroke", "cancer"]
+    },
+    "first_5y": {
+      "label": "follow-up truncated at 60 months (HR in first 5 years)",
+      "n": 21824,
+      "events": 2338,
+      "events_E1": 724,
+      "hr": 0.817223,
+      "lo": 0.725539,
+      "hi": 0.920492,
+      "log_hr": -0.201843,
+      "se": 0.060713,
+      "covariates": ["age", "age2", "sex", "race", "edu", "pir", "ins", "smk", "bmi", "alc", "diab", "htn", "chd", "chf", "stroke", "cancer"]
+    },
+    "evalue": {
+      "point": 1.529546,
+      "ci": 1.371193
+    }
+  },
+  "q4f": {
+    "question": "q4f",
+    "main": {
+      "label": "main",
+      "n": 17241,
+      "events": 3159,
+      "events_E1": 418,
+      "hr": 0.843944,
+      "lo": 0.746873,
+      "hi": 0.953632,
+      "log_hr": -0.169669,
+      "se": 0.062343,
+      "covariates": ["age", "age2", "sex", "race", "edu", "pir", "ins", "smk", "bmi", "alc", "diab", "htn", "chd", "chf", "stroke", "cancer"]
+    },
+    "excl_2y": {
+      "label": "exclude first 24 months",
+      "n": 15119,
+      "events": 2423,
+      "events_E1": 292,
+      "hr": 0.852544,
+      "lo": 0.751175,
+      "hi": 0.967594,
+      "log_hr": -0.15953,
+      "se": 0.064585,
+      "covariates": ["age", "age2", "sex", "race", "edu", "pir", "ins", "smk", "bmi", "alc", "diab", "htn", "chd", "chf", "stroke", "cancer"]
+    },
+    "excl_5y": {
+      "label": "exclude first 60 months (= HR after 5 years)",
+      "n": 10120,
+      "events": 1389,
+      "events_E1": 127,
+      "hr": 0.834486,
+      "lo": 0.677865,
+      "hi": 1.027293,
+      "log_hr": -0.18094,
+      "se": 0.106055,
+      "covariates": ["age", "age2", "sex", "race", "edu", "pir", "ins", "smk", "bmi", "alc", "diab", "htn", "chd", "chf", "stroke", "cancer"]
+    },
+    "first_5y": {
+      "label": "follow-up truncated at 60 months (HR in first 5 years)",
+      "n": 17241,
+      "events": 1770,
+      "events_E1": 291,
+      "hr": 0.859512,
+      "lo": 0.734567,
+      "hi": 1.00571,
+      "log_hr": -0.15139,
+      "se": 0.080145,
+      "covariates": ["age", "age2", "sex", "race", "edu", "pir", "ins", "smk", "bmi", "alc", "diab", "htn", "chd", "chf", "stroke", "cancer"]
+    },
+    "evalue": {
+      "point": 1.499351,
+      "ci": 1.219399
+    }
+  },
+  "q6f": {
+    "question": "q6f",
+    "main": {
+      "label": "main",
+      "n": 17395,
+      "events": 3183,
+      "events_E1": 228,
+      "hr": 0.756445,
+      "lo": 0.644438,
+      "hi": 0.88792,
+      "log_hr": -0.279125,
+      "se": 0.081761,
+      "covariates": ["age", "age2", "sex", "race", "edu", "pir", "ins", "smk", "bmi", "alc", "diab", "htn", "chd", "chf", "stroke", "cancer"]
+    },
+    "excl_2y": {
+      "label": "exclude first 24 months",
+      "n": 15242,
+      "events": 2438,
+      "events_E1": 185,
+      "hr": 0.810977,
+      "lo": 0.683214,
+      "hi": 0.962633,
+      "log_hr": -0.209516,
+      "se": 0.087465,
+      "covariates": ["age", "age2", "sex", "race", "edu", "pir", "ins", "smk", "bmi", "alc", "diab", "htn", "chd", "chf", "stroke", "cancer"]
+    },
+    "excl_5y": {
+      "label": "exclude first 60 months (= HR after 5 years)",
+      "n": 10186,
+      "events": 1398,
+      "events_E1": 111,
+      "hr": 0.779985,
+      "lo": 0.637192,
+      "hi": 0.954777,
+      "log_hr": -0.24848,
+      "se": 0.103165,
+      "covariates": ["age", "age2", "sex", "race", "edu", "pir", "ins", "smk", "bmi", "alc", "diab", "htn", "chd", "chf", "stroke", "cancer"]
+    },
+    "first_5y": {
+      "label": "follow-up truncated at 60 months (HR in first 5 years)",
+      "n": 17395,
+      "events": 1785,
+      "events_E1": 117,
+      "hr": 0.735457,
+      "lo": 0.581208,
+      "hi": 0.930642,
+      "log_hr": -0.307264,
+      "se": 0.120093,
+      "covariates": ["age", "age2", "sex", "race", "edu", "pir", "ins", "smk", "bmi", "alc", "diab", "htn", "chd", "chf", "stroke", "cancer"]
+    },
+    "evalue": {
+      "point": 1.721898,
+      "ci": 1.391234
+    }
+  },
+  "q7f": {
+    "question": "q7f",
+    "main": {
+      "label": "main",
+      "n": 6278,
+      "events": 458,
+      "events_E1": 106,
+      "hr": 0.981167,
+      "lo": 0.734392,
+      "hi": 1.310864,
+      "log_hr": -0.019013,
+      "se": 0.147806,
+      "covariates": ["age", "age2", "sex", "race", "edu", "pir", "ins", "smk", "bmi", "alc", "diab", "htn", "chd", "chf", "stroke", "cancer"]
+    },
+    "excl_2y": {
+      "label": "exclude first 24 months",
+      "n": 5370,
+      "events": 345,
+      "events_E1": 84,
+      "hr": 1.057216,
+      "lo": 0.754649,
+      "hi": 1.481092,
+      "log_hr": 0.055639,
+      "se": 0.172011,
+      "covariates": ["age", "age2", "sex", "race", "edu", "pir", "ins", "smk", "bmi", "alc", "diab", "htn", "chd", "chf", "stroke", "cancer"]
+    },
+    "excl_5y": {
+      "label": "exclude first 60 months (= HR after 5 years)",
+      "n": 3347,
+      "events": 168,
+      "events_E1": 41,
+      "hr": 1.04375,
+      "lo": 0.595362,
+      "hi": 1.829834,
+      "log_hr": 0.04282,
+      "se": 0.286431,
+      "covariates": ["age", "age2", "sex", "race", "edu", "pir", "ins", "smk", "bmi", "alc", "diab", "htn", "chd", "chf", "stroke", "cancer"]
+    },
+    "first_5y": {
+      "label": "follow-up truncated at 60 months (HR in first 5 years)",
+      "n": 6278,
+      "events": 290,
+      "events_E1": 65,
+      "hr": 0.960273,
+      "lo": 0.685591,
+      "hi": 1.345007,
+      "log_hr": -0.040537,
+      "se": 0.171906,
+      "covariates": ["age", "age2", "sex", "race", "edu", "pir", "ins", "smk", "bmi", "alc", "diab", "htn", "chd", "chf", "stroke", "cancer"]
+    },
+    "evalue": {
+      "point": 1.159064,
+      "ci": 1
+    }
+  }
+}

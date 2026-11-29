@@ -1,0 +1,4 @@
+cli=2.1.331 (Claude Code) runs=2 max_workers=2
+s2_q1_M_claude-opus-5-5_high_02 done 104.2 183341 10729 0.42118419999999995
+s2_q1_M_claude-opus-5-5_high_01 done 119.9 268651 12084 0.5932502000000001
+ALL_SUBMITTED_DONE

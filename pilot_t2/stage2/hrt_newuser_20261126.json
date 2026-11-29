@@ -1,0 +1,219 @@
+{
+  "counts": {
+    "CUR_2_5": {
+      "n": 126,
+      "deaths": 26,
+      "median_age": 56,
+      "weighted_share": 0.02427
+    },
+    "CUR_5_10": {
+      "n": 168,
+      "deaths": 28,
+      "median_age": 60,
+      "weighted_share": 0.032608
+    },
+    "CUR_GT10": {
+      "n": 421,
+      "deaths": 135,
+      "median_age": 64,
+      "weighted_share": 0.075389
+    },
+    "CUR_LE2": {
+      "n": 90,
+      "deaths": 19,
+      "median_age": 55,
+      "weighted_share": 0.017913
+    },
+    "CUR_UNK": {
+      "n": 4,
+      "deaths": 1,
+      "median_age": 64.5,
+      "weighted_share": 0.000538
+    },
+    "FORMER": {
+      "n": 1927,
+      "deaths": 416,
+      "median_age": 64,
+      "weighted_share": 0.321123
+    },
+    "NEVER": {
+      "n": 3978,
+      "deaths": 1108,
+      "median_age": 62,
+      "weighted_share": 0.528159
+    }
+  },
+  "A_NEW2_18y": {
+    "label": "current, total use <= 2 years vs never, 18y",
+    "n": 4068,
+    "n_exposed": 90,
+    "events": 1097,
+    "events_exposed": 19,
+    "hr": 0.912272,
+    "lo": 0.530076,
+    "hi": 1.570039,
+    "interpretable": false,
+    "trial": [0.99, 0.94, 1.03]
+  },
+  "B_NEW5_18y": {
+    "label": "current, total use <= 5 years vs never, 18y",
+    "n": 4194,
+    "n_exposed": 216,
+    "events": 1120,
+    "events_exposed": 42,
+    "hr": 0.92071,
+    "lo": 0.639979,
+    "hi": 1.324586,
+    "interpretable": true,
+    "trial": [0.99, 0.94, 1.03]
+  },
+  "C_LONG_18y": {
+    "label": "current, total use > 5 years vs never, 18y",
+    "n": 4567,
+    "n_exposed": 589,
+    "events": 1227,
+    "events_exposed": 149,
+    "hr": 0.804403,
+    "lo": 0.647511,
+    "hi": 0.99931,
+    "interpretable": true,
+    "trial": [0.99, 0.94, 1.03]
+  },
+  "D_EVER_18y": {
+    "label": "ever vs never (same cycles and ages), 18y",
+    "n": 6714,
+    "n_exposed": 2736,
+    "events": 1671,
+    "events_exposed": 593,
+    "hr": 0.784575,
+    "lo": 0.690695,
+    "hi": 0.891215,
+    "interpretable": true,
+    "trial": [0.99, 0.94, 1.03]
+  },
+  "E_FORMER_18y": {
+    "label": "former vs never, 18y",
+    "n": 5905,
+    "n_exposed": 1927,
+    "events": 1479,
+    "events_exposed": 401,
+    "hr": 0.748299,
+    "lo": 0.662416,
+    "hi": 0.845317,
+    "interpretable": true,
+    "trial": [0.99, 0.94, 1.03]
+  },
+  "A_NEW2_6.3y": {
+    "label": "current, total use <= 2 years vs never, 6.3y",
+    "n": 4068,
+    "n_exposed": 90,
+    "events": 443,
+    "events_exposed": 8,
+    "hr": 1.210388,
+    "lo": 0.48392,
+    "hi": 3.02744,
+    "interpretable": false,
+    "trial": [1.01, 0.9, 1.14]
+  },
+  "B_NEW5_6.3y": {
+    "label": "current, total use <= 5 years vs never, 6.3y",
+    "n": 4194,
+    "n_exposed": 216,
+    "events": 448,
+    "events_exposed": 13,
+    "hr": 0.937966,
+    "lo": 0.453827,
+    "hi": 1.93858,
+    "interpretable": false,
+    "trial": [1.01, 0.9, 1.14]
+  },
+  "C_LONG_6.3y": {
+    "label": "current, total use > 5 years vs never, 6.3y",
+    "n": 4567,
+    "n_exposed": 589,
+    "events": 463,
+    "events_exposed": 28,
+    "hr": 0.383983,
+    "lo": 0.245233,
+    "hi": 0.601237,
+    "interpretable": true,
+    "trial": [1.01, 0.9, 1.14]
+  },
+  "D_EVER_6.3y": {
+    "label": "ever vs never (same cycles and ages), 6.3y",
+    "n": 6714,
+    "n_exposed": 2736,
+    "events": 609,
+    "events_exposed": 174,
+    "hr": 0.557144,
+    "lo": 0.449436,
+    "hi": 0.690665,
+    "interpretable": true,
+    "trial": [1.01, 0.9, 1.14]
+  },
+  "E_FORMER_6.3y": {
+    "label": "former vs never, 6.3y",
+    "n": 5905,
+    "n_exposed": 1927,
+    "events": 568,
+    "events_exposed": 133,
+    "hr": 0.574149,
+    "lo": 0.462844,
+    "hi": 0.712221,
+    "interpretable": true,
+    "trial": [1.01, 0.9, 1.14]
+  },
+  "F_categories_18y": {
+    "label": "categories vs never, 18y",
+    "FORMER": {
+      "n": 1927,
+      "events": 401,
+      "hr": 0.749629,
+      "lo": 0.659325,
+      "hi": 0.852302
+    },
+    "CUR_LE2": {
+      "n": 90,
+      "events": 19,
+      "hr": 0.951598,
+      "lo": 0.567239,
+      "hi": 1.596397
+    },
+    "CUR_2_5": {
+      "n": 126,
+      "events": 23,
+      "hr": 0.927099,
+      "lo": 0.588666,
+      "hi": 1.460103
+    },
+    "CUR_5_10": {
+      "n": 168,
+      "events": 28,
+      "hr": 0.625107,
+      "lo": 0.437261,
+      "hi": 0.893652
+    },
+    "CUR_GT10": {
+      "n": 421,
+      "events": 121,
+      "hr": 0.916222,
+      "lo": 0.720687,
+      "hi": 1.164811
+    },
+    "CUR_UNK": {
+      "n": 4,
+      "events": 1,
+      "hr": 0.791122,
+      "lo": 0.167586,
+      "hi": 3.734658
+    },
+    "NEVER": {
+      "n": 3978,
+      "events": 1078
+    }
+  },
+  "interpretation": {
+    "primary": "B_NEW5_18y",
+    "verdict": "inconclusive"
+  }
+}

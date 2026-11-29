@@ -1,0 +1,7 @@
+phases=['C2T'] runs=5 max_workers=1
+s2_q1_M_qwen3.8:27b_default_t01 no_result 12.4 None None
+s2_q1_M_qwen3.8:27b_default_t02 no_result 7.5 None None
+s2_q1_M_qwen3.8:27b_default_t03 no_result 7.4 None None
+s2_q1_M_qwen3.8:27b_default_t04 no_result 7.1 None None
+s2_q1_M_qwen3.8:27b_default_t05 no_result 7.1 None None
+ALL_SUBMITTED_DONE

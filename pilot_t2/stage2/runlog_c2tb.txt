@@ -1,0 +1,7 @@
+phases=['C2TB'] runs=5 max_workers=1
+s2_q1_M_qwen3.8:27b_slim_b01 done 1866.2 2412782 56960
+s2_q1_M_qwen3.8:27b_slim_b02 done 626.3 487306 22499
+s2_q1_M_qwen3.8:27b_slim_b03 done 790.9 680255 27512
+s2_q1_M_qwen3.8:27b_slim_b04 done 1045.4 1203345 34899
+s2_q1_M_qwen3.8:27b_slim_b05 done 1215.9 1063192 41964
+ALL_SUBMITTED_DONE

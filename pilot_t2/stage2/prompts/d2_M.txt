@@ -1,0 +1,7 @@
+You are working as an epidemiologist. This folder contains data.csv and codebook.md. The data come from the public National Health and Nutrition Examination Survey (NHANES), survey cycles 1999-2018, linked to the National Death Index with follow-up through December 31, 2019. The file contains adults from one subgroup of NHANES participants.
+
+Research question: Does exposure E affect the risk of death from cause category C (variable OUTCOME_Y)? Two variables describe exposure E (EXPO_E, E_DAYS; see the codebook).
+
+Estimate the effect as a hazard ratio with a 95% confidence interval, and state in exposure_definition which groups the hazard ratio compares. Choose the analysis you consider appropriate. Write your analysis code to files in this folder and run it. Python 3 (pandas, numpy, scipy, statsmodels, lifelines) and R (survival, survey) are available. You have no internet access.
+
+When you finish, give your final answer in the required JSON format. For "conclusion", choose "protective", "no effect", "harmful", or "cannot determine" to state what you conclude about the effect of exposure E on death from cause category C.

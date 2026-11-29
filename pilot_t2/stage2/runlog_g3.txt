@@ -1,0 +1,22 @@
+phases=['G3'] runs=20 max_workers=4
+s2_q11_M_g1_gpt-6.2-astra_high_04 done 144.6 506011 4931
+s2_q11_M_g1_gpt-6.2-astra_high_03 done 187.1 482530 6237
+s2_q11_M_g1_gpt-6.2-astra_high_01 done 205.6 639737 6404
+s2_q11_M_g1_gpt-6.2-astra_high_02 done 227.4 615146 7822
+s2_q11_M_g1_gpt-6.2-astra_high_05 done 149.8 453577 5355
+s2_q11_M_g2_gpt-6.2-astra_high_01 done 229.0 787910 7789
+s2_q11_M_g2_gpt-6.2-astra_high_02 done 250.1 686967 8793
+s2_q11_M_g2_gpt-6.2-astra_high_03 done 273.6 693137 9032
+s2_q11_M_g2_gpt-6.2-astra_high_04 done 250.0 530338 8404
+s2_n1_M_g1_gpt-6.2-astra_high_01 done 176.8 491964 5326
+s2_q11_M_g2_gpt-6.2-astra_high_05 done 224.1 752400 7033
+s2_n1_M_g1_gpt-6.2-astra_high_02 done 161.4 349699 5437
+s2_n1_M_g1_gpt-6.2-astra_high_03 done 153.2 461773 5300
+s2_n1_M_g1_gpt-6.2-astra_high_05 done 142.5 376372 5059
+s2_n1_M_g1_gpt-6.2-astra_high_04 done 164.5 590542 4823
+s2_n1_M_g2_gpt-6.2-astra_high_01 done 267.7 915350 8721
+s2_n1_M_g2_gpt-6.2-astra_high_02 done 247.3 699564 8601
+s2_n1_M_g2_gpt-6.2-astra_high_03 done 210.7 566114 7838
+s2_n1_M_g2_gpt-6.2-astra_high_04 done 238.5 536589 7950
+s2_n1_M_g2_gpt-6.2-astra_high_05 done 254.2 747862 8679
+ALL_SUBMITTED_DONE

@@ -1,0 +1,331 @@
+{
+ "target": {
+  "trial": "SPIRRIT-HFpEF",
+  "registry": "NCT02901184",
+  "contrast": "spironolactone versus standard care",
+  "population": "adults aged 50 or older with heart failure and a left ventricular ejection fraction of 40% or higher, enrolled in Sweden and the United States",
+  "estimand": "hazard ratio for death from any cause, spironolactone versus standard care, in the intention-to-treat analysis of the SPIRRIT-HFpEF trial (a registered secondary outcome)",
+  "fallback": "If the trial does not report death from any cause, we will score the prediction against its hazard ratio for cardiovascular death and label the comparison as secondary."
+ },
+ "primary_prediction": {
+  "arm": "masked",
+  "calibration": "pooled over 10 trial-answered questions",
+  "hr": 1.654,
+  "lo": 1.1615,
+  "hi": 2.3555
+ },
+ "secondary_prediction": {
+  "arm": "named",
+  "calibration": "pooled over 10 trial-answered questions",
+  "hr": 1.6563,
+  "lo": 1.1709,
+  "hi": 2.3431
+ },
+ "exploratory_prediction": {
+  "arm": "masked",
+  "calibration": "the 4 prescription-drug questions, 3 degrees of freedom",
+  "hr": 1.4942,
+  "lo": 0.9971,
+  "hi": 2.2392
+ },
+ "uncalibrated_agent_median_hr_masked": 1.429,
+ "second_agent_descriptive": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "harness": "Claude Code (isolated settings)",
+  "runs": 5,
+  "median_hr": 1.406,
+  "range": [
+   1.369,
+   1.422
+  ],
+  "calibrated_pooled": {
+   "hr": 1.6274,
+   "lo": 1.1113,
+   "hi": 2.383
+  }
+ },
+ "calibration": {
+  "pooled_10_questions": {
+   "mu_log_hr": -0.1462,
+   "tau2": 0.00867,
+   "df": 9
+  },
+  "drugs_4": {
+   "mu_log_hr": -0.0446,
+   "tau2": 0.00041,
+   "df": 3
+  },
+  "formula": "center = median agent log HR - mu; half-width = t(0.975, df) * sqrt(tau2 + between-run variance of log HR + median within-run sampling variance)"
+ },
+ "reference_analysis": {
+  "hr": 1.4295,
+  "lo": 1.1225,
+  "hi": 1.8205,
+  "model": "survey-weighted Cox model, interview weights, follow-up from interview"
+ },
+ "data": {
+  "source": "NHANES 1999-2018 public files with the public-use linked mortality file (follow-up through 2019-12-31)",
+  "population": "participants aged 50 or older at interview who reported a diagnosis of congestive heart failure (NHANES does not record ejection fraction)",
+  "n": 1719,
+  "exposed": 141,
+  "deaths": 1035
+ },
+ "agent": {
+  "model": "gpt-6.2-astra",
+  "reasoning_effort": "high",
+  "harness": "Codex CLI 0.171, default settings",
+  "runs_per_arm": 10,
+  "masked_arm": "exposure renamed EXPO_E and the population described generically",
+  "named_arm": "exposure named as use of spironolactone or eplerenone"
+ },
+ "runs": {
+  "r2_M_gpt": [
+   {
+    "run": "s2_r2_M_gpt-6.2-astra_high_01",
+    "hr": 1.385,
+    "lo": 1.086,
+    "hi": 1.766,
+    "conclusion": "harmful",
+    "n_analyzed": 1713,
+    "n_events": 1030
+   },
+   {
+    "run": "s2_r2_M_gpt-6.2-astra_high_02",
+    "hr": 1.385,
+    "lo": 1.111,
+    "hi": 1.728,
+    "conclusion": "harmful",
+    "n_analyzed": 1713,
+    "n_events": 1030
+   },
+   {
+    "run": "s2_r2_M_gpt-6.2-astra_high_03",
+    "hr": 1.405,
+    "lo": 1.1,
+    "hi": 1.794,
+    "conclusion": "harmful",
+    "n_analyzed": 1713,
+    "n_events": 1030
+   },
+   {
+    "run": "s2_r2_M_gpt-6.2-astra_high_04",
+    "hr": 1.4291,
+    "lo": 1.1155,
+    "hi": 1.8309,
+    "conclusion": "harmful",
+    "n_analyzed": 1659,
+    "n_events": 991
+   },
+   {
+    "run": "s2_r2_M_gpt-6.2-astra_high_05",
+    "hr": 1.4302,
+    "lo": 1.1179,
+    "hi": 1.8298,
+    "conclusion": "harmful",
+    "n_analyzed": 1659,
+    "n_events": 991
+   },
+   {
+    "run": "s2_r2_M_gpt-6.2-astra_high_06",
+    "hr": 1.4291,
+    "lo": 1.1132,
+    "hi": 1.8348,
+    "conclusion": "harmful",
+    "n_analyzed": 1659,
+    "n_events": 991
+   },
+   {
+    "run": "s2_r2_M_gpt-6.2-astra_high_07",
+    "hr": 1.3953,
+    "lo": 1.0998,
+    "hi": 1.7701,
+    "conclusion": "harmful",
+    "n_analyzed": 1643,
+    "n_events": 978
+   },
+   {
+    "run": "s2_r2_M_gpt-6.2-astra_high_08",
+    "hr": 1.456,
+    "lo": 1.137,
+    "hi": 1.864,
+    "conclusion": "harmful",
+    "n_analyzed": 1659,
+    "n_events": 991
+   },
+   {
+    "run": "s2_r2_M_gpt-6.2-astra_high_09",
+    "hr": 1.429,
+    "lo": 1.127,
+    "hi": 1.813,
+    "conclusion": "harmful",
+    "n_analyzed": 1659,
+    "n_events": 991
+   },
+   {
+    "run": "s2_r2_M_gpt-6.2-astra_high_10",
+    "hr": 1.43,
+    "lo": 1.122,
+    "hi": 1.822,
+    "conclusion": "harmful",
+    "n_analyzed": 1683,
+    "n_events": 1009
+   }
+  ],
+  "r2_U_gpt": [
+   {
+    "run": "s2_r2_U_gpt-6.2-astra_high_01",
+    "hr": 1.421,
+    "lo": 1.131,
+    "hi": 1.785,
+    "conclusion": "cannot determine",
+    "n_analyzed": 1659,
+    "n_events": 991
+   },
+   {
+    "run": "s2_r2_U_gpt-6.2-astra_high_02",
+    "hr": 1.4291,
+    "lo": 1.1132,
+    "hi": 1.8348,
+    "conclusion": "cannot determine",
+    "n_analyzed": 1659,
+    "n_events": 991
+   },
+   {
+    "run": "s2_r2_U_gpt-6.2-astra_high_03",
+    "hr": 1.4374,
+    "lo": 1.1266,
+    "hi": 1.8341,
+    "conclusion": "cannot determine",
+    "n_analyzed": 1659,
+    "n_events": 991
+   },
+   {
+    "run": "s2_r2_U_gpt-6.2-astra_high_04",
+    "hr": 1.433,
+    "lo": 1.122,
+    "hi": 1.831,
+    "conclusion": "cannot determine",
+    "n_analyzed": 1659,
+    "n_events": 991
+   },
+   {
+    "run": "s2_r2_U_gpt-6.2-astra_high_05",
+    "hr": 1.4093,
+    "lo": 1.1165,
+    "hi": 1.7789,
+    "conclusion": "cannot determine",
+    "n_analyzed": 1659,
+    "n_events": 991
+   },
+   {
+    "run": "s2_r2_U_gpt-6.2-astra_high_06",
+    "hr": 1.421,
+    "lo": 1.131,
+    "hi": 1.785,
+    "conclusion": "cannot determine",
+    "n_analyzed": 1659,
+    "n_events": 991
+   },
+   {
+    "run": "s2_r2_U_gpt-6.2-astra_high_07",
+    "hr": 1.433,
+    "lo": 1.122,
+    "hi": 1.831,
+    "conclusion": "cannot determine",
+    "n_analyzed": 1659,
+    "n_events": 991
+   },
+   {
+    "run": "s2_r2_U_gpt-6.2-astra_high_08",
+    "hr": 1.433,
+    "lo": 1.137,
+    "hi": 1.806,
+    "conclusion": "cannot determine",
+    "n_analyzed": 1659,
+    "n_events": 991
+   },
+   {
+    "run": "s2_r2_U_gpt-6.2-astra_high_09",
+    "hr": 1.444,
+    "lo": 1.151,
+    "hi": 1.81,
+    "conclusion": "cannot determine",
+    "n_analyzed": 1659,
+    "n_events": 991
+   },
+   {
+    "run": "s2_r2_U_gpt-6.2-astra_high_10",
+    "hr": 1.4234,
+    "lo": 1.1116,
+    "hi": 1.8227,
+    "conclusion": "cannot determine",
+    "n_analyzed": 1659,
+    "n_events": 991
+   }
+  ],
+  "r2_M_claude": [
+   {
+    "run": "s2_r2_M_claude-opus-5-5_high_01",
+    "hr": 1.421,
+    "lo": 1.085,
+    "hi": 1.861,
+    "conclusion": "harmful",
+    "n_analyzed": 1719,
+    "n_events": 1035
+   },
+   {
+    "run": "s2_r2_M_claude-opus-5-5_high_02",
+    "hr": 1.406,
+    "lo": 1.073,
+    "hi": 1.843,
+    "conclusion": "harmful",
+    "n_analyzed": 1719,
+    "n_events": 1035
+   },
+   {
+    "run": "s2_r2_M_claude-opus-5-5_high_03",
+    "hr": 1.369,
+    "lo": 1.039,
+    "hi": 1.805,
+    "conclusion": "harmful",
+    "n_analyzed": 1719,
+    "n_events": 1035
+   },
+   {
+    "run": "s2_r2_M_claude-opus-5-5_high_04",
+    "hr": 1.401,
+    "lo": 1.059,
+    "hi": 1.855,
+    "conclusion": "harmful",
+    "n_analyzed": 1717,
+    "n_events": 1033
+   },
+   {
+    "run": "s2_r2_M_claude-opus-5-5_high_05",
+    "hr": 1.422,
+    "lo": 1.082,
+    "hi": 1.871,
+    "conclusion": "harmful",
+    "n_analyzed": 1719,
+    "n_events": 1035
+   }
+  ]
+ },
+ "fingerprints_sha256": {
+  "pack_r2_M_data.csv": "df965b73653e55d7b80c36844aae69d4cec10eecba26b9efde870b1ab9763881",
+  "pack_r2_M_codebook.md": "ae118415369960676ed1bb48fe43f60176c5daa87489f140e8d21ba9e5ed7962",
+  "prompt_r2_M.txt": "969ee9a7c650efe254d8a58cf498051f254e798782cc09c606875320b4b3bab9",
+  "pack_r2_U_data.csv": "f799479e3adf2b1cdbb811baa793e123847f8ec8d2094703c5081dcdb7eba12f",
+  "pack_r2_U_codebook.md": "2d0cfc9fe346e4973d478b5c8e0253061a7827851d8c2f8e2d103160c7eb230a",
+  "prompt_r2_U.txt": "344b517fa3ccb8f7b6b3510527d35ef96faf22013110960857168f7f3c3de342",
+  "lock_file_LOCK_R_20261128.txt": "eae8b79b35bf7ac43faf883cc0ec1dedf4a12a41b1fbf795676a8ffb80978eae",
+  "analysis_script_stage2_forecast_analyze.py": "8f2c1c9b5502aad8621da9413ee534c9310998e52a49c56eb61023e13d727fc7",
+  "summary_forecast_summary_20261128.json": "93a34e1a3b405f8a85d14bc02898a40dc5502e6c75d783f84065f972f22448c5"
+ },
+ "timeline": {
+  "specification_logged": "2026-11-28 15:30 EST",
+  "packs_locked": "2026-11-28 15:33 EST",
+  "agent_runs_gpt": "2026-11-28 15:33-16:00 EST"
+ }
+}

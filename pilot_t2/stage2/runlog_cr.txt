@@ -1,0 +1,17 @@
+cli=2.1.331 (Claude Code) runs=15 max_workers=2
+s2_r2_M_claude-opus-5-5_high_01 done 54.8 94588 6259 0.26822559999999995
+s2_r1_M_claude-opus-5-5_high_01 done 79.7 132802 8032 0.3984324
+s2_r3_M_claude-opus-5-5_high_01 done 64.9 117360 6740 0.301424
+s2_r1_M_claude-opus-5-5_high_02 done 97.8 315780 9352 0.4385479999999999
+s2_r2_M_claude-opus-5-5_high_02 done 73.7 172832 7396 0.33993439999999997
+s2_r3_M_claude-opus-5-5_high_02 done 73.8 190568 7874 0.3556336
+s2_r1_M_claude-opus-5-5_high_03 done 86.3 188710 8433 0.360082
+s2_r2_M_claude-opus-5-5_high_03 done 40.3 72450 4471 0.205246
+s2_r3_M_claude-opus-5-5_high_03 done 69.2 136740 7129 0.306312
+s2_r1_M_claude-opus-5-5_high_04 done 62.6 160244 6753 0.3011488
+s2_r2_M_claude-opus-5-5_high_04 done 43.0 52362 5041 0.2080844
+s2_r3_M_claude-opus-5-5_high_04 done 79.2 210332 7978 0.3605144
+s2_r1_M_claude-opus-5-5_high_05 done 70.8 164805 7401 0.320821
+s2_r2_M_claude-opus-5-5_high_05 done 43.6 94276 4595 0.2245472
+s2_r3_M_claude-opus-5-5_high_05 done 63.1 117713 6787 0.32269060000000005
+ALL_SUBMITTED_DONE

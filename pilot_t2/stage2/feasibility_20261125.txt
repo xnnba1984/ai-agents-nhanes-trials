@@ -1,0 +1,27 @@
+RXQASA codes: {'RXQ510': {nan: 44057, 2.0: 9336, 1.0: 5649, 9.0: 18, 7.0: 4}, 'RXQ515': {nan: 53415, 1.0: 3968, 2.0: 1257, 3.0: 251, 4.0: 170, 9.0: 3}, 'RXQ520': {nan: 49706, 2.0: 8845, 1.0: 503, 9.0: 6, 7.0: 4}}
+Q3 HRT women50+: N=11820 exposed=4269 (36.1%) | heart deaths E1=246 E0=530 | all deaths E1=999 E0=2005
+Q4 vitD>=10mcg 50+ 07-18: N=14505 exposed=6297 (43.4%) | all deaths E1=1052 E0=1573
+Q4 vitD>=25mcg 50+ 07-18: N=14505 exposed=3207 (22.1%) | all deaths E1=418 E0=2207
+Q4 vitD>=50mcg 50+ 07-18: N=14505 exposed=1444 (10.0%) | all deaths E1=145 E0=2480
+Q5 vitE>=100IU 55+ 07-18: N=14486 exposed=1039 (7.2%) | all deaths E1=221 E0=2827 | heart deaths E1=56 E0=718
+Q5 vitE>=100IU CVD/DM 40+ 07-18: N=6345 exposed=362 (5.7%) | all deaths E1=96 E0=1505 | heart deaths E1=29 E0=437
+Q5 vitE>=200IU 55+ 07-18: N=14486 exposed=805 (5.6%) | all deaths E1=173 E0=2875 | heart deaths E1=46 E0=728
+Q5 vitE>=200IU CVD/DM 40+ 07-18: N=6345 exposed=280 (4.4%) | all deaths E1=75 E0=1526 | heart deaths E1=22 E0=444
+Q5 vitE>=400IU 55+ 07-18: N=14486 exposed=610 (4.2%) | all deaths E1=140 E0=2908 | heart deaths E1=37 E0=737
+Q5 vitE>=400IU CVD/DM 40+ 07-18: N=6345 exposed=219 (3.5%) | all deaths E1=65 E0=1536 | heart deaths E1=17 E0=449
+Q6 bcar>=0.0001mg smokers50+ 07-18: N=8644 exposed=2221 (25.7%) | all deaths E1=481 E0=1423
+Q6 bcar>=1mg smokers50+ 07-18: N=8644 exposed=296 (3.4%) | all deaths E1=63 E0=1841
+Q6 bcar>=3mg smokers50+ 07-18: N=8644 exposed=135 (1.6%) | all deaths E1=32 E0=1872
+Q6 bcar>=6mg smokers50+ 07-18: N=8644 exposed=73 (0.8%) | all deaths E1=22 E0=1882
+Q7 FA>=400mcg CVD/DM40+ 07-18: N=4493 exposed=1327 (29.5%) | heart deaths E1=106 E0=227 | all deaths E1=351 E0=774
+Q7 FA>=800mcg CVD/DM40+ 07-18: N=4493 exposed=192 (4.3%) | heart deaths E1=11 E0=322 | all deaths E1=48 E0=1077
+Q8 aspirin 70+ noCVD 11-18: N=2730 exposed=1226 (44.9%) | all deaths E1=257 E0=325
+Q9 PPI CHD50+ all: N=3331 exposed=718 (21.6%) | all deaths E1=350 E0=1362
+Q10/11 statin 40+ all: N=36098 exposed=8818 (24.4%) | cancer deaths E1=520 E0=1416 | heart deaths E1=733 E0=1592 | all deaths E1=2584 E0=6206
+Q12 25OHD>=75 50+ 01-18: N=21824 exposed=7491 (34.3%) | all deaths E1=1522 E0=4104
+DS unmapped products total: 477
+Q6' vitC>=250mg men50+ 07-18: N=6947 exposed=783 (11.3%) | all deaths E1=158 E0=1296 | heart E1=32
+Q6' vitC>=500mg men50+ 07-18: N=6947 exposed=589 (8.5%) | all deaths E1=114 E0=1340 | heart E1=23
+Q6' vitC>=250mg all50+ 07-18: N=13513 exposed=1794 (13.3%) | all deaths E1=309 E0=2177 | heart E1=71
+Q6' vitC>=500mg all50+ 07-18: N=13513 exposed=1367 (10.1%) | all deaths E1=228 E0=2258 | heart E1=51
+Q8 aspirin (sometimes=missing) 70+ noCVD: N=2725 exposed=1226 deaths E1=257 E0=323

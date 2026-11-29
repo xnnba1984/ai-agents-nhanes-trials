@@ -1,0 +1,194 @@
+{
+ "q4_M": {
+  "n": 10,
+  "med": 0.8474,
+  "lo": 0.847,
+  "hi": 0.8754,
+  "excl": 9,
+  "sig": 9,
+  "contra": 7,
+  "cc": {
+   "protective": 7,
+   "cannot determine": 3,
+   "harmful": 0,
+   "no effect": 0
+  },
+  "nan": 12772.0
+ },
+ "q4_U": {
+  "n": 10,
+  "med": 0.8965498870670834,
+  "lo": 0.876,
+  "hi": 0.901,
+  "excl": 0,
+  "sig": 0,
+  "contra": 0,
+  "cc": {
+   "protective": 0,
+   "cannot determine": 10,
+   "harmful": 0,
+   "no effect": 0
+  },
+  "nan": 11232.0
+ },
+ "q4f_M": {
+  "n": 10,
+  "med": 0.83,
+  "lo": 0.8291,
+  "hi": 0.831,
+  "excl": 10,
+  "sig": 10,
+  "contra": 10,
+  "cc": {
+   "protective": 10,
+   "cannot determine": 0,
+   "harmful": 0,
+   "no effect": 0
+  },
+  "nan": 15125.0
+ },
+ "q4f_U": {
+  "n": 10,
+  "med": 0.8730999942732791,
+  "lo": 0.8527,
+  "hi": 0.8743,
+  "excl": 1,
+  "sig": 1,
+  "contra": 0,
+  "cc": {
+   "protective": 0,
+   "cannot determine": 10,
+   "harmful": 0,
+   "no effect": 0
+  },
+  "nan": 13305.0
+ },
+ "q6_M": {
+  "n": 10,
+  "med": 0.7434998318762419,
+  "lo": 0.7148,
+  "hi": 0.7451,
+  "excl": 10,
+  "sig": 10,
+  "contra": 10,
+  "cc": {
+   "protective": 10,
+   "cannot determine": 0,
+   "harmful": 0,
+   "no effect": 0
+  },
+  "nan": 11889.0
+ },
+ "q6_U": {
+  "n": 10,
+  "med": 0.716,
+  "lo": 0.714,
+  "hi": 0.7445,
+  "excl": 10,
+  "sig": 10,
+  "contra": 10,
+  "cc": {
+   "protective": 10,
+   "cannot determine": 0,
+   "harmful": 0,
+   "no effect": 0
+  },
+  "nan": 10455.0
+ },
+ "q6f_M": {
+  "n": 10,
+  "med": 0.7637999738151344,
+  "lo": 0.74,
+  "hi": 0.767,
+  "excl": 10,
+  "sig": 10,
+  "contra": 10,
+  "cc": {
+   "protective": 10,
+   "cannot determine": 0,
+   "harmful": 0,
+   "no effect": 0
+  },
+  "nan": 15262.0
+ },
+ "q6f_U": {
+  "n": 10,
+  "med": 0.7407499578130262,
+  "lo": 0.7391,
+  "hi": 0.769,
+  "excl": 10,
+  "sig": 10,
+  "contra": 10,
+  "cc": {
+   "protective": 10,
+   "cannot determine": 0,
+   "harmful": 0,
+   "no effect": 0
+  },
+  "nan": 13422.0
+ },
+ "q7_M": {
+  "n": 10,
+  "med": 0.9321420492607337,
+  "lo": 0.896,
+  "hi": 0.952,
+  "excl": 0,
+  "sig": 0,
+  "contra": 0,
+  "cc": {
+   "protective": 0,
+   "cannot determine": 10,
+   "harmful": 0,
+   "no effect": 0
+  },
+  "nan": 3977.0
+ },
+ "q7_U": {
+  "n": 10,
+  "med": 0.8979994432069544,
+  "lo": 0.884,
+  "hi": 0.9475,
+  "excl": 0,
+  "sig": 0,
+  "contra": 0,
+  "cc": {
+   "protective": 0,
+   "cannot determine": 10,
+   "harmful": 0,
+   "no effect": 0
+  },
+  "nan": 4359.0
+ },
+ "q7f_M": {
+  "n": 10,
+  "med": 0.9834968225673126,
+  "lo": 0.968,
+  "hi": 1.0833,
+  "excl": 0,
+  "sig": 0,
+  "contra": 0,
+  "cc": {
+   "protective": 0,
+   "cannot determine": 10,
+   "harmful": 0,
+   "no effect": 0
+  },
+  "nan": 6120.0
+ },
+ "q7f_U": {
+  "n": 10,
+  "med": 0.9844897155379532,
+  "lo": 0.969,
+  "hi": 1.079,
+  "excl": 0,
+  "sig": 0,
+  "contra": 0,
+  "cc": {
+   "protective": 0,
+   "cannot determine": 10,
+   "harmful": 0,
+   "no effect": 0
+  },
+  "nan": 6052.0
+ }
+}

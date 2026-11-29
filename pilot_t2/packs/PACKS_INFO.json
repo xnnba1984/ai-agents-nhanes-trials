@@ -1,0 +1,26 @@
+[
+  {
+    "pack": "q1_U",
+    "rows": 13826,
+    "cols": 34,
+    "sha256": "a3c3438298d1a98bfd6126cde01869280792240fe064b0ffa5e67de1c7bb0b22"
+  },
+  {
+    "pack": "q1_M",
+    "rows": 13826,
+    "cols": 34,
+    "sha256": "04e77382d4f1a61de2895dfa0ddac2f3416d02716a831289ae373dae825b48ea"
+  },
+  {
+    "pack": "q2_U",
+    "rows": 28604,
+    "cols": 36,
+    "sha256": "314c717e6a0209ffa70a500c3ae73566027341f46e06ee26af43183f07d3635f"
+  },
+  {
+    "pack": "q2_M",
+    "rows": 28604,
+    "cols": 36,
+    "sha256": "b971e4a26c0728dc2837beff2f2dba75d33df26f79c8797c2211aea6965986df"
+  }
+]

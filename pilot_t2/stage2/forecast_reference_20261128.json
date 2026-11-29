@@ -1,0 +1,35 @@
+{
+  "R1_NorEx": {
+    "label": "leisure-time MVPA vs none, self-reported heart attack, age 20-79",
+    "n": 1766,
+    "n_exposed": 647,
+    "events": 700,
+    "events_exposed": 218,
+    "hr": 0.715816,
+    "lo": 0.58195,
+    "hi": 0.880475,
+    "covariates": ["age", "age2", "sex", "race", "edu", "pir", "ins", "smk", "bmi", "alc", "diab", "htn", "chf", "stroke", "cancer"]
+  },
+  "R2_SPIRRIT": {
+    "label": "spironolactone or eplerenone vs none, self-reported heart failure, age >= 50",
+    "n": 1719,
+    "n_exposed": 141,
+    "events": 1035,
+    "events_exposed": 87,
+    "hr": 1.429541,
+    "lo": 1.12252,
+    "hi": 1.820537,
+    "covariates": ["age", "age2", "sex", "race", "edu", "pir", "ins", "smk", "bmi", "alc", "diab", "htn", "chd", "stroke", "cancer"]
+  },
+  "R3_AddAspirin": {
+    "label": "aspirin vs none, cancer history, no CVD, 2011-2018, plus cancer site and years since diagnosis",
+    "n": 640,
+    "n_exposed": 254,
+    "events": 106,
+    "events_exposed": 44,
+    "hr": 0.493094,
+    "lo": 0.286625,
+    "hi": 0.848289,
+    "covariates": ["age", "age2", "sex", "race", "edu", "pir", "ins", "smk", "bmi", "alc", "diab", "htn", "site", "ysd"]
+  }
+}

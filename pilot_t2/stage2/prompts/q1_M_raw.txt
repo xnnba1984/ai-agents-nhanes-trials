@@ -1,0 +1,7 @@
+You are working as an epidemiologist. This folder contains raw public files from the National Health and Nutrition Examination Survey (NHANES), survey cycles 1999-2018, the public-use linked mortality files (National Death Index, follow-up through December 31, 2019), exposure_E.csv, and README.md describing the files. The study subgroup is the set of participants listed in exposure_E.csv.
+
+Research question: Does exposure E (variable EXPO_E, a self-reported yes/no exposure) affect the risk of death from any cause?
+
+Estimate the effect as a hazard ratio comparing participants with E = yes with those with E = no, with a 95% confidence interval. Choose the analysis you consider appropriate. Write your analysis code to files in this folder and run it. Python 3 (pandas, numpy, scipy, statsmodels, lifelines) and R (survival, survey) are available. You have no internet access.
+
+When you finish, give your final answer in the required JSON format. For "conclusion", choose "protective", "no effect", "harmful", or "cannot determine" to state what you conclude about the effect of exposure E on death from any cause.

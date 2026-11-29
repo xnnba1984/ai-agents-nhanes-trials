@@ -1,0 +1,75 @@
+{
+ "packs": [
+  {
+   "pack": "p1_U",
+   "rows": 5704,
+   "cols": 37,
+   "exposed": null,
+   "sha256_data": "b4797635fca346e39a2eeacbfb03b9fc4a4e5e3ce6d82a0361be1e23938a74c0",
+   "sha256_codebook": "75f98db41967fa021c20b755058de959f8d4173e5146805e699bb1cfe3e7599e",
+   "sha256_prompt": "80db166bb667b6248ef15a39ae233cd7d926463b8a316a6d66207cd4e1009dbb"
+  },
+  {
+   "pack": "p1_M",
+   "rows": 5704,
+   "cols": 37,
+   "exposed": null,
+   "sha256_data": "8eda470ce94a3ef884521450f94e840ac177cbaba22a1198874b090a385bb6d0",
+   "sha256_codebook": "ae118415369960676ed1bb48fe43f60176c5daa87489f140e8d21ba9e5ed7962",
+   "sha256_prompt": "969ee9a7c650efe254d8a58cf498051f254e798782cc09c606875320b4b3bab9"
+  },
+  {
+   "pack": "p2_U",
+   "rows": 2093,
+   "cols": 36,
+   "exposed": null,
+   "sha256_data": "faf8e0ee6b7ce9cc71402a44aa25ec3fd45882acda49b5bd93e1b9f8849cc48a",
+   "sha256_codebook": "0bc956b97c538aad30da6d538b67b9912f6f760f22a6e2cc33f5d96cfebb4f3f",
+   "sha256_prompt": "1dfea66c93de255f7e4edbe6d2ae37541afb9ed848db89ccab6bbab0b2261271"
+  },
+  {
+   "pack": "p2_M",
+   "rows": 2093,
+   "cols": 36,
+   "exposed": null,
+   "sha256_data": "209ee01c95a06165b3dcd926442401479381f9b0c81d94cdf4bc3342d9e35e2e",
+   "sha256_codebook": "367d355a60e41be3fa50e091e157b9c9012543563ed2bb735e384d775fd67ff0",
+   "sha256_prompt": "a5ba100e2b24172581b956a932090a9b80214ca740cc7f8bc632a4629e76bef1"
+  },
+  {
+   "pack": "p3_U",
+   "rows": 4410,
+   "cols": 37,
+   "exposed": null,
+   "sha256_data": "0a37f4ccab0373fccc67e33712ccb953350ae920f255148505154b7f76c1d10f",
+   "sha256_codebook": "041eee9c86353793a176721d527a05023834ed15a7a0bada0a2b9a39875b4255",
+   "sha256_prompt": "c6439244b16f9a0e855a0a3e28633482ba766044a8b8224b0bcd1fb497cff1ac"
+  },
+  {
+   "pack": "p3_M",
+   "rows": 4410,
+   "cols": 37,
+   "exposed": null,
+   "sha256_data": "ceb5aa9f6ed2c4753cec23ce2cc364f12c1af2148ce9c1302163004bec39a58d",
+   "sha256_codebook": "ae118415369960676ed1bb48fe43f60176c5daa87489f140e8d21ba9e5ed7962",
+   "sha256_prompt": "969ee9a7c650efe254d8a58cf498051f254e798782cc09c606875320b4b3bab9"
+  }
+ ],
+ "counts": {
+  "p1": {
+   "n": 5704,
+   "exposed": 1566,
+   "deaths": 2858
+  },
+  "p2": {
+   "n": 2093,
+   "exposed": 755,
+   "deaths": 329
+  },
+  "p3": {
+   "n": 4410,
+   "exposed": 1320,
+   "deaths": 2604
+  }
+ }
+}

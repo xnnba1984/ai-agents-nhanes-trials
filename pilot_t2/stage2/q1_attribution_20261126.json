@@ -1,0 +1,245 @@
+{
+  "path_A": {
+    "P0": {
+      "label": "reference: exam weights and follow-up, missing categories",
+      "n": 11820,
+      "events": 3004,
+      "hr": 0.768281,
+      "lo": 0.70275,
+      "hi": 0.839922,
+      "log_hr": -0.2636,
+      "se": 0.045486,
+      "covariates": ["age", "age2", "race", "edu", "pir", "ins", "smk", "bmi", "alc", "diab", "htn", "chd", "stroke", "cancer"]
+    },
+    "P1": {
+      "label": "+ interview weights (4-year for 1999-2002) and follow-up from the interview",
+      "n": 11820,
+      "events": 3004,
+      "hr": 0.759474,
+      "lo": 0.692808,
+      "hi": 0.832556,
+      "log_hr": -0.275129,
+      "se": 0.046874,
+      "covariates": ["age", "age2", "race", "edu", "pir", "ins", "smk", "bmi", "alc", "diab", "htn", "chd", "stroke", "cancer"],
+      "step_change_log": -0.011529
+    },
+    "P2": {
+      "label": "+ WTINT2YR for every cycle",
+      "n": 11820,
+      "events": 3004,
+      "hr": 0.758714,
+      "lo": 0.692188,
+      "hi": 0.831634,
+      "log_hr": -0.27613,
+      "se": 0.04682,
+      "covariates": ["age", "age2", "race", "edu", "pir", "ins", "smk", "bmi", "alc", "diab", "htn", "chd", "stroke", "cancer"],
+      "step_change_log": -0.001002
+    },
+    "P3": {
+      "label": "+ restrict to qwen complete cases",
+      "n": 9853,
+      "events": 2366,
+      "hr": 0.752501,
+      "lo": 0.680496,
+      "hi": 0.832125,
+      "log_hr": -0.284353,
+      "se": 0.051316,
+      "covariates": ["age", "age2", "race", "edu", "pir", "ins", "smk", "bmi", "alc", "diab", "htn", "chd", "stroke", "cancer"],
+      "step_change_log": -0.008223
+    },
+    "P4": {
+      "label": "+ drop alcohol and insurance",
+      "n": 9853,
+      "events": 2366,
+      "hr": 0.744863,
+      "lo": 0.674752,
+      "hi": 0.82226,
+      "log_hr": -0.294554,
+      "se": 0.050436,
+      "covariates": ["age", "age2", "race", "edu", "pir", "smk", "bmi", "diab", "htn", "chd", "stroke", "cancer"],
+      "step_change_log": -0.010201
+    },
+    "P5": {
+      "label": "+ drop age squared",
+      "n": 9853,
+      "events": 2366,
+      "hr": 0.725937,
+      "lo": 0.657361,
+      "hi": 0.801668,
+      "log_hr": -0.320292,
+      "se": 0.050628,
+      "covariates": ["age", "race", "edu", "pir", "smk", "bmi", "diab", "htn", "chd", "stroke", "cancer"],
+      "step_change_log": -0.025737
+    },
+    "P6": {
+      "label": "+ qwen covariate coding (= qwen-like)",
+      "n": 9853,
+      "events": 2366,
+      "hr": 0.723699,
+      "lo": 0.658117,
+      "hi": 0.795816,
+      "log_hr": -0.32338,
+      "se": 0.048465,
+      "covariates": ["q_age", "q_race", "q_edu", "q_pir", "q_mar", "q_bmi", "q_smk", "q_diab", "q_htn", "q_chd", "q_mi", "q_stroke", "q_cancer"],
+      "step_change_log": -0.003088
+    }
+  },
+  "path_B": {
+    "B1": {
+      "label": "qwen-like + exam weights and follow-up",
+      "n": 9853,
+      "events": 2366,
+      "hr": 0.730635,
+      "lo": 0.664714,
+      "hi": 0.803094,
+      "log_hr": -0.313841,
+      "se": 0.048244,
+      "covariates": ["q_age", "q_race", "q_edu", "q_pir", "q_mar", "q_bmi", "q_smk", "q_diab", "q_htn", "q_chd", "q_mi", "q_stroke", "q_cancer"],
+      "change_vs_P6_log": 0.009539
+    },
+    "B2": {
+      "label": "qwen-like + alcohol",
+      "n": 9853,
+      "events": 2366,
+      "hr": 0.729954,
+      "lo": 0.662604,
+      "hi": 0.80415,
+      "log_hr": -0.314773,
+      "se": 0.04939,
+      "covariates": ["q_age", "q_race", "q_edu", "q_pir", "q_mar", "q_bmi", "q_smk", "q_diab", "q_htn", "q_chd", "q_mi", "q_stroke", "q_cancer", "alc"],
+      "change_vs_P6_log": 0.008606
+    },
+    "B3": {
+      "label": "qwen-like + insurance",
+      "n": 9853,
+      "events": 2366,
+      "hr": 0.723361,
+      "lo": 0.657655,
+      "hi": 0.795633,
+      "log_hr": -0.323846,
+      "se": 0.048586,
+      "covariates": ["q_age", "q_race", "q_edu", "q_pir", "q_mar", "q_bmi", "q_smk", "q_diab", "q_htn", "q_chd", "q_mi", "q_stroke", "q_cancer", "ins"],
+      "change_vs_P6_log": -0.000467
+    },
+    "B4": {
+      "label": "qwen-like + age squared",
+      "n": 9853,
+      "events": 2366,
+      "hr": 0.740579,
+      "lo": 0.673619,
+      "hi": 0.814194,
+      "log_hr": -0.300323,
+      "se": 0.04835,
+      "covariates": ["q_age", "q_race", "q_edu", "q_pir", "q_mar", "q_bmi", "q_smk", "q_diab", "q_htn", "q_chd", "q_mi", "q_stroke", "q_cancer", "age2"],
+      "change_vs_P6_log": 0.023057
+    },
+    "B5": {
+      "label": "qwen-like with 3-level smoking",
+      "n": 9853,
+      "events": 2366,
+      "hr": 0.732739,
+      "lo": 0.666291,
+      "hi": 0.805814,
+      "log_hr": -0.310965,
+      "se": 0.048501,
+      "covariates": ["q_age", "q_race", "q_edu", "q_pir", "q_mar", "q_bmi", "q_diab", "q_htn", "q_chd", "q_mi", "q_stroke", "q_cancer", "smk"],
+      "change_vs_P6_log": 0.012414
+    },
+    "B6": {
+      "label": "qwen-like + alcohol, insurance and age squared",
+      "n": 9853,
+      "events": 2366,
+      "hr": 0.746674,
+      "lo": 0.677865,
+      "hi": 0.822467,
+      "log_hr": -0.292127,
+      "se": 0.049327,
+      "covariates": ["q_age", "q_race", "q_edu", "q_pir", "q_mar", "q_bmi", "q_smk", "q_diab", "q_htn", "q_chd", "q_mi", "q_stroke", "q_cancer", "alc", "ins", "age2"],
+      "change_vs_P6_log": 0.031253
+    }
+  },
+  "path_C": {
+    "C1": {
+      "label": "reference with a natural spline of age (4 df)",
+      "n": 11820,
+      "events": 3004,
+      "hr": 0.76705,
+      "lo": 0.702089,
+      "hi": 0.838021,
+      "log_hr": -0.265204,
+      "se": 0.045149,
+      "covariates": ["race", "edu", "pir", "ins", "smk", "bmi", "alc", "diab", "htn", "chd", "stroke", "cancer", "ns(age, df = 4)"],
+      "change_vs_P0_log": -0.001604
+    },
+    "C2": {
+      "label": "reference with attained age as the time scale",
+      "n": 11820,
+      "events": 3004,
+      "hr": 0.786141,
+      "lo": 0.719681,
+      "hi": 0.858737,
+      "log_hr": -0.24062,
+      "se": 0.045065,
+      "covariates": ["race", "edu", "pir", "ins", "smk", "bmi", "alc", "diab", "htn", "chd", "stroke", "cancer"],
+      "change_vs_P0_log": 0.02298
+    },
+    "C3": {
+      "label": "qwen-like with a natural spline of age (4 df)",
+      "n": 9853,
+      "events": 2366,
+      "hr": 0.739718,
+      "lo": 0.672658,
+      "hi": 0.813463,
+      "log_hr": -0.301486,
+      "se": 0.048485,
+      "covariates": ["q_race", "q_edu", "q_pir", "q_mar", "q_bmi", "q_smk", "q_diab", "q_htn", "q_chd", "q_mi", "q_stroke", "q_cancer", "ns(q_age, df = 4)"],
+      "change_vs_P0_log": -0.037886
+    },
+    "C4": {
+      "label": "qwen-like with attained age as the time scale",
+      "n": 9853,
+      "events": 2366,
+      "hr": 0.760954,
+      "lo": 0.692578,
+      "hi": 0.836081,
+      "log_hr": -0.273182,
+      "se": 0.048037,
+      "covariates": ["q_race", "q_edu", "q_pir", "q_mar", "q_bmi", "q_smk", "q_diab", "q_htn", "q_chd", "q_mi", "q_stroke", "q_cancer"],
+      "change_vs_P0_log": -0.009582
+    }
+  },
+  "dropped": {
+    "n_all": 11831,
+    "n_cc": 9853,
+    "n_dropped": 1967,
+    "missing_by_covariate": {
+      "q_age": 0,
+      "q_race": 0,
+      "q_edu": 1,
+      "q_pir": 1212,
+      "q_mar": 123,
+      "q_bmi": 242,
+      "q_smk": 12,
+      "q_diab": 366,
+      "q_htn": 22,
+      "q_chd": 80,
+      "q_mi": 28,
+      "q_stroke": 19,
+      "q_cancer": 17
+    },
+    "ever_share": {
+      "kept": 0.369938,
+      "dropped": 0.317234
+    },
+    "death_share": {
+      "kept_E1": 0.221125,
+      "kept_E0": 0.251289,
+      "dropped_E1": 0.309295,
+      "dropped_E0": 0.331348
+    },
+    "median_age": {
+      "kept": 64,
+      "dropped": 67
+    }
+  }
+}

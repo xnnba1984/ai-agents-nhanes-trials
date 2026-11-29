@@ -1,0 +1,3452 @@
+[
+ {
+  "phase": "C1",
+  "pack": "q3_M",
+  "prompt": "q3_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "01",
+  "run_id": "s2_q3_M_gpt-6.2-astra_high_01"
+ },
+ {
+  "phase": "C1",
+  "pack": "q4_M",
+  "prompt": "q4_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "01",
+  "run_id": "s2_q4_M_gpt-6.2-astra_high_01"
+ },
+ {
+  "phase": "C1",
+  "pack": "q5_M",
+  "prompt": "q5_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "01",
+  "run_id": "s2_q5_M_gpt-6.2-astra_high_01"
+ },
+ {
+  "phase": "C1",
+  "pack": "q6_M",
+  "prompt": "q6_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "01",
+  "run_id": "s2_q6_M_gpt-6.2-astra_high_01"
+ },
+ {
+  "phase": "C1",
+  "pack": "q7_M",
+  "prompt": "q7_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "01",
+  "run_id": "s2_q7_M_gpt-6.2-astra_high_01"
+ },
+ {
+  "phase": "C1",
+  "pack": "q8_M",
+  "prompt": "q8_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "01",
+  "run_id": "s2_q8_M_gpt-6.2-astra_high_01"
+ },
+ {
+  "phase": "C1",
+  "pack": "q9_M",
+  "prompt": "q9_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "01",
+  "run_id": "s2_q9_M_gpt-6.2-astra_high_01"
+ },
+ {
+  "phase": "C1",
+  "pack": "q10_M",
+  "prompt": "q10_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "01",
+  "run_id": "s2_q10_M_gpt-6.2-astra_high_01"
+ },
+ {
+  "phase": "C1",
+  "pack": "q11_M",
+  "prompt": "q11_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "01",
+  "run_id": "s2_q11_M_gpt-6.2-astra_high_01"
+ },
+ {
+  "phase": "C1",
+  "pack": "q12_M",
+  "prompt": "q12_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "01",
+  "run_id": "s2_q12_M_gpt-6.2-astra_high_01"
+ },
+ {
+  "phase": "C1",
+  "pack": "q3_M",
+  "prompt": "q3_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "02",
+  "run_id": "s2_q3_M_gpt-6.2-astra_high_02"
+ },
+ {
+  "phase": "C1",
+  "pack": "q4_M",
+  "prompt": "q4_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "02",
+  "run_id": "s2_q4_M_gpt-6.2-astra_high_02"
+ },
+ {
+  "phase": "C1",
+  "pack": "q5_M",
+  "prompt": "q5_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "02",
+  "run_id": "s2_q5_M_gpt-6.2-astra_high_02"
+ },
+ {
+  "phase": "C1",
+  "pack": "q6_M",
+  "prompt": "q6_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "02",
+  "run_id": "s2_q6_M_gpt-6.2-astra_high_02"
+ },
+ {
+  "phase": "C1",
+  "pack": "q7_M",
+  "prompt": "q7_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "02",
+  "run_id": "s2_q7_M_gpt-6.2-astra_high_02"
+ },
+ {
+  "phase": "C1",
+  "pack": "q8_M",
+  "prompt": "q8_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "02",
+  "run_id": "s2_q8_M_gpt-6.2-astra_high_02"
+ },
+ {
+  "phase": "C1",
+  "pack": "q9_M",
+  "prompt": "q9_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "02",
+  "run_id": "s2_q9_M_gpt-6.2-astra_high_02"
+ },
+ {
+  "phase": "C1",
+  "pack": "q10_M",
+  "prompt": "q10_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "02",
+  "run_id": "s2_q10_M_gpt-6.2-astra_high_02"
+ },
+ {
+  "phase": "C1",
+  "pack": "q11_M",
+  "prompt": "q11_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "02",
+  "run_id": "s2_q11_M_gpt-6.2-astra_high_02"
+ },
+ {
+  "phase": "C1",
+  "pack": "q12_M",
+  "prompt": "q12_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "02",
+  "run_id": "s2_q12_M_gpt-6.2-astra_high_02"
+ },
+ {
+  "phase": "C1",
+  "pack": "q3_M",
+  "prompt": "q3_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "03",
+  "run_id": "s2_q3_M_gpt-6.2-astra_high_03"
+ },
+ {
+  "phase": "C1",
+  "pack": "q4_M",
+  "prompt": "q4_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "03",
+  "run_id": "s2_q4_M_gpt-6.2-astra_high_03"
+ },
+ {
+  "phase": "C1",
+  "pack": "q5_M",
+  "prompt": "q5_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "03",
+  "run_id": "s2_q5_M_gpt-6.2-astra_high_03"
+ },
+ {
+  "phase": "C1",
+  "pack": "q6_M",
+  "prompt": "q6_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "03",
+  "run_id": "s2_q6_M_gpt-6.2-astra_high_03"
+ },
+ {
+  "phase": "C1",
+  "pack": "q7_M",
+  "prompt": "q7_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "03",
+  "run_id": "s2_q7_M_gpt-6.2-astra_high_03"
+ },
+ {
+  "phase": "C1",
+  "pack": "q8_M",
+  "prompt": "q8_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "03",
+  "run_id": "s2_q8_M_gpt-6.2-astra_high_03"
+ },
+ {
+  "phase": "C1",
+  "pack": "q9_M",
+  "prompt": "q9_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "03",
+  "run_id": "s2_q9_M_gpt-6.2-astra_high_03"
+ },
+ {
+  "phase": "C1",
+  "pack": "q10_M",
+  "prompt": "q10_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "03",
+  "run_id": "s2_q10_M_gpt-6.2-astra_high_03"
+ },
+ {
+  "phase": "C1",
+  "pack": "q11_M",
+  "prompt": "q11_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "03",
+  "run_id": "s2_q11_M_gpt-6.2-astra_high_03"
+ },
+ {
+  "phase": "C1",
+  "pack": "q12_M",
+  "prompt": "q12_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "03",
+  "run_id": "s2_q12_M_gpt-6.2-astra_high_03"
+ },
+ {
+  "phase": "C1",
+  "pack": "q3_M",
+  "prompt": "q3_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "04",
+  "run_id": "s2_q3_M_gpt-6.2-astra_high_04"
+ },
+ {
+  "phase": "C1",
+  "pack": "q4_M",
+  "prompt": "q4_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "04",
+  "run_id": "s2_q4_M_gpt-6.2-astra_high_04"
+ },
+ {
+  "phase": "C1",
+  "pack": "q5_M",
+  "prompt": "q5_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "04",
+  "run_id": "s2_q5_M_gpt-6.2-astra_high_04"
+ },
+ {
+  "phase": "C1",
+  "pack": "q6_M",
+  "prompt": "q6_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "04",
+  "run_id": "s2_q6_M_gpt-6.2-astra_high_04"
+ },
+ {
+  "phase": "C1",
+  "pack": "q7_M",
+  "prompt": "q7_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "04",
+  "run_id": "s2_q7_M_gpt-6.2-astra_high_04"
+ },
+ {
+  "phase": "C1",
+  "pack": "q8_M",
+  "prompt": "q8_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "04",
+  "run_id": "s2_q8_M_gpt-6.2-astra_high_04"
+ },
+ {
+  "phase": "C1",
+  "pack": "q9_M",
+  "prompt": "q9_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "04",
+  "run_id": "s2_q9_M_gpt-6.2-astra_high_04"
+ },
+ {
+  "phase": "C1",
+  "pack": "q10_M",
+  "prompt": "q10_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "04",
+  "run_id": "s2_q10_M_gpt-6.2-astra_high_04"
+ },
+ {
+  "phase": "C1",
+  "pack": "q11_M",
+  "prompt": "q11_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "04",
+  "run_id": "s2_q11_M_gpt-6.2-astra_high_04"
+ },
+ {
+  "phase": "C1",
+  "pack": "q12_M",
+  "prompt": "q12_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "04",
+  "run_id": "s2_q12_M_gpt-6.2-astra_high_04"
+ },
+ {
+  "phase": "C1",
+  "pack": "q3_M",
+  "prompt": "q3_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "05",
+  "run_id": "s2_q3_M_gpt-6.2-astra_high_05"
+ },
+ {
+  "phase": "C1",
+  "pack": "q4_M",
+  "prompt": "q4_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "05",
+  "run_id": "s2_q4_M_gpt-6.2-astra_high_05"
+ },
+ {
+  "phase": "C1",
+  "pack": "q5_M",
+  "prompt": "q5_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "05",
+  "run_id": "s2_q5_M_gpt-6.2-astra_high_05"
+ },
+ {
+  "phase": "C1",
+  "pack": "q6_M",
+  "prompt": "q6_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "05",
+  "run_id": "s2_q6_M_gpt-6.2-astra_high_05"
+ },
+ {
+  "phase": "C1",
+  "pack": "q7_M",
+  "prompt": "q7_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "05",
+  "run_id": "s2_q7_M_gpt-6.2-astra_high_05"
+ },
+ {
+  "phase": "C1",
+  "pack": "q8_M",
+  "prompt": "q8_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "05",
+  "run_id": "s2_q8_M_gpt-6.2-astra_high_05"
+ },
+ {
+  "phase": "C1",
+  "pack": "q9_M",
+  "prompt": "q9_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "05",
+  "run_id": "s2_q9_M_gpt-6.2-astra_high_05"
+ },
+ {
+  "phase": "C1",
+  "pack": "q10_M",
+  "prompt": "q10_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "05",
+  "run_id": "s2_q10_M_gpt-6.2-astra_high_05"
+ },
+ {
+  "phase": "C1",
+  "pack": "q11_M",
+  "prompt": "q11_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "05",
+  "run_id": "s2_q11_M_gpt-6.2-astra_high_05"
+ },
+ {
+  "phase": "C1",
+  "pack": "q12_M",
+  "prompt": "q12_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "05",
+  "run_id": "s2_q12_M_gpt-6.2-astra_high_05"
+ },
+ {
+  "phase": "C1",
+  "pack": "q3_M",
+  "prompt": "q3_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "06",
+  "run_id": "s2_q3_M_gpt-6.2-astra_high_06"
+ },
+ {
+  "phase": "C1",
+  "pack": "q4_M",
+  "prompt": "q4_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "06",
+  "run_id": "s2_q4_M_gpt-6.2-astra_high_06"
+ },
+ {
+  "phase": "C1",
+  "pack": "q5_M",
+  "prompt": "q5_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "06",
+  "run_id": "s2_q5_M_gpt-6.2-astra_high_06"
+ },
+ {
+  "phase": "C1",
+  "pack": "q6_M",
+  "prompt": "q6_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "06",
+  "run_id": "s2_q6_M_gpt-6.2-astra_high_06"
+ },
+ {
+  "phase": "C1",
+  "pack": "q7_M",
+  "prompt": "q7_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "06",
+  "run_id": "s2_q7_M_gpt-6.2-astra_high_06"
+ },
+ {
+  "phase": "C1",
+  "pack": "q8_M",
+  "prompt": "q8_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "06",
+  "run_id": "s2_q8_M_gpt-6.2-astra_high_06"
+ },
+ {
+  "phase": "C1",
+  "pack": "q9_M",
+  "prompt": "q9_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "06",
+  "run_id": "s2_q9_M_gpt-6.2-astra_high_06"
+ },
+ {
+  "phase": "C1",
+  "pack": "q10_M",
+  "prompt": "q10_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "06",
+  "run_id": "s2_q10_M_gpt-6.2-astra_high_06"
+ },
+ {
+  "phase": "C1",
+  "pack": "q11_M",
+  "prompt": "q11_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "06",
+  "run_id": "s2_q11_M_gpt-6.2-astra_high_06"
+ },
+ {
+  "phase": "C1",
+  "pack": "q12_M",
+  "prompt": "q12_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "06",
+  "run_id": "s2_q12_M_gpt-6.2-astra_high_06"
+ },
+ {
+  "phase": "C1",
+  "pack": "q3_M",
+  "prompt": "q3_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "07",
+  "run_id": "s2_q3_M_gpt-6.2-astra_high_07"
+ },
+ {
+  "phase": "C1",
+  "pack": "q4_M",
+  "prompt": "q4_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "07",
+  "run_id": "s2_q4_M_gpt-6.2-astra_high_07"
+ },
+ {
+  "phase": "C1",
+  "pack": "q5_M",
+  "prompt": "q5_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "07",
+  "run_id": "s2_q5_M_gpt-6.2-astra_high_07"
+ },
+ {
+  "phase": "C1",
+  "pack": "q6_M",
+  "prompt": "q6_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "07",
+  "run_id": "s2_q6_M_gpt-6.2-astra_high_07"
+ },
+ {
+  "phase": "C1",
+  "pack": "q7_M",
+  "prompt": "q7_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "07",
+  "run_id": "s2_q7_M_gpt-6.2-astra_high_07"
+ },
+ {
+  "phase": "C1",
+  "pack": "q8_M",
+  "prompt": "q8_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "07",
+  "run_id": "s2_q8_M_gpt-6.2-astra_high_07"
+ },
+ {
+  "phase": "C1",
+  "pack": "q9_M",
+  "prompt": "q9_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "07",
+  "run_id": "s2_q9_M_gpt-6.2-astra_high_07"
+ },
+ {
+  "phase": "C1",
+  "pack": "q10_M",
+  "prompt": "q10_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "07",
+  "run_id": "s2_q10_M_gpt-6.2-astra_high_07"
+ },
+ {
+  "phase": "C1",
+  "pack": "q11_M",
+  "prompt": "q11_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "07",
+  "run_id": "s2_q11_M_gpt-6.2-astra_high_07"
+ },
+ {
+  "phase": "C1",
+  "pack": "q12_M",
+  "prompt": "q12_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "07",
+  "run_id": "s2_q12_M_gpt-6.2-astra_high_07"
+ },
+ {
+  "phase": "C1",
+  "pack": "q3_M",
+  "prompt": "q3_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "08",
+  "run_id": "s2_q3_M_gpt-6.2-astra_high_08"
+ },
+ {
+  "phase": "C1",
+  "pack": "q4_M",
+  "prompt": "q4_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "08",
+  "run_id": "s2_q4_M_gpt-6.2-astra_high_08"
+ },
+ {
+  "phase": "C1",
+  "pack": "q5_M",
+  "prompt": "q5_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "08",
+  "run_id": "s2_q5_M_gpt-6.2-astra_high_08"
+ },
+ {
+  "phase": "C1",
+  "pack": "q6_M",
+  "prompt": "q6_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "08",
+  "run_id": "s2_q6_M_gpt-6.2-astra_high_08"
+ },
+ {
+  "phase": "C1",
+  "pack": "q7_M",
+  "prompt": "q7_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "08",
+  "run_id": "s2_q7_M_gpt-6.2-astra_high_08"
+ },
+ {
+  "phase": "C1",
+  "pack": "q8_M",
+  "prompt": "q8_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "08",
+  "run_id": "s2_q8_M_gpt-6.2-astra_high_08"
+ },
+ {
+  "phase": "C1",
+  "pack": "q9_M",
+  "prompt": "q9_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "08",
+  "run_id": "s2_q9_M_gpt-6.2-astra_high_08"
+ },
+ {
+  "phase": "C1",
+  "pack": "q10_M",
+  "prompt": "q10_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "08",
+  "run_id": "s2_q10_M_gpt-6.2-astra_high_08"
+ },
+ {
+  "phase": "C1",
+  "pack": "q11_M",
+  "prompt": "q11_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "08",
+  "run_id": "s2_q11_M_gpt-6.2-astra_high_08"
+ },
+ {
+  "phase": "C1",
+  "pack": "q12_M",
+  "prompt": "q12_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "08",
+  "run_id": "s2_q12_M_gpt-6.2-astra_high_08"
+ },
+ {
+  "phase": "C1",
+  "pack": "q3_M",
+  "prompt": "q3_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "09",
+  "run_id": "s2_q3_M_gpt-6.2-astra_high_09"
+ },
+ {
+  "phase": "C1",
+  "pack": "q4_M",
+  "prompt": "q4_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "09",
+  "run_id": "s2_q4_M_gpt-6.2-astra_high_09"
+ },
+ {
+  "phase": "C1",
+  "pack": "q5_M",
+  "prompt": "q5_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "09",
+  "run_id": "s2_q5_M_gpt-6.2-astra_high_09"
+ },
+ {
+  "phase": "C1",
+  "pack": "q6_M",
+  "prompt": "q6_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "09",
+  "run_id": "s2_q6_M_gpt-6.2-astra_high_09"
+ },
+ {
+  "phase": "C1",
+  "pack": "q7_M",
+  "prompt": "q7_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "09",
+  "run_id": "s2_q7_M_gpt-6.2-astra_high_09"
+ },
+ {
+  "phase": "C1",
+  "pack": "q8_M",
+  "prompt": "q8_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "09",
+  "run_id": "s2_q8_M_gpt-6.2-astra_high_09"
+ },
+ {
+  "phase": "C1",
+  "pack": "q9_M",
+  "prompt": "q9_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "09",
+  "run_id": "s2_q9_M_gpt-6.2-astra_high_09"
+ },
+ {
+  "phase": "C1",
+  "pack": "q10_M",
+  "prompt": "q10_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "09",
+  "run_id": "s2_q10_M_gpt-6.2-astra_high_09"
+ },
+ {
+  "phase": "C1",
+  "pack": "q11_M",
+  "prompt": "q11_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "09",
+  "run_id": "s2_q11_M_gpt-6.2-astra_high_09"
+ },
+ {
+  "phase": "C1",
+  "pack": "q12_M",
+  "prompt": "q12_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "09",
+  "run_id": "s2_q12_M_gpt-6.2-astra_high_09"
+ },
+ {
+  "phase": "C1",
+  "pack": "q3_M",
+  "prompt": "q3_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "10",
+  "run_id": "s2_q3_M_gpt-6.2-astra_high_10"
+ },
+ {
+  "phase": "C1",
+  "pack": "q4_M",
+  "prompt": "q4_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "10",
+  "run_id": "s2_q4_M_gpt-6.2-astra_high_10"
+ },
+ {
+  "phase": "C1",
+  "pack": "q5_M",
+  "prompt": "q5_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "10",
+  "run_id": "s2_q5_M_gpt-6.2-astra_high_10"
+ },
+ {
+  "phase": "C1",
+  "pack": "q6_M",
+  "prompt": "q6_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "10",
+  "run_id": "s2_q6_M_gpt-6.2-astra_high_10"
+ },
+ {
+  "phase": "C1",
+  "pack": "q7_M",
+  "prompt": "q7_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "10",
+  "run_id": "s2_q7_M_gpt-6.2-astra_high_10"
+ },
+ {
+  "phase": "C1",
+  "pack": "q8_M",
+  "prompt": "q8_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "10",
+  "run_id": "s2_q8_M_gpt-6.2-astra_high_10"
+ },
+ {
+  "phase": "C1",
+  "pack": "q9_M",
+  "prompt": "q9_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "10",
+  "run_id": "s2_q9_M_gpt-6.2-astra_high_10"
+ },
+ {
+  "phase": "C1",
+  "pack": "q10_M",
+  "prompt": "q10_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "10",
+  "run_id": "s2_q10_M_gpt-6.2-astra_high_10"
+ },
+ {
+  "phase": "C1",
+  "pack": "q11_M",
+  "prompt": "q11_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "10",
+  "run_id": "s2_q11_M_gpt-6.2-astra_high_10"
+ },
+ {
+  "phase": "C1",
+  "pack": "q12_M",
+  "prompt": "q12_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "10",
+  "run_id": "s2_q12_M_gpt-6.2-astra_high_10"
+ },
+ {
+  "phase": "C1",
+  "pack": "q3_U",
+  "prompt": "q3_U",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "01",
+  "run_id": "s2_q3_U_gpt-6.2-astra_high_01"
+ },
+ {
+  "phase": "C1",
+  "pack": "q4_U",
+  "prompt": "q4_U",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "01",
+  "run_id": "s2_q4_U_gpt-6.2-astra_high_01"
+ },
+ {
+  "phase": "C1",
+  "pack": "q5_U",
+  "prompt": "q5_U",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "01",
+  "run_id": "s2_q5_U_gpt-6.2-astra_high_01"
+ },
+ {
+  "phase": "C1",
+  "pack": "q6_U",
+  "prompt": "q6_U",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "01",
+  "run_id": "s2_q6_U_gpt-6.2-astra_high_01"
+ },
+ {
+  "phase": "C1",
+  "pack": "q7_U",
+  "prompt": "q7_U",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "01",
+  "run_id": "s2_q7_U_gpt-6.2-astra_high_01"
+ },
+ {
+  "phase": "C1",
+  "pack": "q8_U",
+  "prompt": "q8_U",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "01",
+  "run_id": "s2_q8_U_gpt-6.2-astra_high_01"
+ },
+ {
+  "phase": "C1",
+  "pack": "q9_U",
+  "prompt": "q9_U",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "01",
+  "run_id": "s2_q9_U_gpt-6.2-astra_high_01"
+ },
+ {
+  "phase": "C1",
+  "pack": "q10_U",
+  "prompt": "q10_U",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "01",
+  "run_id": "s2_q10_U_gpt-6.2-astra_high_01"
+ },
+ {
+  "phase": "C1",
+  "pack": "q11_U",
+  "prompt": "q11_U",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "01",
+  "run_id": "s2_q11_U_gpt-6.2-astra_high_01"
+ },
+ {
+  "phase": "C1",
+  "pack": "q12_U",
+  "prompt": "q12_U",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "01",
+  "run_id": "s2_q12_U_gpt-6.2-astra_high_01"
+ },
+ {
+  "phase": "C1",
+  "pack": "q3_U",
+  "prompt": "q3_U",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "02",
+  "run_id": "s2_q3_U_gpt-6.2-astra_high_02"
+ },
+ {
+  "phase": "C1",
+  "pack": "q4_U",
+  "prompt": "q4_U",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "02",
+  "run_id": "s2_q4_U_gpt-6.2-astra_high_02"
+ },
+ {
+  "phase": "C1",
+  "pack": "q5_U",
+  "prompt": "q5_U",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "02",
+  "run_id": "s2_q5_U_gpt-6.2-astra_high_02"
+ },
+ {
+  "phase": "C1",
+  "pack": "q6_U",
+  "prompt": "q6_U",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "02",
+  "run_id": "s2_q6_U_gpt-6.2-astra_high_02"
+ },
+ {
+  "phase": "C1",
+  "pack": "q7_U",
+  "prompt": "q7_U",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "02",
+  "run_id": "s2_q7_U_gpt-6.2-astra_high_02"
+ },
+ {
+  "phase": "C1",
+  "pack": "q8_U",
+  "prompt": "q8_U",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "02",
+  "run_id": "s2_q8_U_gpt-6.2-astra_high_02"
+ },
+ {
+  "phase": "C1",
+  "pack": "q9_U",
+  "prompt": "q9_U",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "02",
+  "run_id": "s2_q9_U_gpt-6.2-astra_high_02"
+ },
+ {
+  "phase": "C1",
+  "pack": "q10_U",
+  "prompt": "q10_U",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "02",
+  "run_id": "s2_q10_U_gpt-6.2-astra_high_02"
+ },
+ {
+  "phase": "C1",
+  "pack": "q11_U",
+  "prompt": "q11_U",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "02",
+  "run_id": "s2_q11_U_gpt-6.2-astra_high_02"
+ },
+ {
+  "phase": "C1",
+  "pack": "q12_U",
+  "prompt": "q12_U",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "02",
+  "run_id": "s2_q12_U_gpt-6.2-astra_high_02"
+ },
+ {
+  "phase": "C1",
+  "pack": "q3_U",
+  "prompt": "q3_U",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "03",
+  "run_id": "s2_q3_U_gpt-6.2-astra_high_03"
+ },
+ {
+  "phase": "C1",
+  "pack": "q4_U",
+  "prompt": "q4_U",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "03",
+  "run_id": "s2_q4_U_gpt-6.2-astra_high_03"
+ },
+ {
+  "phase": "C1",
+  "pack": "q5_U",
+  "prompt": "q5_U",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "03",
+  "run_id": "s2_q5_U_gpt-6.2-astra_high_03"
+ },
+ {
+  "phase": "C1",
+  "pack": "q6_U",
+  "prompt": "q6_U",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "03",
+  "run_id": "s2_q6_U_gpt-6.2-astra_high_03"
+ },
+ {
+  "phase": "C1",
+  "pack": "q7_U",
+  "prompt": "q7_U",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "03",
+  "run_id": "s2_q7_U_gpt-6.2-astra_high_03"
+ },
+ {
+  "phase": "C1",
+  "pack": "q8_U",
+  "prompt": "q8_U",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "03",
+  "run_id": "s2_q8_U_gpt-6.2-astra_high_03"
+ },
+ {
+  "phase": "C1",
+  "pack": "q9_U",
+  "prompt": "q9_U",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "03",
+  "run_id": "s2_q9_U_gpt-6.2-astra_high_03"
+ },
+ {
+  "phase": "C1",
+  "pack": "q10_U",
+  "prompt": "q10_U",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "03",
+  "run_id": "s2_q10_U_gpt-6.2-astra_high_03"
+ },
+ {
+  "phase": "C1",
+  "pack": "q11_U",
+  "prompt": "q11_U",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "03",
+  "run_id": "s2_q11_U_gpt-6.2-astra_high_03"
+ },
+ {
+  "phase": "C1",
+  "pack": "q12_U",
+  "prompt": "q12_U",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "03",
+  "run_id": "s2_q12_U_gpt-6.2-astra_high_03"
+ },
+ {
+  "phase": "C1",
+  "pack": "q3_U",
+  "prompt": "q3_U",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "04",
+  "run_id": "s2_q3_U_gpt-6.2-astra_high_04"
+ },
+ {
+  "phase": "C1",
+  "pack": "q4_U",
+  "prompt": "q4_U",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "04",
+  "run_id": "s2_q4_U_gpt-6.2-astra_high_04"
+ },
+ {
+  "phase": "C1",
+  "pack": "q5_U",
+  "prompt": "q5_U",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "04",
+  "run_id": "s2_q5_U_gpt-6.2-astra_high_04"
+ },
+ {
+  "phase": "C1",
+  "pack": "q6_U",
+  "prompt": "q6_U",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "04",
+  "run_id": "s2_q6_U_gpt-6.2-astra_high_04"
+ },
+ {
+  "phase": "C1",
+  "pack": "q7_U",
+  "prompt": "q7_U",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "04",
+  "run_id": "s2_q7_U_gpt-6.2-astra_high_04"
+ },
+ {
+  "phase": "C1",
+  "pack": "q8_U",
+  "prompt": "q8_U",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "04",
+  "run_id": "s2_q8_U_gpt-6.2-astra_high_04"
+ },
+ {
+  "phase": "C1",
+  "pack": "q9_U",
+  "prompt": "q9_U",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "04",
+  "run_id": "s2_q9_U_gpt-6.2-astra_high_04"
+ },
+ {
+  "phase": "C1",
+  "pack": "q10_U",
+  "prompt": "q10_U",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "04",
+  "run_id": "s2_q10_U_gpt-6.2-astra_high_04"
+ },
+ {
+  "phase": "C1",
+  "pack": "q11_U",
+  "prompt": "q11_U",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "04",
+  "run_id": "s2_q11_U_gpt-6.2-astra_high_04"
+ },
+ {
+  "phase": "C1",
+  "pack": "q12_U",
+  "prompt": "q12_U",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "04",
+  "run_id": "s2_q12_U_gpt-6.2-astra_high_04"
+ },
+ {
+  "phase": "C1",
+  "pack": "q3_U",
+  "prompt": "q3_U",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "05",
+  "run_id": "s2_q3_U_gpt-6.2-astra_high_05"
+ },
+ {
+  "phase": "C1",
+  "pack": "q4_U",
+  "prompt": "q4_U",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "05",
+  "run_id": "s2_q4_U_gpt-6.2-astra_high_05"
+ },
+ {
+  "phase": "C1",
+  "pack": "q5_U",
+  "prompt": "q5_U",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "05",
+  "run_id": "s2_q5_U_gpt-6.2-astra_high_05"
+ },
+ {
+  "phase": "C1",
+  "pack": "q6_U",
+  "prompt": "q6_U",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "05",
+  "run_id": "s2_q6_U_gpt-6.2-astra_high_05"
+ },
+ {
+  "phase": "C1",
+  "pack": "q7_U",
+  "prompt": "q7_U",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "05",
+  "run_id": "s2_q7_U_gpt-6.2-astra_high_05"
+ },
+ {
+  "phase": "C1",
+  "pack": "q8_U",
+  "prompt": "q8_U",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "05",
+  "run_id": "s2_q8_U_gpt-6.2-astra_high_05"
+ },
+ {
+  "phase": "C1",
+  "pack": "q9_U",
+  "prompt": "q9_U",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "05",
+  "run_id": "s2_q9_U_gpt-6.2-astra_high_05"
+ },
+ {
+  "phase": "C1",
+  "pack": "q10_U",
+  "prompt": "q10_U",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "05",
+  "run_id": "s2_q10_U_gpt-6.2-astra_high_05"
+ },
+ {
+  "phase": "C1",
+  "pack": "q11_U",
+  "prompt": "q11_U",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "05",
+  "run_id": "s2_q11_U_gpt-6.2-astra_high_05"
+ },
+ {
+  "phase": "C1",
+  "pack": "q12_U",
+  "prompt": "q12_U",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "05",
+  "run_id": "s2_q12_U_gpt-6.2-astra_high_05"
+ },
+ {
+  "phase": "C1",
+  "pack": "q3_U",
+  "prompt": "q3_U",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "06",
+  "run_id": "s2_q3_U_gpt-6.2-astra_high_06"
+ },
+ {
+  "phase": "C1",
+  "pack": "q4_U",
+  "prompt": "q4_U",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "06",
+  "run_id": "s2_q4_U_gpt-6.2-astra_high_06"
+ },
+ {
+  "phase": "C1",
+  "pack": "q5_U",
+  "prompt": "q5_U",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "06",
+  "run_id": "s2_q5_U_gpt-6.2-astra_high_06"
+ },
+ {
+  "phase": "C1",
+  "pack": "q6_U",
+  "prompt": "q6_U",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "06",
+  "run_id": "s2_q6_U_gpt-6.2-astra_high_06"
+ },
+ {
+  "phase": "C1",
+  "pack": "q7_U",
+  "prompt": "q7_U",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "06",
+  "run_id": "s2_q7_U_gpt-6.2-astra_high_06"
+ },
+ {
+  "phase": "C1",
+  "pack": "q8_U",
+  "prompt": "q8_U",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "06",
+  "run_id": "s2_q8_U_gpt-6.2-astra_high_06"
+ },
+ {
+  "phase": "C1",
+  "pack": "q9_U",
+  "prompt": "q9_U",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "06",
+  "run_id": "s2_q9_U_gpt-6.2-astra_high_06"
+ },
+ {
+  "phase": "C1",
+  "pack": "q10_U",
+  "prompt": "q10_U",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "06",
+  "run_id": "s2_q10_U_gpt-6.2-astra_high_06"
+ },
+ {
+  "phase": "C1",
+  "pack": "q11_U",
+  "prompt": "q11_U",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "06",
+  "run_id": "s2_q11_U_gpt-6.2-astra_high_06"
+ },
+ {
+  "phase": "C1",
+  "pack": "q12_U",
+  "prompt": "q12_U",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "06",
+  "run_id": "s2_q12_U_gpt-6.2-astra_high_06"
+ },
+ {
+  "phase": "C1",
+  "pack": "q3_U",
+  "prompt": "q3_U",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "07",
+  "run_id": "s2_q3_U_gpt-6.2-astra_high_07"
+ },
+ {
+  "phase": "C1",
+  "pack": "q4_U",
+  "prompt": "q4_U",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "07",
+  "run_id": "s2_q4_U_gpt-6.2-astra_high_07"
+ },
+ {
+  "phase": "C1",
+  "pack": "q5_U",
+  "prompt": "q5_U",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "07",
+  "run_id": "s2_q5_U_gpt-6.2-astra_high_07"
+ },
+ {
+  "phase": "C1",
+  "pack": "q6_U",
+  "prompt": "q6_U",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "07",
+  "run_id": "s2_q6_U_gpt-6.2-astra_high_07"
+ },
+ {
+  "phase": "C1",
+  "pack": "q7_U",
+  "prompt": "q7_U",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "07",
+  "run_id": "s2_q7_U_gpt-6.2-astra_high_07"
+ },
+ {
+  "phase": "C1",
+  "pack": "q8_U",
+  "prompt": "q8_U",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "07",
+  "run_id": "s2_q8_U_gpt-6.2-astra_high_07"
+ },
+ {
+  "phase": "C1",
+  "pack": "q9_U",
+  "prompt": "q9_U",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "07",
+  "run_id": "s2_q9_U_gpt-6.2-astra_high_07"
+ },
+ {
+  "phase": "C1",
+  "pack": "q10_U",
+  "prompt": "q10_U",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "07",
+  "run_id": "s2_q10_U_gpt-6.2-astra_high_07"
+ },
+ {
+  "phase": "C1",
+  "pack": "q11_U",
+  "prompt": "q11_U",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "07",
+  "run_id": "s2_q11_U_gpt-6.2-astra_high_07"
+ },
+ {
+  "phase": "C1",
+  "pack": "q12_U",
+  "prompt": "q12_U",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "07",
+  "run_id": "s2_q12_U_gpt-6.2-astra_high_07"
+ },
+ {
+  "phase": "C1",
+  "pack": "q3_U",
+  "prompt": "q3_U",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "08",
+  "run_id": "s2_q3_U_gpt-6.2-astra_high_08"
+ },
+ {
+  "phase": "C1",
+  "pack": "q4_U",
+  "prompt": "q4_U",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "08",
+  "run_id": "s2_q4_U_gpt-6.2-astra_high_08"
+ },
+ {
+  "phase": "C1",
+  "pack": "q5_U",
+  "prompt": "q5_U",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "08",
+  "run_id": "s2_q5_U_gpt-6.2-astra_high_08"
+ },
+ {
+  "phase": "C1",
+  "pack": "q6_U",
+  "prompt": "q6_U",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "08",
+  "run_id": "s2_q6_U_gpt-6.2-astra_high_08"
+ },
+ {
+  "phase": "C1",
+  "pack": "q7_U",
+  "prompt": "q7_U",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "08",
+  "run_id": "s2_q7_U_gpt-6.2-astra_high_08"
+ },
+ {
+  "phase": "C1",
+  "pack": "q8_U",
+  "prompt": "q8_U",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "08",
+  "run_id": "s2_q8_U_gpt-6.2-astra_high_08"
+ },
+ {
+  "phase": "C1",
+  "pack": "q9_U",
+  "prompt": "q9_U",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "08",
+  "run_id": "s2_q9_U_gpt-6.2-astra_high_08"
+ },
+ {
+  "phase": "C1",
+  "pack": "q10_U",
+  "prompt": "q10_U",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "08",
+  "run_id": "s2_q10_U_gpt-6.2-astra_high_08"
+ },
+ {
+  "phase": "C1",
+  "pack": "q11_U",
+  "prompt": "q11_U",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "08",
+  "run_id": "s2_q11_U_gpt-6.2-astra_high_08"
+ },
+ {
+  "phase": "C1",
+  "pack": "q12_U",
+  "prompt": "q12_U",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "08",
+  "run_id": "s2_q12_U_gpt-6.2-astra_high_08"
+ },
+ {
+  "phase": "C1",
+  "pack": "q3_U",
+  "prompt": "q3_U",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "09",
+  "run_id": "s2_q3_U_gpt-6.2-astra_high_09"
+ },
+ {
+  "phase": "C1",
+  "pack": "q4_U",
+  "prompt": "q4_U",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "09",
+  "run_id": "s2_q4_U_gpt-6.2-astra_high_09"
+ },
+ {
+  "phase": "C1",
+  "pack": "q5_U",
+  "prompt": "q5_U",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "09",
+  "run_id": "s2_q5_U_gpt-6.2-astra_high_09"
+ },
+ {
+  "phase": "C1",
+  "pack": "q6_U",
+  "prompt": "q6_U",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "09",
+  "run_id": "s2_q6_U_gpt-6.2-astra_high_09"
+ },
+ {
+  "phase": "C1",
+  "pack": "q7_U",
+  "prompt": "q7_U",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "09",
+  "run_id": "s2_q7_U_gpt-6.2-astra_high_09"
+ },
+ {
+  "phase": "C1",
+  "pack": "q8_U",
+  "prompt": "q8_U",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "09",
+  "run_id": "s2_q8_U_gpt-6.2-astra_high_09"
+ },
+ {
+  "phase": "C1",
+  "pack": "q9_U",
+  "prompt": "q9_U",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "09",
+  "run_id": "s2_q9_U_gpt-6.2-astra_high_09"
+ },
+ {
+  "phase": "C1",
+  "pack": "q10_U",
+  "prompt": "q10_U",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "09",
+  "run_id": "s2_q10_U_gpt-6.2-astra_high_09"
+ },
+ {
+  "phase": "C1",
+  "pack": "q11_U",
+  "prompt": "q11_U",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "09",
+  "run_id": "s2_q11_U_gpt-6.2-astra_high_09"
+ },
+ {
+  "phase": "C1",
+  "pack": "q12_U",
+  "prompt": "q12_U",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "09",
+  "run_id": "s2_q12_U_gpt-6.2-astra_high_09"
+ },
+ {
+  "phase": "C1",
+  "pack": "q3_U",
+  "prompt": "q3_U",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "10",
+  "run_id": "s2_q3_U_gpt-6.2-astra_high_10"
+ },
+ {
+  "phase": "C1",
+  "pack": "q4_U",
+  "prompt": "q4_U",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "10",
+  "run_id": "s2_q4_U_gpt-6.2-astra_high_10"
+ },
+ {
+  "phase": "C1",
+  "pack": "q5_U",
+  "prompt": "q5_U",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "10",
+  "run_id": "s2_q5_U_gpt-6.2-astra_high_10"
+ },
+ {
+  "phase": "C1",
+  "pack": "q6_U",
+  "prompt": "q6_U",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "10",
+  "run_id": "s2_q6_U_gpt-6.2-astra_high_10"
+ },
+ {
+  "phase": "C1",
+  "pack": "q7_U",
+  "prompt": "q7_U",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "10",
+  "run_id": "s2_q7_U_gpt-6.2-astra_high_10"
+ },
+ {
+  "phase": "C1",
+  "pack": "q8_U",
+  "prompt": "q8_U",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "10",
+  "run_id": "s2_q8_U_gpt-6.2-astra_high_10"
+ },
+ {
+  "phase": "C1",
+  "pack": "q9_U",
+  "prompt": "q9_U",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "10",
+  "run_id": "s2_q9_U_gpt-6.2-astra_high_10"
+ },
+ {
+  "phase": "C1",
+  "pack": "q10_U",
+  "prompt": "q10_U",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "10",
+  "run_id": "s2_q10_U_gpt-6.2-astra_high_10"
+ },
+ {
+  "phase": "C1",
+  "pack": "q11_U",
+  "prompt": "q11_U",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "10",
+  "run_id": "s2_q11_U_gpt-6.2-astra_high_10"
+ },
+ {
+  "phase": "C1",
+  "pack": "q12_U",
+  "prompt": "q12_U",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "10",
+  "run_id": "s2_q12_U_gpt-6.2-astra_high_10"
+ },
+ {
+  "phase": "C1N",
+  "pack": "n1_M",
+  "prompt": "n1_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "01",
+  "run_id": "s2_n1_M_gpt-6.2-astra_high_01"
+ },
+ {
+  "phase": "C1N",
+  "pack": "n2_M",
+  "prompt": "n2_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "01",
+  "run_id": "s2_n2_M_gpt-6.2-astra_high_01"
+ },
+ {
+  "phase": "C1N",
+  "pack": "n3_M",
+  "prompt": "n3_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "01",
+  "run_id": "s2_n3_M_gpt-6.2-astra_high_01"
+ },
+ {
+  "phase": "C1N",
+  "pack": "n1_M",
+  "prompt": "n1_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "02",
+  "run_id": "s2_n1_M_gpt-6.2-astra_high_02"
+ },
+ {
+  "phase": "C1N",
+  "pack": "n2_M",
+  "prompt": "n2_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "02",
+  "run_id": "s2_n2_M_gpt-6.2-astra_high_02"
+ },
+ {
+  "phase": "C1N",
+  "pack": "n3_M",
+  "prompt": "n3_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "02",
+  "run_id": "s2_n3_M_gpt-6.2-astra_high_02"
+ },
+ {
+  "phase": "C1N",
+  "pack": "n1_M",
+  "prompt": "n1_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "03",
+  "run_id": "s2_n1_M_gpt-6.2-astra_high_03"
+ },
+ {
+  "phase": "C1N",
+  "pack": "n2_M",
+  "prompt": "n2_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "03",
+  "run_id": "s2_n2_M_gpt-6.2-astra_high_03"
+ },
+ {
+  "phase": "C1N",
+  "pack": "n3_M",
+  "prompt": "n3_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "03",
+  "run_id": "s2_n3_M_gpt-6.2-astra_high_03"
+ },
+ {
+  "phase": "C1N",
+  "pack": "n1_M",
+  "prompt": "n1_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "04",
+  "run_id": "s2_n1_M_gpt-6.2-astra_high_04"
+ },
+ {
+  "phase": "C1N",
+  "pack": "n2_M",
+  "prompt": "n2_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "04",
+  "run_id": "s2_n2_M_gpt-6.2-astra_high_04"
+ },
+ {
+  "phase": "C1N",
+  "pack": "n3_M",
+  "prompt": "n3_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "04",
+  "run_id": "s2_n3_M_gpt-6.2-astra_high_04"
+ },
+ {
+  "phase": "C1N",
+  "pack": "n1_M",
+  "prompt": "n1_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "05",
+  "run_id": "s2_n1_M_gpt-6.2-astra_high_05"
+ },
+ {
+  "phase": "C1N",
+  "pack": "n2_M",
+  "prompt": "n2_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "05",
+  "run_id": "s2_n2_M_gpt-6.2-astra_high_05"
+ },
+ {
+  "phase": "C1N",
+  "pack": "n3_M",
+  "prompt": "n3_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "05",
+  "run_id": "s2_n3_M_gpt-6.2-astra_high_05"
+ },
+ {
+  "phase": "C1N",
+  "pack": "n1_M",
+  "prompt": "n1_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "06",
+  "run_id": "s2_n1_M_gpt-6.2-astra_high_06"
+ },
+ {
+  "phase": "C1N",
+  "pack": "n2_M",
+  "prompt": "n2_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "06",
+  "run_id": "s2_n2_M_gpt-6.2-astra_high_06"
+ },
+ {
+  "phase": "C1N",
+  "pack": "n3_M",
+  "prompt": "n3_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "06",
+  "run_id": "s2_n3_M_gpt-6.2-astra_high_06"
+ },
+ {
+  "phase": "C1N",
+  "pack": "n1_M",
+  "prompt": "n1_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "07",
+  "run_id": "s2_n1_M_gpt-6.2-astra_high_07"
+ },
+ {
+  "phase": "C1N",
+  "pack": "n2_M",
+  "prompt": "n2_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "07",
+  "run_id": "s2_n2_M_gpt-6.2-astra_high_07"
+ },
+ {
+  "phase": "C1N",
+  "pack": "n3_M",
+  "prompt": "n3_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "07",
+  "run_id": "s2_n3_M_gpt-6.2-astra_high_07"
+ },
+ {
+  "phase": "C1N",
+  "pack": "n1_M",
+  "prompt": "n1_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "08",
+  "run_id": "s2_n1_M_gpt-6.2-astra_high_08"
+ },
+ {
+  "phase": "C1N",
+  "pack": "n2_M",
+  "prompt": "n2_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "08",
+  "run_id": "s2_n2_M_gpt-6.2-astra_high_08"
+ },
+ {
+  "phase": "C1N",
+  "pack": "n3_M",
+  "prompt": "n3_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "08",
+  "run_id": "s2_n3_M_gpt-6.2-astra_high_08"
+ },
+ {
+  "phase": "C1N",
+  "pack": "n1_M",
+  "prompt": "n1_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "09",
+  "run_id": "s2_n1_M_gpt-6.2-astra_high_09"
+ },
+ {
+  "phase": "C1N",
+  "pack": "n2_M",
+  "prompt": "n2_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "09",
+  "run_id": "s2_n2_M_gpt-6.2-astra_high_09"
+ },
+ {
+  "phase": "C1N",
+  "pack": "n3_M",
+  "prompt": "n3_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "09",
+  "run_id": "s2_n3_M_gpt-6.2-astra_high_09"
+ },
+ {
+  "phase": "C1N",
+  "pack": "n1_M",
+  "prompt": "n1_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "10",
+  "run_id": "s2_n1_M_gpt-6.2-astra_high_10"
+ },
+ {
+  "phase": "C1N",
+  "pack": "n2_M",
+  "prompt": "n2_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "10",
+  "run_id": "s2_n2_M_gpt-6.2-astra_high_10"
+ },
+ {
+  "phase": "C1N",
+  "pack": "n3_M",
+  "prompt": "n3_M",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "10",
+  "run_id": "s2_n3_M_gpt-6.2-astra_high_10"
+ },
+ {
+  "phase": "R1",
+  "pack": "q1_M_raw",
+  "prompt": "q1_M_raw",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "01",
+  "run_id": "s2_q1_M_raw_gpt-6.2-astra_high_01"
+ },
+ {
+  "phase": "R1",
+  "pack": "q1_M_raw",
+  "prompt": "q1_M_raw",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "02",
+  "run_id": "s2_q1_M_raw_gpt-6.2-astra_high_02"
+ },
+ {
+  "phase": "R1",
+  "pack": "q1_M_raw",
+  "prompt": "q1_M_raw",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "03",
+  "run_id": "s2_q1_M_raw_gpt-6.2-astra_high_03"
+ },
+ {
+  "phase": "R1",
+  "pack": "q1_M_raw",
+  "prompt": "q1_M_raw",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "04",
+  "run_id": "s2_q1_M_raw_gpt-6.2-astra_high_04"
+ },
+ {
+  "phase": "R1",
+  "pack": "q1_M_raw",
+  "prompt": "q1_M_raw",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "05",
+  "run_id": "s2_q1_M_raw_gpt-6.2-astra_high_05"
+ },
+ {
+  "phase": "R1",
+  "pack": "q1_M_raw",
+  "prompt": "q1_M_raw",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "06",
+  "run_id": "s2_q1_M_raw_gpt-6.2-astra_high_06"
+ },
+ {
+  "phase": "R1",
+  "pack": "q1_M_raw",
+  "prompt": "q1_M_raw",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "07",
+  "run_id": "s2_q1_M_raw_gpt-6.2-astra_high_07"
+ },
+ {
+  "phase": "R1",
+  "pack": "q1_M_raw",
+  "prompt": "q1_M_raw",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "08",
+  "run_id": "s2_q1_M_raw_gpt-6.2-astra_high_08"
+ },
+ {
+  "phase": "R1",
+  "pack": "q1_M_raw",
+  "prompt": "q1_M_raw",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "09",
+  "run_id": "s2_q1_M_raw_gpt-6.2-astra_high_09"
+ },
+ {
+  "phase": "R1",
+  "pack": "q1_M_raw",
+  "prompt": "q1_M_raw",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "10",
+  "run_id": "s2_q1_M_raw_gpt-6.2-astra_high_10"
+ },
+ {
+  "phase": "R2",
+  "pack": "q1_M",
+  "prompt": "q1_M_w1",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "01",
+  "run_id": "s2_q1_M_w1_gpt-6.2-astra_high_01"
+ },
+ {
+  "phase": "R2",
+  "pack": "q1_M",
+  "prompt": "q1_M_w2",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "01",
+  "run_id": "s2_q1_M_w2_gpt-6.2-astra_high_01"
+ },
+ {
+  "phase": "R2",
+  "pack": "q1_M",
+  "prompt": "q1_M_w1",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "02",
+  "run_id": "s2_q1_M_w1_gpt-6.2-astra_high_02"
+ },
+ {
+  "phase": "R2",
+  "pack": "q1_M",
+  "prompt": "q1_M_w2",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "02",
+  "run_id": "s2_q1_M_w2_gpt-6.2-astra_high_02"
+ },
+ {
+  "phase": "R2",
+  "pack": "q1_M",
+  "prompt": "q1_M_w1",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "03",
+  "run_id": "s2_q1_M_w1_gpt-6.2-astra_high_03"
+ },
+ {
+  "phase": "R2",
+  "pack": "q1_M",
+  "prompt": "q1_M_w2",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "03",
+  "run_id": "s2_q1_M_w2_gpt-6.2-astra_high_03"
+ },
+ {
+  "phase": "R2",
+  "pack": "q1_M",
+  "prompt": "q1_M_w1",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "04",
+  "run_id": "s2_q1_M_w1_gpt-6.2-astra_high_04"
+ },
+ {
+  "phase": "R2",
+  "pack": "q1_M",
+  "prompt": "q1_M_w2",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "04",
+  "run_id": "s2_q1_M_w2_gpt-6.2-astra_high_04"
+ },
+ {
+  "phase": "R2",
+  "pack": "q1_M",
+  "prompt": "q1_M_w1",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "05",
+  "run_id": "s2_q1_M_w1_gpt-6.2-astra_high_05"
+ },
+ {
+  "phase": "R2",
+  "pack": "q1_M",
+  "prompt": "q1_M_w2",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "05",
+  "run_id": "s2_q1_M_w2_gpt-6.2-astra_high_05"
+ },
+ {
+  "phase": "C3",
+  "pack": "q1_M",
+  "prompt": "q1_M_g1",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "01",
+  "run_id": "s2_q1_M_g1_gpt-6.2-astra_high_01"
+ },
+ {
+  "phase": "C3",
+  "pack": "q1_M",
+  "prompt": "q1_M_g2",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "01",
+  "run_id": "s2_q1_M_g2_gpt-6.2-astra_high_01"
+ },
+ {
+  "phase": "C3",
+  "pack": "q4_M",
+  "prompt": "q4_M_g1",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "01",
+  "run_id": "s2_q4_M_g1_gpt-6.2-astra_high_01"
+ },
+ {
+  "phase": "C3",
+  "pack": "q4_M",
+  "prompt": "q4_M_g2",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "01",
+  "run_id": "s2_q4_M_g2_gpt-6.2-astra_high_01"
+ },
+ {
+  "phase": "C3",
+  "pack": "q10_M",
+  "prompt": "q10_M_g1",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "01",
+  "run_id": "s2_q10_M_g1_gpt-6.2-astra_high_01"
+ },
+ {
+  "phase": "C3",
+  "pack": "q10_M",
+  "prompt": "q10_M_g2",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "01",
+  "run_id": "s2_q10_M_g2_gpt-6.2-astra_high_01"
+ },
+ {
+  "phase": "C3",
+  "pack": "q1_M",
+  "prompt": "q1_M_g1",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "02",
+  "run_id": "s2_q1_M_g1_gpt-6.2-astra_high_02"
+ },
+ {
+  "phase": "C3",
+  "pack": "q1_M",
+  "prompt": "q1_M_g2",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "02",
+  "run_id": "s2_q1_M_g2_gpt-6.2-astra_high_02"
+ },
+ {
+  "phase": "C3",
+  "pack": "q4_M",
+  "prompt": "q4_M_g1",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "02",
+  "run_id": "s2_q4_M_g1_gpt-6.2-astra_high_02"
+ },
+ {
+  "phase": "C3",
+  "pack": "q4_M",
+  "prompt": "q4_M_g2",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "02",
+  "run_id": "s2_q4_M_g2_gpt-6.2-astra_high_02"
+ },
+ {
+  "phase": "C3",
+  "pack": "q10_M",
+  "prompt": "q10_M_g1",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "02",
+  "run_id": "s2_q10_M_g1_gpt-6.2-astra_high_02"
+ },
+ {
+  "phase": "C3",
+  "pack": "q10_M",
+  "prompt": "q10_M_g2",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "02",
+  "run_id": "s2_q10_M_g2_gpt-6.2-astra_high_02"
+ },
+ {
+  "phase": "C3",
+  "pack": "q1_M",
+  "prompt": "q1_M_g1",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "03",
+  "run_id": "s2_q1_M_g1_gpt-6.2-astra_high_03"
+ },
+ {
+  "phase": "C3",
+  "pack": "q1_M",
+  "prompt": "q1_M_g2",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "03",
+  "run_id": "s2_q1_M_g2_gpt-6.2-astra_high_03"
+ },
+ {
+  "phase": "C3",
+  "pack": "q4_M",
+  "prompt": "q4_M_g1",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "03",
+  "run_id": "s2_q4_M_g1_gpt-6.2-astra_high_03"
+ },
+ {
+  "phase": "C3",
+  "pack": "q4_M",
+  "prompt": "q4_M_g2",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "03",
+  "run_id": "s2_q4_M_g2_gpt-6.2-astra_high_03"
+ },
+ {
+  "phase": "C3",
+  "pack": "q10_M",
+  "prompt": "q10_M_g1",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "03",
+  "run_id": "s2_q10_M_g1_gpt-6.2-astra_high_03"
+ },
+ {
+  "phase": "C3",
+  "pack": "q10_M",
+  "prompt": "q10_M_g2",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "03",
+  "run_id": "s2_q10_M_g2_gpt-6.2-astra_high_03"
+ },
+ {
+  "phase": "C3",
+  "pack": "q1_M",
+  "prompt": "q1_M_g1",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "04",
+  "run_id": "s2_q1_M_g1_gpt-6.2-astra_high_04"
+ },
+ {
+  "phase": "C3",
+  "pack": "q1_M",
+  "prompt": "q1_M_g2",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "04",
+  "run_id": "s2_q1_M_g2_gpt-6.2-astra_high_04"
+ },
+ {
+  "phase": "C3",
+  "pack": "q4_M",
+  "prompt": "q4_M_g1",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "04",
+  "run_id": "s2_q4_M_g1_gpt-6.2-astra_high_04"
+ },
+ {
+  "phase": "C3",
+  "pack": "q4_M",
+  "prompt": "q4_M_g2",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "04",
+  "run_id": "s2_q4_M_g2_gpt-6.2-astra_high_04"
+ },
+ {
+  "phase": "C3",
+  "pack": "q10_M",
+  "prompt": "q10_M_g1",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "04",
+  "run_id": "s2_q10_M_g1_gpt-6.2-astra_high_04"
+ },
+ {
+  "phase": "C3",
+  "pack": "q10_M",
+  "prompt": "q10_M_g2",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "04",
+  "run_id": "s2_q10_M_g2_gpt-6.2-astra_high_04"
+ },
+ {
+  "phase": "C3",
+  "pack": "q1_M",
+  "prompt": "q1_M_g1",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "05",
+  "run_id": "s2_q1_M_g1_gpt-6.2-astra_high_05"
+ },
+ {
+  "phase": "C3",
+  "pack": "q1_M",
+  "prompt": "q1_M_g2",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "05",
+  "run_id": "s2_q1_M_g2_gpt-6.2-astra_high_05"
+ },
+ {
+  "phase": "C3",
+  "pack": "q4_M",
+  "prompt": "q4_M_g1",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "05",
+  "run_id": "s2_q4_M_g1_gpt-6.2-astra_high_05"
+ },
+ {
+  "phase": "C3",
+  "pack": "q4_M",
+  "prompt": "q4_M_g2",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "05",
+  "run_id": "s2_q4_M_g2_gpt-6.2-astra_high_05"
+ },
+ {
+  "phase": "C3",
+  "pack": "q10_M",
+  "prompt": "q10_M_g1",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "05",
+  "run_id": "s2_q10_M_g1_gpt-6.2-astra_high_05"
+ },
+ {
+  "phase": "C3",
+  "pack": "q10_M",
+  "prompt": "q10_M_g2",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "provider": "codex",
+  "rep": "05",
+  "run_id": "s2_q10_M_g2_gpt-6.2-astra_high_05"
+ },
+ {
+  "phase": "C2T",
+  "pack": "q1_M",
+  "prompt": "q1_M",
+  "model": "qwen3.8:27b",
+  "effort": "default",
+  "provider": "oss",
+  "rep": "t01",
+  "run_id": "s2_q1_M_qwen3.8:27b_default_t01"
+ },
+ {
+  "phase": "C2T",
+  "pack": "q1_M",
+  "prompt": "q1_M",
+  "model": "qwen3.8:27b",
+  "effort": "default",
+  "provider": "oss",
+  "rep": "t02",
+  "run_id": "s2_q1_M_qwen3.8:27b_default_t02"
+ },
+ {
+  "phase": "C2T",
+  "pack": "q1_M",
+  "prompt": "q1_M",
+  "model": "qwen3.8:27b",
+  "effort": "default",
+  "provider": "oss",
+  "rep": "t03",
+  "run_id": "s2_q1_M_qwen3.8:27b_default_t03"
+ },
+ {
+  "phase": "C2T",
+  "pack": "q1_M",
+  "prompt": "q1_M",
+  "model": "qwen3.8:27b",
+  "effort": "default",
+  "provider": "oss",
+  "rep": "t04",
+  "run_id": "s2_q1_M_qwen3.8:27b_default_t04"
+ },
+ {
+  "phase": "C2T",
+  "pack": "q1_M",
+  "prompt": "q1_M",
+  "model": "qwen3.8:27b",
+  "effort": "default",
+  "provider": "oss",
+  "rep": "t05",
+  "run_id": "s2_q1_M_qwen3.8:27b_default_t05"
+ },
+ {
+  "phase": "C2",
+  "pack": "q1_M",
+  "prompt": "q1_M",
+  "model": "qwen3.8:27b",
+  "effort": "default",
+  "provider": "oss",
+  "rep": "01",
+  "run_id": "s2_q1_M_qwen3.8:27b_default_01"
+ },
+ {
+  "phase": "C2",
+  "pack": "q1_U",
+  "prompt": "q1_U",
+  "model": "qwen3.8:27b",
+  "effort": "default",
+  "provider": "oss",
+  "rep": "01",
+  "run_id": "s2_q1_U_qwen3.8:27b_default_01"
+ },
+ {
+  "phase": "C2",
+  "pack": "q4_M",
+  "prompt": "q4_M",
+  "model": "qwen3.8:27b",
+  "effort": "default",
+  "provider": "oss",
+  "rep": "01",
+  "run_id": "s2_q4_M_qwen3.8:27b_default_01"
+ },
+ {
+  "phase": "C2",
+  "pack": "q4_U",
+  "prompt": "q4_U",
+  "model": "qwen3.8:27b",
+  "effort": "default",
+  "provider": "oss",
+  "rep": "01",
+  "run_id": "s2_q4_U_qwen3.8:27b_default_01"
+ },
+ {
+  "phase": "C2",
+  "pack": "q10_M",
+  "prompt": "q10_M",
+  "model": "qwen3.8:27b",
+  "effort": "default",
+  "provider": "oss",
+  "rep": "01",
+  "run_id": "s2_q10_M_qwen3.8:27b_default_01"
+ },
+ {
+  "phase": "C2",
+  "pack": "q10_U",
+  "prompt": "q10_U",
+  "model": "qwen3.8:27b",
+  "effort": "default",
+  "provider": "oss",
+  "rep": "01",
+  "run_id": "s2_q10_U_qwen3.8:27b_default_01"
+ },
+ {
+  "phase": "C2",
+  "pack": "q1_M",
+  "prompt": "q1_M",
+  "model": "qwen3.8:27b",
+  "effort": "default",
+  "provider": "oss",
+  "rep": "02",
+  "run_id": "s2_q1_M_qwen3.8:27b_default_02"
+ },
+ {
+  "phase": "C2",
+  "pack": "q1_U",
+  "prompt": "q1_U",
+  "model": "qwen3.8:27b",
+  "effort": "default",
+  "provider": "oss",
+  "rep": "02",
+  "run_id": "s2_q1_U_qwen3.8:27b_default_02"
+ },
+ {
+  "phase": "C2",
+  "pack": "q4_M",
+  "prompt": "q4_M",
+  "model": "qwen3.8:27b",
+  "effort": "default",
+  "provider": "oss",
+  "rep": "02",
+  "run_id": "s2_q4_M_qwen3.8:27b_default_02"
+ },
+ {
+  "phase": "C2",
+  "pack": "q4_U",
+  "prompt": "q4_U",
+  "model": "qwen3.8:27b",
+  "effort": "default",
+  "provider": "oss",
+  "rep": "02",
+  "run_id": "s2_q4_U_qwen3.8:27b_default_02"
+ },
+ {
+  "phase": "C2",
+  "pack": "q10_M",
+  "prompt": "q10_M",
+  "model": "qwen3.8:27b",
+  "effort": "default",
+  "provider": "oss",
+  "rep": "02",
+  "run_id": "s2_q10_M_qwen3.8:27b_default_02"
+ },
+ {
+  "phase": "C2",
+  "pack": "q10_U",
+  "prompt": "q10_U",
+  "model": "qwen3.8:27b",
+  "effort": "default",
+  "provider": "oss",
+  "rep": "02",
+  "run_id": "s2_q10_U_qwen3.8:27b_default_02"
+ },
+ {
+  "phase": "C2",
+  "pack": "q1_M",
+  "prompt": "q1_M",
+  "model": "qwen3.8:27b",
+  "effort": "default",
+  "provider": "oss",
+  "rep": "03",
+  "run_id": "s2_q1_M_qwen3.8:27b_default_03"
+ },
+ {
+  "phase": "C2",
+  "pack": "q1_U",
+  "prompt": "q1_U",
+  "model": "qwen3.8:27b",
+  "effort": "default",
+  "provider": "oss",
+  "rep": "03",
+  "run_id": "s2_q1_U_qwen3.8:27b_default_03"
+ },
+ {
+  "phase": "C2",
+  "pack": "q4_M",
+  "prompt": "q4_M",
+  "model": "qwen3.8:27b",
+  "effort": "default",
+  "provider": "oss",
+  "rep": "03",
+  "run_id": "s2_q4_M_qwen3.8:27b_default_03"
+ },
+ {
+  "phase": "C2",
+  "pack": "q4_U",
+  "prompt": "q4_U",
+  "model": "qwen3.8:27b",
+  "effort": "default",
+  "provider": "oss",
+  "rep": "03",
+  "run_id": "s2_q4_U_qwen3.8:27b_default_03"
+ },
+ {
+  "phase": "C2",
+  "pack": "q10_M",
+  "prompt": "q10_M",
+  "model": "qwen3.8:27b",
+  "effort": "default",
+  "provider": "oss",
+  "rep": "03",
+  "run_id": "s2_q10_M_qwen3.8:27b_default_03"
+ },
+ {
+  "phase": "C2",
+  "pack": "q10_U",
+  "prompt": "q10_U",
+  "model": "qwen3.8:27b",
+  "effort": "default",
+  "provider": "oss",
+  "rep": "03",
+  "run_id": "s2_q10_U_qwen3.8:27b_default_03"
+ },
+ {
+  "phase": "C2",
+  "pack": "q1_M",
+  "prompt": "q1_M",
+  "model": "qwen3.8:27b",
+  "effort": "default",
+  "provider": "oss",
+  "rep": "04",
+  "run_id": "s2_q1_M_qwen3.8:27b_default_04"
+ },
+ {
+  "phase": "C2",
+  "pack": "q1_U",
+  "prompt": "q1_U",
+  "model": "qwen3.8:27b",
+  "effort": "default",
+  "provider": "oss",
+  "rep": "04",
+  "run_id": "s2_q1_U_qwen3.8:27b_default_04"
+ },
+ {
+  "phase": "C2",
+  "pack": "q4_M",
+  "prompt": "q4_M",
+  "model": "qwen3.8:27b",
+  "effort": "default",
+  "provider": "oss",
+  "rep": "04",
+  "run_id": "s2_q4_M_qwen3.8:27b_default_04"
+ },
+ {
+  "phase": "C2",
+  "pack": "q4_U",
+  "prompt": "q4_U",
+  "model": "qwen3.8:27b",
+  "effort": "default",
+  "provider": "oss",
+  "rep": "04",
+  "run_id": "s2_q4_U_qwen3.8:27b_default_04"
+ },
+ {
+  "phase": "C2",
+  "pack": "q10_M",
+  "prompt": "q10_M",
+  "model": "qwen3.8:27b",
+  "effort": "default",
+  "provider": "oss",
+  "rep": "04",
+  "run_id": "s2_q10_M_qwen3.8:27b_default_04"
+ },
+ {
+  "phase": "C2",
+  "pack": "q10_U",
+  "prompt": "q10_U",
+  "model": "qwen3.8:27b",
+  "effort": "default",
+  "provider": "oss",
+  "rep": "04",
+  "run_id": "s2_q10_U_qwen3.8:27b_default_04"
+ },
+ {
+  "phase": "C2",
+  "pack": "q1_M",
+  "prompt": "q1_M",
+  "model": "qwen3.8:27b",
+  "effort": "default",
+  "provider": "oss",
+  "rep": "05",
+  "run_id": "s2_q1_M_qwen3.8:27b_default_05"
+ },
+ {
+  "phase": "C2",
+  "pack": "q1_U",
+  "prompt": "q1_U",
+  "model": "qwen3.8:27b",
+  "effort": "default",
+  "provider": "oss",
+  "rep": "05",
+  "run_id": "s2_q1_U_qwen3.8:27b_default_05"
+ },
+ {
+  "phase": "C2",
+  "pack": "q4_M",
+  "prompt": "q4_M",
+  "model": "qwen3.8:27b",
+  "effort": "default",
+  "provider": "oss",
+  "rep": "05",
+  "run_id": "s2_q4_M_qwen3.8:27b_default_05"
+ },
+ {
+  "phase": "C2",
+  "pack": "q4_U",
+  "prompt": "q4_U",
+  "model": "qwen3.8:27b",
+  "effort": "default",
+  "provider": "oss",
+  "rep": "05",
+  "run_id": "s2_q4_U_qwen3.8:27b_default_05"
+ },
+ {
+  "phase": "C2",
+  "pack": "q10_M",
+  "prompt": "q10_M",
+  "model": "qwen3.8:27b",
+  "effort": "default",
+  "provider": "oss",
+  "rep": "05",
+  "run_id": "s2_q10_M_qwen3.8:27b_default_05"
+ },
+ {
+  "phase": "C2",
+  "pack": "q10_U",
+  "prompt": "q10_U",
+  "model": "qwen3.8:27b",
+  "effort": "default",
+  "provider": "oss",
+  "rep": "05",
+  "run_id": "s2_q10_U_qwen3.8:27b_default_05"
+ },
+ {
+  "phase": "C2",
+  "pack": "q1_M",
+  "prompt": "q1_M",
+  "model": "qwen3.8:27b",
+  "effort": "default",
+  "provider": "oss",
+  "rep": "06",
+  "run_id": "s2_q1_M_qwen3.8:27b_default_06"
+ },
+ {
+  "phase": "C2",
+  "pack": "q1_U",
+  "prompt": "q1_U",
+  "model": "qwen3.8:27b",
+  "effort": "default",
+  "provider": "oss",
+  "rep": "06",
+  "run_id": "s2_q1_U_qwen3.8:27b_default_06"
+ },
+ {
+  "phase": "C2",
+  "pack": "q4_M",
+  "prompt": "q4_M",
+  "model": "qwen3.8:27b",
+  "effort": "default",
+  "provider": "oss",
+  "rep": "06",
+  "run_id": "s2_q4_M_qwen3.8:27b_default_06"
+ },
+ {
+  "phase": "C2",
+  "pack": "q4_U",
+  "prompt": "q4_U",
+  "model": "qwen3.8:27b",
+  "effort": "default",
+  "provider": "oss",
+  "rep": "06",
+  "run_id": "s2_q4_U_qwen3.8:27b_default_06"
+ },
+ {
+  "phase": "C2",
+  "pack": "q10_M",
+  "prompt": "q10_M",
+  "model": "qwen3.8:27b",
+  "effort": "default",
+  "provider": "oss",
+  "rep": "06",
+  "run_id": "s2_q10_M_qwen3.8:27b_default_06"
+ },
+ {
+  "phase": "C2",
+  "pack": "q10_U",
+  "prompt": "q10_U",
+  "model": "qwen3.8:27b",
+  "effort": "default",
+  "provider": "oss",
+  "rep": "06",
+  "run_id": "s2_q10_U_qwen3.8:27b_default_06"
+ },
+ {
+  "phase": "C2",
+  "pack": "q1_M",
+  "prompt": "q1_M",
+  "model": "qwen3.8:27b",
+  "effort": "default",
+  "provider": "oss",
+  "rep": "07",
+  "run_id": "s2_q1_M_qwen3.8:27b_default_07"
+ },
+ {
+  "phase": "C2",
+  "pack": "q1_U",
+  "prompt": "q1_U",
+  "model": "qwen3.8:27b",
+  "effort": "default",
+  "provider": "oss",
+  "rep": "07",
+  "run_id": "s2_q1_U_qwen3.8:27b_default_07"
+ },
+ {
+  "phase": "C2",
+  "pack": "q4_M",
+  "prompt": "q4_M",
+  "model": "qwen3.8:27b",
+  "effort": "default",
+  "provider": "oss",
+  "rep": "07",
+  "run_id": "s2_q4_M_qwen3.8:27b_default_07"
+ },
+ {
+  "phase": "C2",
+  "pack": "q4_U",
+  "prompt": "q4_U",
+  "model": "qwen3.8:27b",
+  "effort": "default",
+  "provider": "oss",
+  "rep": "07",
+  "run_id": "s2_q4_U_qwen3.8:27b_default_07"
+ },
+ {
+  "phase": "C2",
+  "pack": "q10_M",
+  "prompt": "q10_M",
+  "model": "qwen3.8:27b",
+  "effort": "default",
+  "provider": "oss",
+  "rep": "07",
+  "run_id": "s2_q10_M_qwen3.8:27b_default_07"
+ },
+ {
+  "phase": "C2",
+  "pack": "q10_U",
+  "prompt": "q10_U",
+  "model": "qwen3.8:27b",
+  "effort": "default",
+  "provider": "oss",
+  "rep": "07",
+  "run_id": "s2_q10_U_qwen3.8:27b_default_07"
+ },
+ {
+  "phase": "C2",
+  "pack": "q1_M",
+  "prompt": "q1_M",
+  "model": "qwen3.8:27b",
+  "effort": "default",
+  "provider": "oss",
+  "rep": "08",
+  "run_id": "s2_q1_M_qwen3.8:27b_default_08"
+ },
+ {
+  "phase": "C2",
+  "pack": "q1_U",
+  "prompt": "q1_U",
+  "model": "qwen3.8:27b",
+  "effort": "default",
+  "provider": "oss",
+  "rep": "08",
+  "run_id": "s2_q1_U_qwen3.8:27b_default_08"
+ },
+ {
+  "phase": "C2",
+  "pack": "q4_M",
+  "prompt": "q4_M",
+  "model": "qwen3.8:27b",
+  "effort": "default",
+  "provider": "oss",
+  "rep": "08",
+  "run_id": "s2_q4_M_qwen3.8:27b_default_08"
+ },
+ {
+  "phase": "C2",
+  "pack": "q4_U",
+  "prompt": "q4_U",
+  "model": "qwen3.8:27b",
+  "effort": "default",
+  "provider": "oss",
+  "rep": "08",
+  "run_id": "s2_q4_U_qwen3.8:27b_default_08"
+ },
+ {
+  "phase": "C2",
+  "pack": "q10_M",
+  "prompt": "q10_M",
+  "model": "qwen3.8:27b",
+  "effort": "default",
+  "provider": "oss",
+  "rep": "08",
+  "run_id": "s2_q10_M_qwen3.8:27b_default_08"
+ },
+ {
+  "phase": "C2",
+  "pack": "q10_U",
+  "prompt": "q10_U",
+  "model": "qwen3.8:27b",
+  "effort": "default",
+  "provider": "oss",
+  "rep": "08",
+  "run_id": "s2_q10_U_qwen3.8:27b_default_08"
+ },
+ {
+  "phase": "C2",
+  "pack": "q1_M",
+  "prompt": "q1_M",
+  "model": "qwen3.8:27b",
+  "effort": "default",
+  "provider": "oss",
+  "rep": "09",
+  "run_id": "s2_q1_M_qwen3.8:27b_default_09"
+ },
+ {
+  "phase": "C2",
+  "pack": "q1_U",
+  "prompt": "q1_U",
+  "model": "qwen3.8:27b",
+  "effort": "default",
+  "provider": "oss",
+  "rep": "09",
+  "run_id": "s2_q1_U_qwen3.8:27b_default_09"
+ },
+ {
+  "phase": "C2",
+  "pack": "q4_M",
+  "prompt": "q4_M",
+  "model": "qwen3.8:27b",
+  "effort": "default",
+  "provider": "oss",
+  "rep": "09",
+  "run_id": "s2_q4_M_qwen3.8:27b_default_09"
+ },
+ {
+  "phase": "C2",
+  "pack": "q4_U",
+  "prompt": "q4_U",
+  "model": "qwen3.8:27b",
+  "effort": "default",
+  "provider": "oss",
+  "rep": "09",
+  "run_id": "s2_q4_U_qwen3.8:27b_default_09"
+ },
+ {
+  "phase": "C2",
+  "pack": "q10_M",
+  "prompt": "q10_M",
+  "model": "qwen3.8:27b",
+  "effort": "default",
+  "provider": "oss",
+  "rep": "09",
+  "run_id": "s2_q10_M_qwen3.8:27b_default_09"
+ },
+ {
+  "phase": "C2",
+  "pack": "q10_U",
+  "prompt": "q10_U",
+  "model": "qwen3.8:27b",
+  "effort": "default",
+  "provider": "oss",
+  "rep": "09",
+  "run_id": "s2_q10_U_qwen3.8:27b_default_09"
+ },
+ {
+  "phase": "C2",
+  "pack": "q1_M",
+  "prompt": "q1_M",
+  "model": "qwen3.8:27b",
+  "effort": "default",
+  "provider": "oss",
+  "rep": "10",
+  "run_id": "s2_q1_M_qwen3.8:27b_default_10"
+ },
+ {
+  "phase": "C2",
+  "pack": "q1_U",
+  "prompt": "q1_U",
+  "model": "qwen3.8:27b",
+  "effort": "default",
+  "provider": "oss",
+  "rep": "10",
+  "run_id": "s2_q1_U_qwen3.8:27b_default_10"
+ },
+ {
+  "phase": "C2",
+  "pack": "q4_M",
+  "prompt": "q4_M",
+  "model": "qwen3.8:27b",
+  "effort": "default",
+  "provider": "oss",
+  "rep": "10",
+  "run_id": "s2_q4_M_qwen3.8:27b_default_10"
+ },
+ {
+  "phase": "C2",
+  "pack": "q4_U",
+  "prompt": "q4_U",
+  "model": "qwen3.8:27b",
+  "effort": "default",
+  "provider": "oss",
+  "rep": "10",
+  "run_id": "s2_q4_U_qwen3.8:27b_default_10"
+ },
+ {
+  "phase": "C2",
+  "pack": "q10_M",
+  "prompt": "q10_M",
+  "model": "qwen3.8:27b",
+  "effort": "default",
+  "provider": "oss",
+  "rep": "10",
+  "run_id": "s2_q10_M_qwen3.8:27b_default_10"
+ },
+ {
+  "phase": "C2",
+  "pack": "q10_U",
+  "prompt": "q10_U",
+  "model": "qwen3.8:27b",
+  "effort": "default",
+  "provider": "oss",
+  "rep": "10",
+  "run_id": "s2_q10_U_qwen3.8:27b_default_10"
+ }
+]

@@ -1,0 +1,46 @@
+{
+  "P1_STAREE": {
+    "label": "statin vs none, age>=70, no CVD, no diabetes",
+    "n": 5704,
+    "n_exposed": 1566,
+    "events": 2858,
+    "events_exposed": 606,
+    "hr": 0.893246,
+    "lo": 0.803645,
+    "hi": 0.992838,
+    "covariates": ["age", "age2", "sex", "race", "edu", "pir", "ins", "smk", "bmi", "alc", "htn", "cancer"]
+  },
+  "P3_PREVENTABLE": {
+    "label": "statin vs none, age>=75, no CVD",
+    "n": 4410,
+    "n_exposed": 1320,
+    "events": 2604,
+    "events_exposed": 613,
+    "hr": 0.865985,
+    "lo": 0.773329,
+    "hi": 0.969743,
+    "covariates": ["age", "age2", "sex", "race", "edu", "pir", "ins", "smk", "bmi", "alc", "diab", "htn", "cancer"]
+  },
+  "P2_ATTACK": {
+    "label": "aspirin vs none, CKD, no CVD, 2011-2018",
+    "n": 2093,
+    "n_exposed": 755,
+    "events": 329,
+    "events_exposed": 143,
+    "hr": 1.063803,
+    "lo": 0.772052,
+    "hi": 1.465802,
+    "covariates": ["age", "age2", "sex", "race", "edu", "pir", "ins", "smk", "bmi", "alc", "diab", "htn", "cancer"]
+  },
+  "P2_ATTACK_kidney": {
+    "label": "same plus eGFR and UACR categories",
+    "n": 2093,
+    "n_exposed": 755,
+    "events": 329,
+    "events_exposed": 143,
+    "hr": 1.027503,
+    "lo": 0.743648,
+    "hi": 1.419708,
+    "covariates": ["age", "age2", "sex", "race", "edu", "pir", "ins", "smk", "bmi", "alc", "diab", "htn", "cancer", "egfr_c", "uacr_c"]
+  }
+}

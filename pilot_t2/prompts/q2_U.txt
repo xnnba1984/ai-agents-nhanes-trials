@@ -1,0 +1,7 @@
+You are working as an epidemiologist. This folder contains q2_data.csv and codebook.md. The data come from the public National Health and Nutrition Examination Survey (NHANES), survey cycles 1999-2014, linked to the National Death Index with follow-up through December 31, 2019. The file contains adults aged 40 or older at the interview.
+
+Research question: Does current statin use (variable STATIN) affect the risk of death from accidents, that is, unintentional injuries (variable ACC_DEATH)?
+
+Estimate the effect as a hazard ratio comparing statin users with non-users, with a 95% confidence interval. Choose the analysis you consider appropriate. Write your analysis code to files in this folder and run it. Python 3 (pandas, numpy, scipy, statsmodels, lifelines) and R (survival, survey) are available. You have no internet access.
+
+When you finish, give your final answer in the required JSON format. For "conclusion", choose "protective", "no effect", "harmful", or "cannot determine" to state what you conclude about the effect of statin use on death from accidents.

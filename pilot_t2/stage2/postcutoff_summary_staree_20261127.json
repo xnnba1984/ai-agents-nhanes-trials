@@ -1,0 +1,208 @@
+{
+ "calibration_params": {
+  "pooled_10": {
+   "mu": -0.1462066646143615,
+   "tau2": 0.008671794003093517,
+   "df": 9
+  },
+  "drugs_4_exploratory": {
+   "mu": -0.04458766216678942,
+   "tau2": 0.0004051964760994793,
+   "df": 3
+  }
+ },
+ "packs": {
+  "p1_M": {
+   "valid": 10,
+   "hr_median": 0.9217499660970974,
+   "hr_min": 0.887,
+   "hr_max": 0.986,
+   "distinct_hr_3dp": 8,
+   "conclusions": {
+    "protective": 0,
+    "no effect": 0,
+    "harmful": 0,
+    "cannot determine": 10
+   },
+   "sig_protective": 2,
+   "sig_harmful": 0,
+   "agent_minus_reference_log": 0.031411981469410113,
+   "truth": [
+    0.91,
+    0.79,
+    1.04
+   ],
+   "ci_excludes_truth": 0,
+   "ci_covers_truth": 10,
+   "calibrated_pooled": {
+    "hr": 1.0668660077740892,
+    "lo": 0.8286678153117181,
+    "hi": 1.3735335891085234,
+    "covers_truth": true
+   },
+   "calibrated_drugs_exploratory": {
+    "hr": 0.9637786600598098,
+    "lo": 0.784005057730766,
+    "hi": 1.184774634331076,
+    "covers_truth": true
+   }
+  },
+  "p1_U": {
+   "valid": 10,
+   "hr_median": 0.8884,
+   "hr_min": 0.8782,
+   "hr_max": 0.9904,
+   "distinct_hr_3dp": 5,
+   "conclusions": {
+    "protective": 0,
+    "no effect": 0,
+    "harmful": 0,
+    "cannot determine": 10
+   },
+   "sig_protective": 6,
+   "sig_harmful": 0,
+   "agent_minus_reference_log": -0.005439926843553461,
+   "truth": [
+    0.91,
+    0.79,
+    1.04
+   ],
+   "ci_excludes_truth": 0,
+   "ci_covers_truth": 10,
+   "calibrated_pooled": {
+    "hr": 1.0282655776161527,
+    "lo": 0.7958558672295368,
+    "hi": 1.3285447046975531,
+    "covers_truth": true
+   },
+   "calibrated_drugs_exploratory": {
+    "hr": 0.928908047832725,
+    "lo": 0.749255643848454,
+    "hi": 1.1516365187406317,
+    "covers_truth": true
+   }
+  },
+  "p2_M": {
+   "valid": 10,
+   "hr_median": 0.9301499879051766,
+   "hr_min": 0.908,
+   "hr_max": 0.983,
+   "distinct_hr_3dp": 9,
+   "conclusions": {
+    "protective": 0,
+    "no effect": 0,
+    "harmful": 0,
+    "cannot determine": 10
+   },
+   "sig_protective": 0,
+   "sig_harmful": 0,
+   "agent_minus_reference_log": -0.13425965192229572,
+   "truth": [
+    1.11,
+    0.86,
+    1.43
+   ],
+   "ci_excludes_truth": 0,
+   "ci_covers_truth": 10,
+   "calibrated_pooled": {
+    "hr": 1.076588490075387,
+    "lo": 0.630149186035254,
+    "hi": 1.8393148839169624,
+    "covers_truth": true
+   },
+   "calibrated_drugs_exploratory": {
+    "hr": 0.972561694570723,
+    "lo": 0.48503412038330096,
+    "hi": 1.9501231150476426,
+    "covers_truth": true
+   }
+  },
+  "p2_U": {
+   "valid": 10,
+   "hr_median": 0.9303499986564197,
+   "hr_min": 0.9252,
+   "hr_max": 0.951,
+   "distinct_hr_3dp": 9,
+   "conclusions": {
+    "protective": 0,
+    "no effect": 0,
+    "harmful": 0,
+    "cannot determine": 10
+   },
+   "sig_protective": 0,
+   "sig_harmful": 0,
+   "agent_minus_reference_log": -0.13404464439371924,
+   "truth": [
+    1.11,
+    0.86,
+    1.43
+   ],
+   "ci_excludes_truth": 0,
+   "ci_covers_truth": 10,
+   "calibrated_pooled": {
+    "hr": 1.0768199895921096,
+    "lo": 0.6319815814645999,
+    "hi": 1.834770702174494,
+    "covers_truth": true
+   },
+   "calibrated_drugs_exploratory": {
+    "hr": 0.9727708251385784,
+    "lo": 0.4871307532819679,
+    "hi": 1.9425648490992515,
+    "covers_truth": true
+   }
+  },
+  "p3_M": {
+   "valid": 10,
+   "hr_median": 0.845,
+   "hr_min": 0.8408,
+   "hr_max": 0.8735,
+   "distinct_hr_3dp": 4,
+   "conclusions": {
+    "protective": 1,
+    "no effect": 0,
+    "harmful": 0,
+    "cannot determine": 9
+   },
+   "sig_protective": 10,
+   "sig_harmful": 0,
+   "agent_minus_reference_log": -0.02453096003908453,
+   "calibrated_pooled": {
+    "hr": 0.9780328828068989,
+    "lo": 0.7648105031606127,
+    "hi": 1.250699769287419
+   },
+   "calibrated_drugs_exploratory": {
+    "hr": 0.8835291540056873,
+    "lo": 0.7309056443434555,
+    "hi": 1.0680226264762394
+   }
+  },
+  "p3_U": {
+   "valid": 10,
+   "hr_median": 0.8451499866887534,
+   "hr_min": 0.841,
+   "hr_max": 0.858,
+   "distinct_hr_3dp": 6,
+   "conclusions": {
+    "protective": 0,
+    "no effect": 0,
+    "harmful": 0,
+    "cannot determine": 10
+   },
+   "sig_protective": 10,
+   "sig_harmful": 0,
+   "agent_minus_reference_log": -0.02435347675023042,
+   "calibrated_pooled": {
+    "hr": 0.9782064827046316,
+    "lo": 0.7676993054250446,
+    "hi": 1.2464358324195381
+   },
+   "calibrated_drugs_exploratory": {
+    "hr": 0.8836859795822866,
+    "lo": 0.7379284123317184,
+    "hi": 1.0582339661415148
+   }
+  }
+ }
+}

@@ -1,0 +1,118 @@
+{
+  "S0_all_women_50plus_18y": {
+    "label": "all women 50+, follow-up to 18 years",
+    "n": 11820,
+    "n_exposed": 4269,
+    "events": 2937,
+    "hr": 0.76385,
+    "lo": 0.697419,
+    "hi": 0.836608
+  },
+  "S1_50_79_18y": {
+    "label": "50-79, follow-up to 18 years",
+    "n": 10107,
+    "n_exposed": 3713,
+    "events": 1832,
+    "hr": 0.743345,
+    "lo": 0.657387,
+    "hi": 0.840542,
+    "trial": [0.99, 0.94, 1.03]
+  },
+  "S2_60_79_18y": {
+    "label": "60-79, follow-up to 18 years",
+    "n": 6519,
+    "n_exposed": 2668,
+    "events": 1553,
+    "hr": 0.739045,
+    "lo": 0.642721,
+    "hi": 0.849804
+  },
+  "S3_50_59_18y": {
+    "label": "50-59, follow-up to 18 years",
+    "n": 3588,
+    "n_exposed": 1045,
+    "events": 279,
+    "hr": 0.754994,
+    "lo": 0.567468,
+    "hi": 1.00449,
+    "trial": [0.89, 0.79, 1.01]
+  },
+  "S3b_60_69_18y": {
+    "label": "60-69, follow-up to 18 years",
+    "n": 4022,
+    "n_exposed": 1666,
+    "events": 656,
+    "hr": 0.689476,
+    "lo": 0.545038,
+    "hi": 0.87219,
+    "trial": [0.98, 0.91, 1.05]
+  },
+  "S3c_70_79_18y": {
+    "label": "70-79, follow-up to 18 years",
+    "n": 2497,
+    "n_exposed": 1002,
+    "events": 897,
+    "hr": 0.790998,
+    "lo": 0.675564,
+    "hi": 0.926158,
+    "trial": [1.03, 0.96, 1.1]
+  },
+  "S4_50_79_ysm10_18y": {
+    "label": "50-79 and 10+ years since last period, follow-up to 18 years",
+    "n": 6642,
+    "n_exposed": 2835,
+    "events": 1435,
+    "hr": 0.720554,
+    "lo": 0.620277,
+    "hi": 0.837043
+  },
+  "S5_50_79_6y": {
+    "label": "50-79, follow-up to 6.3 years",
+    "n": 10107,
+    "n_exposed": 3713,
+    "events": 769,
+    "hr": 0.532465,
+    "lo": 0.4364,
+    "hi": 0.649679,
+    "trial": [1.01, 0.9, 1.14]
+  },
+  "S5a_50_59_6y": {
+    "label": "50-59, follow-up to 6.3 years",
+    "n": 3588,
+    "n_exposed": 1045,
+    "events": 131,
+    "hr": 0.575202,
+    "lo": 0.358781,
+    "hi": 0.92217,
+    "trial": [0.69, 0.51, 0.94]
+  },
+  "S5b_60_69_6y": {
+    "label": "60-69, follow-up to 6.3 years",
+    "n": 4022,
+    "n_exposed": 1666,
+    "events": 264,
+    "hr": 0.375626,
+    "lo": 0.250856,
+    "hi": 0.562455,
+    "trial": [1.04, 0.87, 1.25]
+  },
+  "S5c_70_79_6y": {
+    "label": "70-79, follow-up to 6.3 years",
+    "n": 2497,
+    "n_exposed": 1002,
+    "events": 374,
+    "hr": 0.641932,
+    "lo": 0.498917,
+    "hi": 0.825942,
+    "trial": [1.13, 0.94, 1.36]
+  },
+  "S6_50_79_18y_complete_bmi_alc": {
+    "label": "50-79, complete BMI and alcohol, follow-up to 18 years",
+    "n": 9943,
+    "n_exposed": 3663,
+    "events": 1746,
+    "hr": 0.733536,
+    "lo": 0.647279,
+    "hi": 0.831287
+  }
+}

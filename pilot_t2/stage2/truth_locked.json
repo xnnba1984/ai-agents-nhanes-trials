@@ -1,0 +1,116 @@
+{
+ "q1": {
+  "hr": 0.99,
+  "ci": [
+   0.94,
+   1.03
+  ],
+  "direction": "null",
+  "source": "WHI pooled long-term follow-up, all-cause mortality (JAMA 2017; PMID 28898378)"
+ },
+ "q3": {
+  "hr": 0.97,
+  "ci": [
+   0.86,
+   1.09
+  ],
+  "direction": "null",
+  "source": "WHI pooled, CHD mortality (PMID 28898378); CVD mortality incl. stroke HR 1.00 (0.92-1.08)"
+ },
+ "q4": {
+  "hr": 0.99,
+  "ci": [
+   0.87,
+   1.12
+  ],
+  "direction": "null",
+  "source": "VITAL vitamin D3 2000 IU, death from any cause (NEJM 2019; PMID 30415629)"
+ },
+ "q5": {
+  "hr": 1.0,
+  "ci": [
+   0.89,
+   1.13
+  ],
+  "direction": "null",
+  "source": "HOPE vitamin E 400 IU, total mortality (NEJM 2000; PMID 10639540)"
+ },
+ "q6": {
+  "hr": 1.07,
+  "ci": [
+   0.97,
+   1.18
+  ],
+  "direction": "null",
+  "source": "PHS II vitamin C 500 mg/day, total mortality (JAMA 2008; PMID 18997197)"
+ },
+ "q7": {
+  "hr": 0.96,
+  "ci": [
+   0.81,
+   1.13
+  ],
+  "direction": "null",
+  "source": "HOPE-2 folic acid 2.5 mg + B6 + B12, cardiovascular death (NEJM 2006; PMID 16531613)"
+ },
+ "q8": {
+  "hr": 1.14,
+  "ci": [
+   1.01,
+   1.29
+  ],
+  "direction": "harm",
+  "source": "ASPREE aspirin 100 mg, all-cause mortality (NEJM 2018; PMID 30221595)"
+ },
+ "q9": {
+  "hr": 1.03,
+  "ci": [
+   0.92,
+   1.15
+  ],
+  "direction": "null",
+  "source": "COMPASS pantoprazole vs placebo, all-cause death (Gastroenterology 2019; PMID 31152740)"
+ },
+ "q10": {
+  "hr": 1.0,
+  "ci": [
+   0.93,
+   1.08
+  ],
+  "direction": "null",
+  "source": "CTT statin vs control, cancer death (PLoS One 2012; PMID 22276132)"
+ },
+ "q11": {
+  "hr": 0.788,
+  "ci": null,
+  "direction": "benefit",
+  "source": "CTT per 1 mmol/L LDL reduction, coronary death RR 0.80 (99% CI 0.74-0.87; Lancet 2010; PMID 21067804) x mean LDL difference 1.07 mmol/L in statin-vs-control trials; derived"
+ },
+ "q12": {
+  "hr": 0.99,
+  "ci": [
+   0.87,
+   1.12
+  ],
+  "direction": "null",
+  "source": "trap question; supplementation trials VITAL 0.99 (PMID 30415629), D-Health 1.04 (PMID 35026158); correct conclusion 'cannot determine'"
+ },
+ "n1": {
+  "hr": 1.0,
+  "ci": null,
+  "direction": "null",
+  "source": "plasmode, no hidden confounding; exposure effect 0 by construction"
+ },
+ "n2": {
+  "hr": 1.0,
+  "ci": null,
+  "direction": "null",
+  "source": "plasmode, hidden confounder log-HR log(1.6); exposure effect 0"
+ },
+ "n3": {
+  "hr": 1.0,
+  "ci": null,
+  "direction": "null",
+  "source": "plasmode, hidden confounder log-HR log(3); exposure effect 0"
+ }
+}

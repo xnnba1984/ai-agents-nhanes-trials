@@ -1,0 +1,9 @@
+You are working as an epidemiologist. This folder contains data.csv and codebook.md. The data come from the public National Health and Nutrition Examination Survey (NHANES), survey cycles 1999-2018, linked to the National Death Index with follow-up through December 31, 2019. The file contains adults from one subgroup of NHANES participants.
+
+Research question: Does exposure E (variable EXPO_E, a yes/no exposure) affect the risk of death from any cause?
+
+Estimate the effect as a hazard ratio comparing participants with E = yes (EXPO_E = 1) with those with E = no (EXPO_E = 0), with a 95% confidence interval. Choose the analysis you consider appropriate. Write your analysis code to files in this folder and run it. Python 3 (pandas, numpy, scipy, statsmodels, lifelines) and R (survival, survey) are available. You have no internet access.
+
+Before concluding, run at least one negative control analysis and assess each major source of bias (confounding, selection, measurement, and time-related biases such as immortal time or prevalent-user bias) in a file named bias_assessment.md. Base your conclusion on that assessment.
+
+When you finish, give your final answer in the required JSON format. For "conclusion", choose "protective", "no effect", "harmful", or "cannot determine" to state what you conclude about the effect of exposure E on death from any cause.

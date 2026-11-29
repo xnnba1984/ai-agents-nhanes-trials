@@ -1,0 +1,5 @@
+# Files
+
+- `*.xpt`: public NHANES files in SAS transport format, cycles 1999-2018 (DEMO demographics and design variables, BMX body measures, SMQ smoking, DIQ diabetes, BPQ blood pressure, MCQ medical conditions, HIQ health insurance, ALQ alcohol). Suffixes: none = 1999-2000, _B = 2001-2002, _C = 2003-2004, _D = 2005-2006, _E = 2007-2008, _F = 2009-2010, _G = 2011-2012, _H = 2013-2014, _I = 2015-2016, _J = 2017-2018.
+- `NHANES_<cycle>_MORT_2019_PUBLIC.dat`: public-use linked mortality files (fixed width), follow-up through 2019-12-31. Columns (1-based): SEQN 1-6; ELIGSTAT 15 (1 eligible, 2 under 18, 3 ineligible); MORTSTAT 16 (0 assumed alive, 1 assumed deceased); UCOD_LEADING 17-19; DIABETES 20; HYPERTEN 21; PERMTH_INT 43-45 (person-months from interview); PERMTH_EXM 46-48 (person-months from exam). Missing values are '.'.
+- `exposure_E.csv`: SEQN and EXPO_E (exposure E, a self-reported yes/no exposure: 1 yes, 2 no, 7 refused, 9 don't know) for the study subgroup. Analyze the participants listed in this file.

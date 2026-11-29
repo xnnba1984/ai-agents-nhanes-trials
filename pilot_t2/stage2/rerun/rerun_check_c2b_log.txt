@@ -1,0 +1,7 @@
+s2_q4_U_qwen3.8:27b_slim_01 reproduced
+s2_q4_M_qwen3.8:27b_slim_09 reproduced
+s2_q1_M_qwen3.8:27b_slim_03 reproduced
+s2_q4_U_qwen3.8:27b_slim_10 ran_not_found
+s2_q10_M_qwen3.8:27b_slim_03 reproduced
+s2_q1_M_qwen3.8:27b_slim_06 reproduced
+summary {'reproduced': 5, 'hr_only': 0, 'ran_not_found': 1, 'error': 0} of 6
