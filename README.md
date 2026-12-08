@@ -1,6 +1,6 @@
 # Replication materials
 
-These materials accompany the article "AI Agents Reproduce Prespecified Observational Analyses and Their Design-Driven Disagreement with Randomized Trials" by Lin Wang, Jingchuan Serena Guo, Jing Su, and Nan Miles Xi.
+These materials accompany the article "AI Agents Reproduce Prespecified Observational Estimates and Their Disagreement with Randomized Trials" by Lin Wang, Jingchuan Serena Guo, Jing Su, and Nan Miles Xi.
 
 AI agents analyzed observational data from the National Health and Nutrition Examination Survey (NHANES) to answer questions that randomized trials had answered. Their estimates were compared with prespecified reference analyses of the same files and with the trial results. Predictions for four trials that had not yet reported were registered on the Open Science Framework. The registrations are at https://osf.io/v29ea (PREVENTABLE), https://osf.io/rk9sz (NorEx), https://osf.io/qy5th (SPIRRIT-HFpEF), and https://osf.io/gf8bm (Add-Aspirin). This repository holds the analysis files, the task instructions, the agent outputs, and the analysis code.
 

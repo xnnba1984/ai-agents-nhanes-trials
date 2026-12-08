@@ -119,7 +119,7 @@ def table(key, head, rows, title, note=None):
 def repo_table(fname, head, rows, title, note=None):
     REPO.append((fname, head, rows, title, note))
 
-TITLE = "AI Agents Reproduce Prespecified Observational Analyses and Their Design-Driven Disagreement with Randomized Trials"
+TITLE = "AI Agents Reproduce Prespecified Observational Estimates and Their Disagreement with Randomized Trials"
 REPO_URL = "https://github.com/xnnba1984/ai-agents-nhanes-trials"
 L.extend(["---", 'title: "Supplementary"', "---", "", "```{=openxml}", '<w:p><w:pPr><w:pStyle w:val="FirstParagraph"/></w:pPr></w:p>', "```", "",
           f"This supplement accompanies the article “{TITLE}.” Six further tables are in the folder supplementary_tables of the public repository at {REPO_URL}. "

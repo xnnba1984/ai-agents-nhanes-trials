@@ -1,6 +1,6 @@
 # Supplementary tables in the repository
 
-These tables accompany the article “AI Agents Reproduce Prespecified Observational Analyses and Their Design-Driven Disagreement with Randomized Trials”. They complement the Supplementary, whose tables are numbered S1 to S19.
+These tables accompany the article “AI Agents Reproduce Prespecified Observational Estimates and Their Disagreement with Randomized Trials”. They complement the Supplementary, whose tables are numbered S1 to S19.
 
 | File | Table |
 |---|---|
