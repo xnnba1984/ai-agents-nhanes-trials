@@ -33,17 +33,17 @@ lines = ["::: {custom-style=\"Caption\"}", "**Table 1. Questions, NHANES Analysi
          "|-------------|---------|---------------|------------|---------|------------|-------------|-----------------|"]
 for q, ex, out, pop, trial in T1:
     c = a["A3_covariates"][q]; t = truth[q]
-    thr = ci(t["hr"], t["ci"][0], t["ci"][1]) if t.get("ci") else f"{r2(t['hr'])} (derived)"
+    thr = ci(t["hr"], t["ci"][0], t["ci"][1]) if t.get("ci") else "0.788 (0.74–0.84)*"
     cause = {"Death from any cause": "Any cause", "Death from heart disease": "Heart disease", "Death from cancer": "Cancer"}[out]
     lines.append(f"| {ex} | {cause} | {pop} | {n(c['n_exposed'] + c['n_unexposed'])} | {n(c['n_exposed'])} | {n(c['deaths_exposed'])}/{n(c['deaths_unexposed'])} | {trial} | {thr} |")
-lines += ["", "::: {custom-style=\"TableNote\"}", ("Deaths are deaths from the cause shown. Participants and deaths are unweighted counts in the analysis files given to the agents. "
+lines += ["", "::: {custom-style=\"TableNote\"}", ("Counts are unweighted and come from the analysis files given to the agents. Deaths are from the cause shown. "
                "The NHANES outcome for heart disease is death from any heart disease. The WHI value is for death from coronary heart disease, and the "
-               "HOPE-2 value is for death from cardiovascular causes. The CTT value for death from heart disease combines the CTT rate ratio for coronary "
+               "HOPE-2 value is for death from cardiovascular causes. *The CTT value for death from heart disease combines the CTT rate ratio for coronary "
                "death per 1 mmol per liter reduction in LDL cholesterol (0.80; 99% CI, 0.74 to 0.87) with the mean LDL difference of 1.07 mmol per "
-               "liter in the statin-versus-control trials. Scoring used this point value. A 95% interval derived from the CTT interval is about 0.74 to "
-               "0.84. ASPREE denotes Aspirin in Reducing Events in the Elderly, CHD coronary heart disease, COMPASS Cardiovascular Outcomes for "
+               "liter in the statin-versus-control trials. Its interval is approximate. Scoring used the point value. "
+               "ASPREE denotes Aspirin in Reducing Events in the Elderly, CHD coronary heart disease, CI confidence interval, COMPASS Cardiovascular Outcomes for "
                "People Using Anticoagulation Strategies, CTT Cholesterol Treatment Trialists' Collaboration, HOPE Heart Outcomes Prevention "
-               "Evaluation, MI myocardial infarction, NHANES National Health and Nutrition Examination Survey, PHS II Physicians' Health Study II, "
+               "Evaluation, IU international units, LDL low-density lipoprotein, MI myocardial infarction, NHANES National Health and Nutrition Examination Survey, PHS II Physicians' Health Study II, "
                "VITAL Vitamin D and Omega-3 Trial, and WHI Women's Health Initiative."),
           "", "Source: NHANES 1999–2018 public-use files with the 2019 public-use linked mortality files; trial publications.", ":::"]
 open(os.path.join(OUT, "table1.md"), "w", encoding="utf-8").write("\n".join(lines) + "\n")
@@ -62,15 +62,13 @@ for name, comp, pop, js in P:
     med = js["arms"]["masked"]["agent_median_hr"] if "arms" in js else js["uncalibrated_agent_median_hr_masked"]
     lines.append(f"| {name} | {comp} | {pop} | {n(d['n'])} ({n(d['deaths'])}) | {r2(med)} | {ci(rf['hr'], rf['lo'], rf['hi'])} | {ci(pp['hr'], pp['lo'], pp['hi'])} |")
 lines += ["", "::: {custom-style=\"TableNote\"}", ("The NHANES exposures were current statin use, any leisure-time moderate or vigorous physical activity, current spironolactone or "
-               "eplerenone use, and daily low-dose aspirin. NHANES does not record ejection fraction. The SPIRRIT-HFpEF population therefore includes "
+               "eplerenone use, and daily low-dose aspirin. NHANES does not record ejection fraction. The NHANES population for SPIRRIT-HFpEF therefore includes "
                "heart failure of any ejection fraction. The agent median is the median of 10 masked GPT-6.2-astra runs. The calibrated "
-               "prediction subtracts the mean agent–trial difference on the 10 questions with trial results (−0.146 on the log scale). Its 95% "
-               "prediction interval adds the between-question variance to the between-run variance and the median within-run sampling variance of "
-               "the agent runs. The registered intervals omit uncertainty in the mean agent–trial difference. Adding it widens them only slightly "
-               "([[T:pred]]). Each registration scores the trial result by whether it lies inside each registered interval and by its distance from "
-               "each center on the log scale. "
+               "log hazard ratio is the agent median log hazard ratio minus the mean agent–trial difference on the 10 questions with trial results (−0.146). "
+               "Its prediction variance is the sum of the between-question variance, the between-run variance, and the median within-run sampling variance "
+               "(Supplementary Section 11). [[T:pred]] gives intervals that also include uncertainty in the mean agent–trial difference. "
                "The PREVENTABLE prediction was registered on November 27, 2026.{{38}} The NorEx, SPIRRIT-HFpEF, and Add-Aspirin "
-               "predictions were registered on November 28, 2026.{{38b,38c,38d}} CVD denotes cardiovascular disease, MI myocardial infarction, NorEx Norwegian Trial of Physical Exercise after Myocardial "
+               "predictions were registered on November 28, 2026.{{38b,38c,38d}} CI denotes confidence interval, CVD cardiovascular disease, MI myocardial infarction, NHANES National Health and Nutrition Examination Survey, NorEx Norwegian Trial of Physical Exercise after Myocardial "
                "Infarction, PREVENTABLE Pragmatic Evaluation of Events and Benefits of Lipid-Lowering in Older Adults, and SPIRRIT-HFpEF Spironolactone "
                "Initiation Registry Randomized Interventional Trial in Heart Failure with Preserved Ejection Fraction."),
           "", "Source: NHANES public-use files with the 2019 public-use linked mortality files; Open Science Framework registrations.", ":::"]

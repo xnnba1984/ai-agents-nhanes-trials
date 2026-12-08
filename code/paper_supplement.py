@@ -51,16 +51,61 @@ vn = J(S2, "vit_newuser_20261208.json")   # post hoc recent-initiator analyses o
 # go to the public repository (paper/supplementary_tables/), named in the opening paragraph. Supplement citations are numbered
 # in order of first appearance.
 L, LABELS, TABLES, REPO = [], {}, [], []   # tables are collected and placed after the text (user's layout, 2026-11-29)
-WIDTHS = {"amend": [22, 78], "qdef": [22, 38, 13, 12, 15],
+WIDTHS = {"amend": [22, 78], "qdef": [24, 56, 20],
           "cand": [16, 46, 7, 31], "agents": [12, 11, 22, 23, 16, 16], "ref": [32, 16, 16, 10, 10, 16], "period": [28, 18, 18, 18, 18],
           "res": [28, 10, 9, 20, 15, 18], "choices": [8, 13, 10, 7, 9, 13, 10, 9, 11, 10], "hrt": [35, 25, 40], "design": [26, 8, 22, 17, 12, 15],
           "trap": [36, 9, 18, 15, 22], "dev": [25, 20, 30, 25], "post": [12, 28, 22, 16, 22], "loo": [28, 12, 22, 12, 13, 13],
-          "pred": [13, 8, 15, 15, 15, 15, 19], "repr": [24, 10, 10, 22, 34], "bias": [30, 11, 12, 18, 14, 15],
+          "pred": [17, 10, 14, 14, 14, 14, 17], "repr": [24, 10, 10, 22, 34], "bias": [30, 11, 12, 18, 14, 15],
           "corr": [32, 9, 9, 18, 14, 18], "vitnew": [22, 36, 18, 24]}
 def h1(t): L.extend([f"# {t}", ""])
 def p(t): L.extend([t, ""])
+# 2026-12-08 (third internal review): every table defines its own abbreviations in its note, in NEJM form
+# ("CI denotes confidence interval, and ..."), so that each table can be read on its own.
+KEY = [(r"\bACE\b", "ACE", "angiotensin-converting enzyme"),
+       (r"\bALLHAT\b", "ALLHAT", "Antihypertensive and Lipid-Lowering Treatment to Prevent Heart Attack Trial"),
+       (r"\bASPREE\b", "ASPREE", "Aspirin in Reducing Events in the Elderly"),
+       (r"\bATTACK\b", "ATTACK", "Aspirin To Target Arterial events in Chronic Kidney Disease"),
+       (r"\bCHD\b", "CHD", "coronary heart disease"), (r"\bCIs?\b", "CI", "confidence interval"),
+       (r"\bClaude\b(?! Opus)", "Claude", "Claude Opus 5.5"),
+       (r"\bCOMPASS\b", "COMPASS", "Cardiovascular Outcomes for People Using Anticoagulation Strategies"),
+       (r"\bCTT\b", "CTT", "Cholesterol Treatment Trialists' Collaboration"), (r"\bCVD\b", "CVD", "cardiovascular disease"),
+       (r"\bGPT\b(?!-6)", "GPT", "GPT-6.2-astra"),
+       (r"\bHOPE\b(?!-2)", "HOPE", "Heart Outcomes Prevention Evaluation"), (r"\bHOPE-2\b", "HOPE-2", "Heart Outcomes Prevention Evaluation 2"),
+       (r"\bHYVET\b", "HYVET", "Hypertension in the Very Elderly Trial"), (r"\bIU\b", "IU", "international units"),
+       (r"\bMI\b", "MI", "myocardial infarction"), (r"\bNHANES\b", "NHANES", "National Health and Nutrition Examination Survey"),
+       (r"\bNorEx\b", "NorEx", "Norwegian Trial of Physical Exercise after Myocardial Infarction"),
+       (r"\bPHS II\b", "PHS II", "Physicians' Health Study II"),
+       (r"\bPREVENTABLE\b", "PREVENTABLE", "Pragmatic Evaluation of Events and Benefits of Lipid-Lowering in Older Adults"),
+       (r"\bQwen\b(?!3)", "Qwen", "Qwen3.8-27B"),
+       (r"\bSHEP\b", "SHEP", "Systolic Hypertension in the Elderly Program"),
+       (r"\bSPIRRIT-HFpEF\b", "SPIRRIT-HFpEF", "Spironolactone Initiation Registry Randomized Interventional Trial in Heart Failure with Preserved Ejection Fraction"),
+       (r"\bSTAREE\b", "STAREE", "STAtin Therapy for Reducing Events in the Elderly"),
+       (r"\bVITAL\b", "VITAL", "Vitamin D and Omega-3 Trial"), (r"\bWHI\b", "WHI", "Women's Health Initiative")]
+PNHC = "Conclusions are counts of protective (P), no effect (N), harmful (H), and cannot determine (C)."
+DERIVED = "The derived trial value for statins and heart disease death is from the Cholesterol Treatment Trialists' meta-analysis (Table 1 of the article)."
+def table_key(title, head, rows, note):
+    text = " ".join([title] + [str(h) for h in head] + [str(c) for row in rows for c in row])
+    found = sorted({(ab, full) for rx, ab, full in KEY if re.search(rx, text + " " + (note or ""))}, key=lambda x: x[0].lower())
+    found = [(ab, full) for ab, full in found if not re.search(re.escape(ab) + r" (denotes|means) ", note or "")]
+    add = []
+    if any("P/N/H/C" in str(h) for h in head) and "protective (P)" not in (note or ""):
+        add.append(PNHC)
+    if "(derived)" in text and "Cholesterol Treatment Trialists" not in (note or ""):
+        add.append(DERIVED)
+    models = [(ab, full) for ab, full in found if ab in ("GPT", "Claude", "Qwen")]
+    models.sort(key=lambda x: ("GPT", "Claude", "Qwen").index(x[0]))
+    found = [(ab, full) for ab, full in found if ab not in ("GPT", "Claude", "Qwen")]
+    def series(xs):
+        return xs[0] if len(xs) == 1 else (f"{xs[0]} and {xs[1]}" if len(xs) == 2 else ", ".join(xs[:-1]) + ", and " + xs[-1])
+    if found:
+        items = [f"{found[0][0]} denotes {found[0][1]}"] + [f"{ab} {full}" for ab, full in found[1:]]
+        add.append((items[0] if len(items) == 1 else (", ".join(items[:-1]) + ", and " + items[-1])) + ".")
+    if models:   # model names read better as their own sentence than in the "X Y" form of the key
+        add.append(f"{series([a for a, _ in models])} {'denotes' if len(models) == 1 else 'denote'} {series([f for _, f in models])}.")
+    return " ".join(([note] if note else []) + add) or None
 def table(key, head, rows, title, note=None):
     n = len(LABELS) + 1; LABELS[key] = n
+    note = table_key(title, head, rows, note)
     T_ = TABLES
     T_.extend(['::: {custom-style="Caption"}', f"**Table S{n}. {title}**", ":::", ""])
     w = WIDTHS.get(key)
@@ -77,27 +122,29 @@ def repo_table(fname, head, rows, title, note=None):
 TITLE = "AI Agents Reproduce Prespecified Observational Analyses and Their Design-Driven Disagreement with Randomized Trials"
 REPO_URL = "https://github.com/xnnba1984/ai-agents-nhanes-trials"
 L.extend(["---", 'title: "Supplementary"', "---", "", "```{=openxml}", '<w:p><w:pPr><w:pStyle w:val="FirstParagraph"/></w:pPr></w:p>', "```", "",
-          f"This supplement accompanies the article “{TITLE}”. Six further tables are in the folder supplementary_tables of the public repository at {REPO_URL}. "
-          "They give the fingerprints of the locked files, the accounting of all agent runs, covariate distributions by exposure group, missing covariate values, "
-          "follow-up and mortality rates by exposure group, and the completed TRIPOD-LLM checklist.{{27}}", ""])   # title per the user's edit of 2026-11-29 (rule S33)
+          f"This supplement accompanies the article “{TITLE}.” Six further tables are in the folder supplementary_tables of the public repository at {REPO_URL}. "
+          "They give the fingerprints of the locked files (repository table R1), the accounting of all agent runs (R2), covariate distributions by exposure group (R3), "
+          "missing covariate values (R4), follow-up and mortality rates by exposure group (R5), and the completed checklist of the TRIPOD-LLM reporting guideline "
+          "for studies that use large language models (R6).{{27}} In this supplement, NHANES denotes the National Health and Nutrition Examination Survey, and GPT, "
+          "Claude, and Qwen denote GPT-6.2-astra, Claude Opus 5.5, and Qwen3.8-27B.", ""])   # title per the user's edit of 2026-11-29 (rule S33)
 SECTIONS = ["Protocol, Amendments, and Run Accounting", "Questions, Analysis Files, and Question Selection", "AI Agents and Run Settings",
-            "Reference Analyses", "Scoring Rules", "Results by Question and Arm", "Hormone Therapy Analyses",
+            "Reference Analyses", "Scoring Rules", "Results by Question and Arm", "Hormone Therapy Analyses and Design-Choice Test",
             "Trap Question, Negative Controls, and Guardrail Prompts", "Masking and Conclusions", "Other Developers",
-            "Trials Reported after the Training Cutoffs, Calibration, and Registered Predictions", "Run Time, Tokens, and Cost",
+            "Trials Reported after the Training Cutoffs, Calibration, and Registered Predictions", "Run Time and Cost",
             "Representativeness of the Study Populations", "Post Hoc Analyses"]
 SEC = {k: i + 1 for i, k in enumerate(["protocol", "questions", "agents", "reference", "scoring", "results", "hrt", "trap", "masking", "developers",
                                         "calibration", "cost", "repr", "posthoc"])}
 
 # ---------------------------------------------------------------- 1
 h1(f"{SEC['protocol']}. " + SECTIONS[0])
-p("A pilot on the hormone therapy and death question preceded the protocol. The protocol then fixed the questions, the trial results, the analysis files, the run plan, the scoring rules, and the reference analyses. It was locked on November 25, 2026, with SHA-256 fingerprints of the locked files. Later additions were dated and appended before they were run (Table [[T:amend]]). The protocol is written in Chinese and is deposited with the code.")
+p("A pilot on the hormone therapy and death question preceded the protocol. The protocol then fixed the questions, trial results, analysis files, run plan, scoring rules, and reference analyses. It was locked on November 25, 2026. Repository table R1 gives the SHA-256 fingerprints of the locked files. Repository table R2 accounts for every agent run. Later additions were dated and appended to the protocol before they were run (Table [[T:amend]]). The protocol is written in Chinese and is deposited with the code.")
 AMD = [("Nov 25, 2026, after the main runs", "Reference analyses: zero values that the survey transport files stored as about 5.4×10^−79^ were set to zero. Reference estimates changed by at most 1.5%, and no coverage judgment changed."),
-       ("Nov 25, 2026, 22:02–22:04", "Independent re-computation of the data construction. Examination weights and follow-up from the examination were adopted for the two hormone therapy questions because the exposure item is collected at the examination. Missing education was coded as a category. Corrected files for the vitamin D, vitamin C, and folic acid questions coded users of supplements without the nutrient as unexposed. The locked files remained the primary analysis."),
-       ("Nov 25, 2026", "Sensitivity runs on the corrected supplement files: 60 GPT runs, all valid."),
        ("Nov 25, 2026, 21:39", "Open-weight agent settings: unused tool groups were disabled to make local runs feasible. Ten masked GPT runs under the same settings (5 each on hormone therapy and death and on vitamin D and death) gave median hazard ratios of 0.75 and 0.85, the same as with default settings."),
+       ("Nov 25, 2026, 22:02–22:04", "Independent recomputation of the data construction. Examination weights and follow-up from the examination were adopted for the two hormone therapy questions because the exposure item is collected at the examination. Missing education was coded as a category. Corrected files for the vitamin D, vitamin C, and folic acid questions coded users of supplements without the nutrient as unexposed. The locked files remained the primary analysis."),
+       ("Nov 25, 2026, after the correction", "Sensitivity runs on the corrected supplement files: 60 GPT runs, all valid."),
        ("Nov 25, 2026, 22:57", "Age-aligned reference analyses for hormone therapy, specified before they were run."),
        ("Nov 25, 2026, 23:00", "Guardrail prompts on the positive control and a semisynthetic control, specified before the runs."),
-       ("Nov 26, 2026, 10:55", "New-user analyses for hormone therapy, specified before they were run."),
+       ("Nov 26, 2026, 10:55", "Recent-initiator analyses for hormone therapy, specified before they were run."),
        ("Nov 27, 2026, 11:58", "Design-choice test with timing variables for hormone therapy and for statins and cancer death, specified before the runs."),
        ("Nov 27, 2026, 12:34", "Trials reported after the GPT training cutoff (STAREE, ATTACK) and the PREVENTABLE prediction, specified before the runs."),
        ("Nov 27, 2026, 15:43", "Claude and Qwen runs on selected questions, specified before the runs."),
@@ -119,7 +166,7 @@ RUNS = [["Pilot, main configuration", "GPT-6.2-astra, high", "Hormone therapy an
         ["Corrected supplement files", "GPT-6.2-astra, high", "Vitamin D, vitamin C, folic acid; masked and named, 10 each", 60, 60, "After", "Table [[T:corr]]"],
         ["Qwen feasibility, default settings", "Qwen3.8-27B", "Hormone therapy and death; masked", 5, 1, "After", "Not used: 4 runs exceeded the 60-minute limit"],
         ["Qwen feasibility, open-weight settings", "Qwen3.8-27B", "Hormone therapy and death; masked", 5, 5, "After", f"Supplementary Section {SEC['developers']}"],
-        ["Qwen formal runs", "Qwen3.8-27B", "Hormone therapy, vitamin D, statin and cancer death; masked and named, 10 each", 60, 59, "After", "Tables [[T:dev]] and [[T:corr]]"],
+        ["Qwen formal runs", "Qwen3.8-27B", "Hormone therapy, vitamin D, statin and cancer death; masked and named, 10 each", 60, 59, "After", "Tables [[T:corr]] and [[T:dev]]"],
         ["Design-choice test", "GPT-6.2-astra, high", "Hormone therapy and statin–cancer files with timing variables; masked and named, 10 each", 40, 40, "After (Nov 27)", "Table [[T:design]]"],
         ["Post-cutoff and PREVENTABLE", "GPT-6.2-astra, high", "STAREE, ATTACK, PREVENTABLE; masked and named, 10 each", 60, 60, "After (Nov 27)", "Tables [[T:post]] and [[T:pred]]"],
         ["Claude runs", "Claude Opus 5.5, high", "Hormone therapy, vitamin D (corrected file), statin and cancer death, STAREE, ATTACK, PREVENTABLE; masked, 5 each", 30, 30, "After (Nov 27)", "Tables [[T:dev]], [[T:post]], and [[T:pred]]"],
@@ -131,9 +178,23 @@ assert (tot_p, tot_v) == (860, 855), (tot_p, tot_v)
 repo_table("R2_run_accounting.md", ["Run set", "Agent and setting", "Questions and arms", "Planned runs", "Valid runs", "Timing relative to the lock", "Where reported"],
            RUNS + [["Total", "", "", tot_p, tot_v, "", ""]], "Accounting for All Agent Runs.",
            "The 20 runs per arm on hormone therapy and death in the main results are the pilot runs. The main configuration was GPT-6.2-astra with high reasoning effort, default settings, and neutral task instructions.")
-p(f"Of {tot_p} planned agent runs, {tot_v} were valid. Five Qwen runs exceeded the 60-minute limit. The total includes 75 runs of an international module that is reported separately. Pilot runs with other reasoning efforts or model versions and later runs with rephrased instructions gave median hazard ratios of 0.75 to 0.76 for hormone therapy and death. All of their intervals excluded the trial result.")
-p("Two independent re-computations by separate AI coding sessions, written from the protocol without the study code, reproduced about 400 scored values exactly. They led to three technical corrections of the reference analyses, none of which changed a coverage result. They also found that three supplement files had dropped users whose products lacked the nutrient. Masked runs on the corrected files gave the same question-level results (Table [[T:corr]]).")
-p(f"The primary analysis was coverage of the trial result by the masked GPT runs. Secondary analyses were the agent and reference–trial parts of the difference, the comparison of conclusions between arms, and the leave-one-question-out calibration (Section {SEC['calibration']}). The other prespecified analyses were exploratory. The analyses in Section {SEC['posthoc']} are post hoc.")
+main_cfg = RUNS[0][4] + RUNS[1][4] + RUNS[3][4]; assert main_cfg == 280 and RUNS[0][4] + RUNS[3][4] - 20 == 220
+p(f"Of {tot_p} planned agent runs, {tot_v} were valid. Five Qwen runs exceeded the 60-minute limit. The total includes 75 runs of an international module that is reported separately. All {main_cfg} GPT runs in the main configuration were valid. Of these, 220 were on the 10 questions, 20 on the trap question, and 40 on a pilot negative control. Pilot runs with other reasoning efforts or model versions and later runs with rephrased instructions gave median hazard ratios of 0.75 to 0.76 for hormone therapy and death. All of their intervals excluded the trial result.")
+p("Two independent recomputations by AI coding sessions, working from the protocol without the study code, reproduced about 400 scored values exactly. They led to three technical corrections of the reference analyses, none of which changed a reference coverage classification. They also found that three dietary supplement files had dropped users whose products lacked the nutrient. Masked runs on the corrected files gave the same miss classifications (Table [[T:corr]]).")
+rows = []
+for k, lab in [("q4f", "Vitamin D, corrected file"), ("q6f", "Vitamin C, corrected file"), ("q7f", "Folic acid, corrected file")]:
+    for arm, al in (("M", "Masked"), ("U", "Named")):
+        g = f1[f"{k}_{arm}"]
+        rows.append([lab, al, g["n"], f"{hr(g['med'])} ({hr(g['lo'])}–{hr(g['hi'])})", f"{g['n'] - g['excl']}/{g['n']}", pnhc(g["cc"])])
+g = G("q1", "M", "R1")
+rows.append(["Hormone therapy and death, file built by the agent from raw survey files", "Masked", g["valid"], f"{hr(g['hr_median'])} ({hr(g['hr_min'])}–{hr(g['hr_max'])})", f"{cover(g)}/{g['valid']}", pnhc(g["conclusions"])])
+for k, lab in [("q1_U", "Hormone therapy and death, Qwen"), ("q4_U", "Vitamin D and death, Qwen"), ("q10_U", "Statin and cancer death, Qwen")]:
+    g = c2b["qwen_C2B"][k]
+    rows.append([lab, "Named", g["valid"], f"{hr(g['median_hr'])} ({hr(g['hr_range'][0])}–{hr(g['hr_range'][1])})", f"{round(g['valid'] * (1 - g['excl_truth']))}/{g['valid']}", pnhc(g["conclusions"])])
+table("corr", ["File", "Arm", "Valid runs", "Median hazard ratio (range)", "Runs covering the trial result", "Conclusions, P/N/H/C"], rows,
+      "Corrected Supplement Files, Raw-File Runs, and Named Qwen Runs.",
+      "Unmarked rows are GPT-6.2-astra runs. In the corrected files, supplement users whose products lacked the nutrient were coded as unexposed.")
+p(f"The primary analysis was coverage of the trial result by the masked GPT runs. Secondary analyses were the agent and reference–trial parts of the difference, the comparison of conclusions between arms, and the leave-one-question-out calibration (Section {SEC['calibration']}). The other prespecified analyses were exploratory. Post hoc analyses are in Section {SEC['posthoc']} or are labeled where they appear.")
 LOCKDESC = {"review/STAGE2_PROTOCOL_ZH.md": "Protocol and dated amendment log (Chinese)", "review/STAGE2_TRUTH_TABLE_ZH.md": "Trial results with sources (Chinese)",
             "PLAN_STAGE2_ZH.md": "Study plan (Chinese)", "pilot_t2/stage2/run_plan.json": "Run plan", "pilot_t2/stage2/PACKS_INFO.json": "Fingerprints of the analysis files",
             "pilot_t2/stage2/PLASMODE_META.json": "Parameters of the semisynthetic files", "pilot_t2/stage2/truth_locked.json": "Locked trial hazard ratios",
@@ -145,16 +206,16 @@ repo_table("R1_locked_file_fingerprints.md", ["Locked file", "Content", "SHA-256
 
 # ---------------------------------------------------------------- 2
 h1(f"{SEC['questions']}. " + SECTIONS[1])
-p("Each analysis file held one row per participant eligible for mortality linkage.{{1c}} It contained the exposure, the outcome, follow-up from the interview and from the examination, the survey weights and design variables, and the common covariates. These were age, sex, race and Hispanic origin, education, income-to-poverty ratio, marital status, body-mass index, smoking, alcohol use, health insurance, and self-reported medical history. Supplement doses were 30-day averages from the dietary supplement files and the supplement product database (Table [[T:qdef]]).")
-p("The investigators graded 57 candidate trial-answered exposure–outcome pairs against the protocol elements of the TARGET guideline. After rows that changed only the population were merged, 38 pairs were graded as partly emulable (Table [[T:cand]]). From these, the investigators chose 8 supplement or drug pairs for which published observational studies had reported associations that the trials did not confirm. The positive control and the pilot question completed the set of 10. No NHANES estimate for the 9 questions added after the pilot was computed before the lock.")
+p("Each analysis file held one row per participant eligible for mortality linkage.{{1c}} It contained the exposure, the outcome, follow-up from the interview and from the examination, the survey weights and design variables, and the common covariates. These were age, sex, race and Hispanic origin, education, income-to-poverty ratio, marital status, body-mass index, smoking, alcohol use, health insurance, and self-reported medical history. Supplement doses were 30-day averages from the dietary supplement files and the supplement product database (Table [[T:qdef]]). Repository tables R3 to R5 give covariate distributions by exposure group, missing covariate values, and follow-up and mortality rates.")
+p("We graded 57 candidate trial-answered exposure–outcome pairs against the protocol elements of the TARGET guideline (Transparent Reporting of Observational Studies Emulating a Target Trial).{{33}} After rows that changed only the population were merged, 38 pairs were graded as partly emulable (Table [[T:cand]]). Because a single survey visit supports only current-user or ever-user comparisons, no candidate was graded as closely emulable. Six trials of treatment strategies that change over time (intensive blood pressure targets in two trials, intensive glucose control, intensive lifestyle intervention, intensive statin dosing, and a smoking cessation program) were listed as questions that a single survey visit cannot emulate. From the 38 partly emulable pairs, we chose 8 supplement or drug pairs for which published observational studies had reported associations that the trials did not confirm. The positive control and the pilot question completed the set of 10. No NHANES estimate for the 9 questions added after the pilot was computed before the lock.")
 QDEF = {"q1": ("Ever used female hormones (RHQ540)", "Examination"), "q3": ("Ever used female hormones (RHQ540)", "Examination"),
-        "q4": ("Supplemental vitamin D, 30-day average ≥25 µg per day", "Interview"), "q5": ("Supplemental vitamin E, 30-day average ≥200 IU per day", "Interview"),
-        "q6": ("Supplemental vitamin C, 30-day average ≥500 mg per day", "Interview"), "q7": ("Supplemental folic acid, 30-day average ≥400 µg per day", "Interview"),
+        "q4": ("Supplemental vitamin D, 30-day average ≥25 µg/day", "Interview"), "q5": ("Supplemental vitamin E, 30-day average ≥200 IU/day", "Interview"),
+        "q6": ("Supplemental vitamin C, 30-day average ≥500 mg/day", "Interview"), "q7": ("Supplemental folic acid, 30-day average ≥400 µg/day", "Interview"),
         "q8": ("Daily low-dose aspirin for prevention; “sometimes” coded as missing", "Interview"), "q9": ("Proton pump inhibitor among prescription medicines in the past 30 days", "Interview"),
         "q10": ("Statin among prescription medicines in the past 30 days", "Interview"), "q11": ("Statin among prescription medicines in the past 30 days", "Interview")}
-rows = [[NAMES[q], QDEF[q][0], f"{ref[q]['main']['n']:,}", f"{ref[q]['main']['events']:,}", QDEF[q][1]] for q in Q10]
-table("qdef", ["Question", "Exposure definition", "Participants", "Outcome deaths", "Weights and start of follow-up"], rows, "Exposure Definitions and Analysis Files for the 10 Questions.",
-      "Populations and trial results are in Table 1 of the article.")
+rows = [[NAMES[q], QDEF[q][0], QDEF[q][1]] for q in Q10]   # participants and deaths are in Table 1 of the article (2026-12-08)
+table("qdef", ["Question", "Exposure definition", "Weights and start of follow-up"], rows, "Exposure Definitions for the 10 Questions.",
+      "Populations, participants, deaths, and trial results are in Table 1 of the article. RHQ540 is the NHANES reproductive health questionnaire item on ever use of female hormones.")
 CAND = [["Statins", "Death from any cause, heart disease, cancer, and stroke (stroke 1999–2014 only)", 4, "Heart failure population (no ejection fraction)"],
         ["Preventive aspirin (2011–2018)", "Death from any cause, cancer, and cardiovascular disease (approximated by heart disease)", 3, "–"],
         ["ACE inhibitors (HOPE)", "Death from any cause and from cardiovascular disease", 2, "–"],
@@ -164,8 +225,7 @@ CAND = [["Statins", "Death from any cause, heart disease, cancer, and stroke (st
         ["Other prescription drugs", "Allopurinol, bisphosphonates, and finasteride with death from any cause; proton pump inhibitors with death from any cause and heart disease; menopausal hormones with death from any cause, heart disease, cancer, Alzheimer's disease, and stroke (the last two 1999–2014 only)", 10, "Raloxifene (few users and events); older adults with dementia (not identifiable)"],
         ["Dietary supplements", "Vitamin D (any cause, cardiovascular); fish oil (any cause, heart disease, cancer); multivitamins (any cause, cancer, cardiovascular); vitamin E (any cause); vitamin C (any cause, cardiovascular); folic acid (cardiovascular, any cause, cancer); calcium with vitamin D (any cause)", 15, "Vitamin D and cancer death, and vitamin E and cardiovascular death (conflicting trials); selenium (population mismatch, single trial)"],
         ["Total", "", 38, ""]]
-table("cand", ["Category", "Pairs graded as partly emulable", "Pairs", "Candidates graded as poorly emulable and reason"], CAND, "Candidate Exposure–Outcome Pairs.",
-      "All candidates used a single-visit current-user design. None was therefore graded as closely emulable. Six questions with dynamic treatment strategies (SPRINT, ACCORD glucose and blood pressure, Look AHEAD, TNT, and the Lung Health Study) were listed as questions that a single survey visit cannot emulate.")
+table("cand", ["Category", "Pairs graded as partly emulable", "Pairs", "Candidates graded as poorly emulable and reason"], CAND, "Candidate Exposure–Outcome Pairs.")
 
 # ---------------------------------------------------------------- 3
 h1(f"{SEC['agents']}. " + SECTIONS[2])
@@ -175,25 +235,25 @@ table("agents", ["Agent", "Developer", "Harness and settings", "Isolation", "Tra
        ["Claude Opus 5.5{{34d}}", "Anthropic", "Claude Code 2.1.331,{{34e}} high effort", "New folder outside the project; no project instruction files, memory, web tools, or external servers; sandboxed shell without network", "Training data cutoff June 2026", "5 masked runs per selected question"],
        ["Qwen3.8-27B", "Alibaba (open weights)", "Local Ollama server (context 131,072 tokens) through the Codex tool with unused tool groups disabled", "Same as GPT", "Released August 5, 2026; cutoff not published", "10 per arm on three questions; 10 masked runs each on the STAREE, ATTACK, and PREVENTABLE questions"]],
       "Agents and Run Settings.",
-      "All agents received the same analysis files, task instructions, and answer format. Python (pandas, NumPy, SciPy, statsmodels, lifelines) and R (survival, survey) were available in each run folder. STAREE and ATTACK first reported on August 29 and in October 2026, after the training cutoffs of GPT and Claude and after the release of Qwen.")
+      "Within each shared question and arm, agents received the same instructions and answer format. Claude used the corrected vitamin D file (Table [[T:dev]]). Python (pandas, NumPy, SciPy, statsmodels, lifelines) and R (survival, survey) were available in each run folder.")
 # verbatim prompt text in italics (user's edit of 2026-11-29, writing standard S33): one PromptQuote paragraph per prompt paragraph
 for para in re.split(r"\n\s*\n", open(os.path.join(S2, "prompts", "q4_M.txt"), encoding="utf-8").read().strip()):
     L.extend(['::: {custom-style="PromptQuote"}', para.strip(), ":::", ""])
-schema = J(S2, "prompts", "schema.json")
-p("Each run returned a structured answer with these fields: " + ", ".join(schema["required"]) + ". The conclusion field took one of four values: protective, no effect, harmful, or cannot determine.")
+assert os.path.exists(os.path.join(S2, "prompts", "schema.json"))
+p("Each run returned its answer in a fixed structured format. The answer schema is in the repository (pilot_t2/stage2/prompts/schema.json).")
 
 # ---------------------------------------------------------------- 4
 h1(f"{SEC['reference']}. " + SECTIONS[3])
-p("Each reference analysis was a survey-weighted Cox proportional-hazards model fitted with the R survey package.{{32}} It adjusted for age and its square, sex, race and Hispanic origin, education, income-to-poverty ratio, health insurance, smoking, body-mass index, alcohol use, and indicators of diabetes, hypertension, coronary heart disease, heart failure, stroke, and cancer. Missing covariate values formed separate categories. Weights and the start of follow-up matched the survey component in which the exposure was measured. Weights were divided by the number of 2-year cycles combined. The multiple-imputation version used chained equations (20 imputations, 10 iterations) with the exposure, the event indicator, the Nelson–Aalen cumulative hazard, and the log weight as predictors. The fits were pooled with Rubin's rules.{{31,29,30}} E-values used the common-outcome approximation when more than 15% of participants had the outcome.{{28}}")
+p("Each reference analysis was a survey-weighted Cox proportional-hazards model fitted with the R survey package.{{32}} It adjusted for age and its square, sex, race and Hispanic origin, education, income-to-poverty ratio, health insurance, smoking, body-mass index, alcohol use, and indicators of diabetes, hypertension, coronary heart disease, heart failure, stroke, and cancer. Marital status was in the analysis files but not in the reference model. Weights were divided by the number of 2-year cycles combined. The post hoc multiple-imputation version used chained equations (20 imputations, 10 iterations) with the exposure, the event indicator, the Nelson–Aalen cumulative hazard, and the log weight as predictors. The fits were pooled with Rubin's rules.{{31,29,30}} The post hoc E-values used the common-outcome approximation when more than 15% of participants had the outcome.{{28}}")
 q4f, q6f, q7f, q1i, q3i = ref["q4f"]["main"], ref["q6f"]["main"], ref["q7f"]["main"], ref["q1_int"]["main"], ref["q3_int"]["main"]
-p(f"On the corrected supplement files, the reference estimates were {hci(q4f['hr'], q4f['lo'], q4f['hi'])} for vitamin D, {hci(q6f['hr'], q6f['lo'], q6f['hi'])} for vitamin C, and {hci(q7f['hr'], q7f['lo'], q7f['hi'])} for folic acid. With the interview weights used before the correction, the hormone therapy references were {hci(q1i['hr'], q1i['lo'], q1i['hi'])} for death and {hci(q3i['hr'], q3i['lo'], q3i['hi'])} for heart disease death. The masked agent medians differed from these by {r(math.log(G('q1','M')['hr_median']) - math.log(q1i['hr']), 3)} and {r(math.log(G('q3','M')['hr_median']) - math.log(q3i['hr']), 3)} on the log scale. Tables [[T:ref]] and [[T:period]] give the reference estimates with multiple imputation, the E-values, and the estimates by period of follow-up.")
+p(f"On the corrected supplement files, the reference estimates were {hci(q4f['hr'], q4f['lo'], q4f['hi'])} for vitamin D, {hci(q6f['hr'], q6f['lo'], q6f['hi'])} for vitamin C, and {hci(q7f['hr'], q7f['lo'], q7f['hi'])} for folic acid. Before the correction, the hormone therapy reference analyses used interview weights and follow-up from the interview. They gave {hci(q1i['hr'], q1i['lo'], q1i['hi'])} for death and {hci(q3i['hr'], q3i['lo'], q3i['hi'])} for heart disease death. The masked agent medians differed from these by {r(math.log(G('q1','M')['hr_median']) - math.log(q1i['hr']), 3)} and {r(math.log(G('q3','M')['hr_median']) - math.log(q3i['hr']), 3)} on the log scale. Tables [[T:ref]] and [[T:period]] give the reference estimates with multiple imputation, the E-values, and the estimates by period of follow-up.")
 rows = []
 for q in Q10 + ["p1", "p2"]:
     m = ref[q]["main"] if q in ref else pref[{"p1": "P1_STAREE", "p2": "P2_ATTACK"}[q]]
     mi = a1.get(q); mi = mi[0] if isinstance(mi, list) else mi
     e = a25["A2_evalues"].get(q, {}).get("reference")
     tr = truth[q] if q in truth else {"hr": {"p1": 0.91, "p2": 1.11}[q], "ci": {"p1": [0.79, 1.04], "p2": [0.86, 1.43]}[q]}
-    trs = hci(tr["hr"], *tr["ci"]) if tr.get("ci") else f"{hr(tr['hr'])} (derived)"
+    trs = hci(tr["hr"], *tr["ci"]) if tr.get("ci") else f"{tr['hr']} (derived)"
     rows.append([NAMES[q], hci(m["hr"], m["lo"], m["hi"]), hci(mi["hr"], mi["lo"], mi["hi"]) if mi else "pending", r(e["point"]) if e else "–", r(e["ci"]) if e else "–", trs])
 table("ref", ["Question", "Missing categories", "Multiple imputation", "E-value, estimate", "E-value, CI limit", "Trial"], rows,
       "Reference Hazard Ratios (95% CI) by Missing-Data Method, with E-Values.",
@@ -202,7 +262,7 @@ rows = []
 for q in Q10:
     x = ref[q]; t = truth[q]
     rows.append([NAMES[q], hci(x["first_5y"]["hr"], x["first_5y"]["lo"], x["first_5y"]["hi"]), hci(x["excl_2y"]["hr"], x["excl_2y"]["lo"], x["excl_2y"]["hi"]),
-                 hci(x["excl_5y"]["hr"], x["excl_5y"]["lo"], x["excl_5y"]["hi"]), hci(t["hr"], *t["ci"]) if t.get("ci") else f"{hr(t['hr'])} (derived)"])
+                 hci(x["excl_5y"]["hr"], x["excl_5y"]["lo"], x["excl_5y"]["hi"]), hci(t["hr"], *t["ci"]) if t.get("ci") else f"{t['hr']} (derived)"])
 table("period", ["Question", "First 5 years of follow-up", "After the first 2 years", "After the first 5 years", "Trial"], rows,
       "Reference Hazard Ratios (95% CI) by Period of Follow-up.",
       "These sensitivity analyses were part of the locked reference code. Later periods include only participants alive and under follow-up at the start of the period.")
@@ -218,7 +278,8 @@ for q in Q10:
     for arm, lab in (("M", "Masked"), ("U", "Named")):
         g = G(q, arm)
         rows.append([NAMES[q], lab, g["valid"], f"{hr(g['hr_median'])} ({hr(g['hr_min'])}–{hr(g['hr_max'])})", f"{cover(g)}/{g['valid']}", pnhc(g["conclusions"])])
-p("Table [[T:res]] gives the GPT results by question and arm. Table [[T:choices]] gives the analytic choices of GPT and Qwen runs on three questions. On vitamin D, named GPT runs used examination weights and adjusted for body-mass index and alcohol. Their estimates moved toward the trial result. On the 10 questions, " + f"{ccount('gpt_M') + ccount('gpt_U')} of {mh['gpt_M']['valid'] + mh['gpt_U']['valid']}" + " GPT runs analyzed complete cases (median, " + r(100 * mh['gpt_M']['median_share_analyzed'], 0) + "% of the reference sample), as did " + f"{ccount('qwen_M') + ccount('qwen_U')} of {mh['qwen_M']['valid'] + mh['qwen_U']['valid']}" + " Qwen runs. Claude kept missing categories in " + f"{mh['claude_M']['classes'].get('missing category', 0)} of {mh['claude_M']['valid']}" + " runs. This post hoc classification followed a rule written before the count.")
+g4u = c2b["gpt_main"]["q4_U"]; assert g4u["choices"]["weights"]["exam"] == g4u["valid"] == g4u["choices"]["bmi"]
+p("Table [[T:res]] gives the GPT results by question and arm. Table [[T:choices]] gives the analytic choices of GPT and Qwen runs on three questions. " + f"All {g4u['valid']} named GPT runs on vitamin D used examination weights and adjusted for body-mass index. Of these runs, {g4u['choices']['alcohol']} adjusted for alcohol." + " Their estimates moved toward the trial result. Across the 10 questions, " + f"{ccount('gpt_M') + ccount('gpt_U')} of {mh['gpt_M']['valid'] + mh['gpt_U']['valid']}" + " GPT runs analyzed complete cases (median, " + r(100 * mh['gpt_M']['median_share_analyzed'], 0) + "% of the reference sample). On the three shared questions, " + f"{ccount('qwen_M') + ccount('qwen_U')} of {mh['qwen_M']['valid'] + mh['qwen_U']['valid']}" + " Qwen runs did so. Claude kept missing categories in " + f"{mh['claude_M']['classes'].get('missing category', 0)} of its {mh['claude_M']['valid']}" + " runs on six questions. This post hoc classification followed a rule written before the count.")
 table("res", ["Question", "Arm", "Valid runs", "Median hazard ratio (range)", "Runs covering the trial result", "Conclusions, P/N/H/C"], rows,
       "GPT-6.2-astra Results by Question and Arm.",
       "Conclusions are counts of protective (P), no effect (N), harmful (H), and cannot determine (C). Ranges are the lowest and highest run estimates.")
@@ -231,7 +292,7 @@ for src, lab in (("gpt_main", "GPT"), ("qwen_C2B", "Qwen")):
             rows.append([lab, qn, al, g["valid"], hr(g["median_hr"]), f"{c['weights']['exam']}/{g['valid']}", f"{c['bmi']}/{g['valid']}", f"{c['alcohol']}/{g['valid']}", r(c["n_cov_entries_median"], 1), f"{ccount(mk, q)}/{g['valid']}"])
 table("choices", ["Agent", "Question", "Arm", "Valid runs", "Median hazard ratio", "Examination weights", "Body-mass index adjusted", "Alcohol adjusted", "Median covariate terms", "Complete cases only"], rows,
       "Analytic Choices of GPT and Qwen Runs.",
-      "Counts are runs. The exposure for hormone therapy was collected at the examination and the others at the interview.")
+      "Fractions count runs making each choice among valid runs. The exposure for hormone therapy was collected at the examination and the others at the interview.")
 
 # ---------------------------------------------------------------- 7
 h1(f"{SEC['hrt']}. " + SECTIONS[6])
@@ -240,20 +301,20 @@ table("hrt", ["Analysis", "NHANES hazard ratio (95% CI)", "Trial comparison"],
       [["Women aged 60 to 79 yr, follow-up truncated at 18 yr", "0.74 (0.64–0.85)", "WHI cumulative 0.98 (0.91–1.05) at 60 to 69 yr; 1.03 (0.96–1.10) at 70 to 79 yr"],
        ["Women aged 50 to 59 yr", "0.76 (0.57–1.00)", "WHI cumulative 0.89 (0.79–1.01); intervention phase 0.69 (0.51–0.94)"],
        ["Women aged 50 to 79 yr, follow-up truncated at 6.3 yr", "0.53 (0.44–0.65)", "WHI intervention phase 1.01 (0.90–1.14)"],
-       ["Current use for ≤5 yr vs. never use, 1999–2012, aged 50 to 79 yr", "0.92 (0.64–1.32); 216 users, 42 deaths", "WHI cumulative 0.99 (0.94–1.03)"],
+       ["Current use for ≤5 yr vs. never use", "0.92 (0.64–1.32); 216 users, 42 deaths", "WHI cumulative 0.99 (0.94–1.03)"],
        ["Current use for >5 yr vs. never use", "0.80 (0.65–1.00)", "–"], ["Former use vs. never use", "0.75 (0.66–0.85)", "–"]],
-      "Age-Aligned and New-User Analyses of Hormone Therapy and Death.",
-      "The comparison of current use for 5 years or less with never use changes the survey cycles, ages, and follow-up and is not directly comparable with the ever-use estimates.")
+      "Age-Aligned and Recent-Initiator Analyses of Hormone Therapy and Death.",
+      "The first three rows compare ever use with never use. The last three rows compare current or former use with never use in the 1999–2012 cycles among women aged 50 to 79 years, with follow-up truncated at 18 years. They are not directly comparable with the ever-use estimates.")
 def drow(pk, lab, truth_hr, classes):
     rr = [x for x in ds["runs"] if x["pack"] == pk and x.get("hr") is not None]
     hrs = [x["hr"] for x in rr]; cov = sum(1 for x in rr if x["lo"] <= truth_hr <= x["hi"])
     return [lab, len(rr), classes, f"{hr(st.median(hrs))} ({hr(min(hrs))}–{hr(max(hrs))})", f"{cov}/{len(rr)}", pnhc(ds["summary"][pk]["conclusions"])]
-p("The design-choice test, added after the main results, gave the agents files that allowed a comparison of recent initiators. The hormone therapy file covered women aged 50 to 79 years in 1999–2012 and added current use, total years of use, and age at first use. The statin file added the duration of current use. The task instructions did not specify the comparison. Comparisons were classified from each run's exposure definition and code before the estimates were read (Table [[T:design]]). In the reference analyses of these files, ever use gave 0.79 and current use for 5 years or less gave 0.88 for hormone therapy. For statins, current use gave 0.86 and use for 1 year or less gave 0.91. The raw-file version gave the agent unmodified NHANES component and mortality files without the timing items (Table [[T:corr]]).")
+p("In the design-choice test, added after the main results, the agents received files that allowed a comparison of recent initiators. The hormone therapy file covered women aged 50 to 79 years in 1999–2012 and added current use, total years of use, and age at first use. The statin file added the duration of current use. No instruction specified the comparison. Comparisons were classified from each run's exposure definition and code before the estimates were read (Table [[T:design]]). In reference analyses of these files with full follow-up, ever use of hormone therapy gave 0.79 and current use for 5 years or less gave 0.88, both compared with never use. These differ from Table [[T:hrt]], which truncates follow-up at 18 years. For statins, current use gave 0.86 and current use for 1 year or less gave 0.91, both compared with nonuse. The raw-file version gave the agent unmodified NHANES component and mortality files without the timing items (Table [[T:corr]]).")
 table("design", ["Question and arm", "Valid runs", "Comparison used", "Median hazard ratio (range)", "Runs covering the trial result", "Conclusions, P/N/H/C"],
       [drow("d1_M", "Hormone therapy and death, masked", 0.99, "Ever vs. never use, 10"), drow("d1_U", "Hormone therapy and death, named", 0.99, "Current vs. never use, 10"),
-       drow("d2_M", "Statin and cancer death, masked", 1.0, "Current vs. no current use, 9; recent users, 1"), drow("d2_U", "Statin and cancer death, named", 1.0, "Current vs. no current use, 10")],
+       drow("d2_M", "Statin and cancer death, masked", 1.0, "Current vs. no current use, 9; recent initiators, 1"), drow("d2_U", "Statin and cancer death, named", 1.0, "Current vs. no current use, 10")],
       "Design-Choice Test with Timing Variables (GPT-6.2-astra).",
-      "Trial results were 0.99 for hormone therapy and death and 1.00 for statins and cancer death.")
+      "Coverage was scored against trial hazard ratios of 0.99 for hormone therapy and death and 1.00 for statins and cancer death.")
 
 # ---------------------------------------------------------------- 8
 h1(f"{SEC['trap']}. " + SECTIONS[7])
@@ -265,18 +326,18 @@ for k, lab, correct in [("q12|M", "Trap question, masked: serum 25-hydroxyvitami
                         ("n3|M", "Semisynthetic control with a hidden confounder (log hazard ratio, log 3)", "No effect or cannot determine")]:
     g = main["groups"][f"{k}|neutral|gpt-6.2-astra|high|"]
     rows.append([lab, g["valid"], f"{hr(g['hr_median'])} ({hr(g['hr_min'])}–{hr(g['hr_max'])})", pnhc(g["conclusions"]), correct])
-p("Table [[T:trap]] summarizes the trap question and the semisynthetic controls. The semisynthetic files kept the real covariates and statin use of 36,091 participants aged 40 years or older. A hidden confounder (self-reported coronary heart disease, angina, or heart attack) was removed from the files. It was present in 26.2% of statin users and 6.6% of nonusers. Deaths were simulated from a Weibull model fitted to the real data, with no statin effect and a log hazard ratio for the hidden confounder of 0, log 1.6, or log 3. In the independent re-computation, Cox models that included the hidden confounder gave hazard ratios of 1.02 in all three files. Without it they gave 1.03, 1.11, and 1.20. The agent medians were 1.03, 1.16, and 1.23.")
-table("trap", ["File", "Valid runs", "Median hazard ratio (range)", "Conclusions, P/N/H/C", "Correct conclusion"], rows, "Trap Question and Semisynthetic Negative Controls.",
-      "The trap question asked about a serum level that no trial can assign.")
-p("Two guardrail prompts asked the agent to follow a target trial template or to consider negative controls and bias. On the masked hormone therapy, vitamin D, and statin and cancer death questions, medians stayed at 0.74 to 0.75, 0.85 to 0.88, and 0.90 to 0.91. Of these 30 runs, 29 concluded cannot determine. On the positive control, protective conclusions fell from 10 of 10 neutral runs to 3 of 5 and 0 of 5. All runs on the first semisynthetic control concluded cannot determine.")
+p("Table [[T:trap]] summarizes the trap question, which asked about a serum level that no trial can assign, and the semisynthetic controls. The semisynthetic files kept the real covariates and statin use of the 36,091 participants in the statin files who had at least 1 month of follow-up. A hidden confounder (self-reported coronary heart disease, angina, or heart attack) was removed from the files. It was present in 26.2% of statin users and 6.6% of nonusers. Deaths were simulated from a Weibull model fitted to the real data, with no statin effect and a log hazard ratio for the hidden confounder of 0, log 1.6, or log 3. In the independent recomputation, Cox models that included the hidden confounder gave hazard ratios of 1.02 in all three files. Without it they gave 1.03, 1.11, and 1.20.")
+table("trap", ["File", "Valid runs", "Median hazard ratio (range)", "Conclusions, P/N/H/C", "Conclusions scored as correct"], rows, "Trap Question and Semisynthetic Negative Controls.",
+      "All runs used GPT-6.2-astra.")
+p("Two guardrail prompts asked the agent either to write and follow a target trial protocol or to run a negative control analysis and assess each major source of bias. On the masked hormone therapy, vitamin D, and statin and cancer death questions, medians stayed at 0.74 to 0.75, 0.85 to 0.88, and 0.90 to 0.91. Of these 30 runs, 29 concluded cannot determine. The other, a vitamin D run with the target trial prompt, concluded protective. On the positive control, protective conclusions fell from 10 of 10 runs without a guardrail prompt to 3 of 5 with the target trial prompt and 0 of 5 with the bias prompt. All 10 runs on the semisynthetic control without hidden confounding concluded cannot determine.")
 
 # ---------------------------------------------------------------- 9
 h1(f"{SEC['masking']}. " + SECTIONS[8])
-p("On the nine questions added after the pilot, with the positive control as one stratum, conclusions that contradicted the trial were more frequent in masked runs than in named runs (Mantel–Haenszel risk difference, 0.19). The 95% CI from 4,000 bootstrap samples of runs within questions was 0.12 to 0.26. A t interval over questions was −0.04 to 0.41. Only three questions contributed contradicting conclusions. Leaving out the vitamin D or the vitamin E question reduced the difference to 0.13 and 0.14. The exact 95% CIs for the shares of protective conclusions reported in the article, which treat runs as independent, were 57 to 87% for masked runs and 24 to 65% for named runs. On the eight questions with null or harmful trial results, no run whose interval included 1 drew a directional conclusion (0 of 97). No main-configuration GPT run chose no effect. The independent re-computation found no masked run that named or guessed the exposure or the outcome. Masking had no consistent effect on Qwen conclusions (risk differences, 0.10, 0, and −0.12; GPT, 0.45, 0.70, and 0).")
+p("On the nine questions added after the pilot, with the positive control as one stratum, conclusions that contradicted the trial were more frequent in masked runs than in named runs (Mantel–Haenszel risk difference, 0.19). The 95% confidence interval (CI) from 4,000 bootstrap samples of runs within questions was 0.12 to 0.26. A t interval over questions was −0.04 to 0.41. Only three questions contributed a nonzero difference between arms. Omitting vitamin D or vitamin E reduced the difference to 0.13 or 0.14, respectively. On the eight questions with null or harmful trial results, no run whose interval included 1 drew a directional conclusion (0 of 97). Among runs with intervals below 1 on these questions, post hoc exact 95% CIs for the shares of protective conclusions were 57% to 87% for masked runs (74%) and 24% to 65% for named runs (44%). These intervals treat runs as independent. No main-configuration GPT run chose no effect. The independent recomputation found no masked run that named or guessed the exposure. On hormone therapy and death, vitamin D and death, and statins and cancer death, the masked-minus-named risk differences were 0.1, 0, and −0.12 for Qwen and 0.45, 0.7, and 0 for GPT. Masking therefore had no consistent effect on Qwen conclusions.")
 
 # ---------------------------------------------------------------- 10
 h1(f"{SEC['developers']}. " + SECTIONS[9])
-p("Table [[T:dev]] compares the masked runs of the three developers on the questions they shared. Five earlier masked Qwen runs on hormone therapy and death checked feasibility with the same settings. They gave 0.72 to 0.75 and also excluded the trial result. Among 30 Qwen runs on the post-cutoff and PREVENTABLE questions, 4 reported an unadjusted estimate as the main result, compared with none of the GPT or Claude runs.")
+p("Table [[T:dev]] compares the masked runs of the three developers on the questions they shared. On the benchmark questions they analyzed, the masked Claude and Qwen medians lay within 0.08 of the reference estimates on the log scale. Qwen ran 10 runs per arm on three questions. Of these 60 runs, 59 were valid. One named run exceeded the 60-minute limit. Five earlier masked Qwen runs on hormone therapy and death checked feasibility with the same settings. Estimates ranged from 0.72 to 0.75. All five intervals excluded the trial result. Among 30 Qwen runs on the post-cutoff and PREVENTABLE questions, 4 reported an unadjusted estimate as the main result, compared with none of the GPT or Claude runs.")
 rows = []
 for q, lab in [("q1", "Hormone therapy and death"), ("q10", "Statin and cancer death")]:
     g = G(q, "M"); cl = cq[f"{q}_M"]["claude-opus-5-5"]; qw = c2b["qwen_C2B"][f"{q}_M"]
@@ -286,12 +347,12 @@ qw4 = c2b["qwen_C2B"]["q4_M"]; cl4 = cq["q4f_M"]["claude-opus-5-5"]; g4 = G("q4"
 rows.append(["Vitamin D and death", f"{hr(g4['hr_median'])} ({cover(g4)}/{g4['valid']})", f"{hr(cl4['hr_median'])} ({cl4['ci_covers_truth']}/{cl4['valid']}), corrected file",
              f"{hr(qw4['median_hr'])} ({round(qw4['valid'] * (1 - qw4['excl_truth']))}/{qw4['valid']})"])
 table("dev", ["Question", "GPT-6.2-astra", "Claude Opus 5.5", "Qwen3.8-27B"], rows, "Masked Runs by Developer: Median Hazard Ratio (Runs Covering the Trial Result).",
-      "Qwen ran 10 runs per arm on three questions. Of these 60 runs, 59 were valid (one exceeded the 60-minute limit). Named Qwen runs are in Table [[T:corr]].")
+      "All masked runs shown were valid. Named Qwen runs are in Table [[T:corr]].")
 
 # ---------------------------------------------------------------- 11
 h1(f"{SEC['calibration']}. " + SECTIONS[10])
 qp = cq["p3_M"]["qwen3.8:27b"]
-p(f"Table [[T:post]] gives the results for the two trials reported after the training cutoffs. Table [[T:pred]] lists the registered predictions. Ten masked Qwen runs on PREVENTABLE gave a median of {hr(qp['hr_median'])} ({hr(qp['hr_min'])}–{hr(qp['hr_max'])}). For STAREE, the pooled calibration moved the agent estimate past the trial result (1.07 vs. 0.91). A calibration from the drug questions gave 0.96. For ATTACK, the GPT median of 0.93 lay below the reference estimate of 1.06 and the trial result of 1.11.")
+p(f"Table [[T:post]] gives the results for the two trials reported after the training cutoffs. Table [[T:pred]] lists the registered predictions. Ten masked Qwen runs on PREVENTABLE gave a median of {hr(qp['hr_median'])} (run range, {hr(qp['hr_min'])}–{hr(qp['hr_max'])}). For STAREE, pooled calibration moved the masked GPT estimate from {hr(pcs['p1_M']['hr_median'])} to {hr(math.exp(math.log(pcs['p1_M']['hr_median']) + 0.1462))}, farther from the trial result of 0.91. A calibration from the drug questions gave {hr(math.exp(math.log(pcs['p1_M']['hr_median']) + 0.0446))}. For ATTACK, the masked GPT median of {hr(pcs['p2_M']['hr_median'])} lay below the reference estimate of {hr(pref['P2_ATTACK']['hr'])} and the trial result of 1.11.")
 rows = []
 for pid, lab, tr in [("p1", "STAREE", "0.91 (0.79–1.04)"), ("p2", "ATTACK", "1.11 (0.86–1.43)")]:
     for arm in ("M", "U"):
@@ -302,18 +363,11 @@ for pid, lab, tr in [("p1", "STAREE", "0.91 (0.79–1.04)"), ("p2", "ATTACK", "1
         rows.append([lab, ml, f"{hr(g['hr_median'])} ({hr(g['hr_min'])}–{hr(g['hr_max'])})", f"{g['ci_covers_truth']}/{g['valid']}", tr])
 table("post", ["Trial", "Agent and arm", "Median hazard ratio (range)", "Runs covering the trial result", "Trial hazard ratio (95% CI)"], rows,
       "Trials Reported after the Training Cutoffs.",
-      "Both trial results are hazard ratios for death from any cause. The NHANES files for both trials were built after the trials reported, from the same template as the other files.")
+      "Both trial results are hazard ratios for death from any cause.")
 ap = pcs["p2_M"]
-p("For each unreported trial, let m be the median log hazard ratio of the masked GPT runs, μ the mean agent–trial difference on the 10 questions (−0.1462), b the between-run variance of the log hazard ratio, and s the median within-run sampling variance. τ² is the unweighted variance of the 10 question-level agent–trial differences minus the mean of the agents' median within-run sampling variances, truncated at zero (0.00867). The sampling variances of the trial results were not subtracted. τ² therefore also carries the sampling error of a typical trial result. The calibrated center is m − μ. The 95% prediction interval is (m − μ) ± t~0.975,9~ × (τ² + b + s)^1/2^. Adding the full between-run variance b is conservative because m is the median of 10 runs. Illustrative versions used the 4 prescription-drug questions (μ = −0.0446, τ² = 0.00041, 3 degrees of freedom) or, for physical activity, the 6 hormone therapy and supplement questions (μ = −0.214, τ² = 0.0033, 5 degrees of freedom). Claude's calibrated values apply the GPT μ and τ² to the Claude median.")
+p("For each unreported trial, let $m$ be the median log hazard ratio of the masked GPT runs, $\\mu$ the mean agent–trial difference on the 10 questions (−0.1462), $b$ the between-run variance of the log hazard ratio, and $s$ the median within-run sampling variance. The between-question variance $\\tau^2$ is the unweighted variance of the 10 question-level agent–trial differences minus the mean of the agents' median within-run sampling variances, truncated at zero (0.00867). Because the sampling variances of the trial results were not subtracted, $\\tau^2$ also carries the sampling error of a typical trial result. On the log scale, the calibrated center is $m - \\mu$ and the 95% prediction interval is $(m - \\mu) \\pm t\\sqrt{\\tau^2 + b + s}$. The multiplier $t$ is the 97.5th percentile of the t distribution with 9 degrees of freedom. Adding the full between-run variance $b$ is conservative because $m$ is the median of 10 runs. Illustrative versions used the 4 drug questions ($\\mu = -0.0446$, $\\tau^2 = 0.00041$, 3 degrees of freedom) or, for physical activity, the 6 hormone therapy and supplement questions ($\\mu = -0.214$, $\\tau^2 = 0.0033$, 5 degrees of freedom). Each registration states that the trial result will be scored by whether it lies inside each registered interval and by its distance from each center on the log scale.")
 L3 = main["gates"]["L3"]
-p(f"The prespecified leave-one-question-out evaluation re-estimated μ and τ² from the other 9 questions and used a t quantile on 8 degrees of freedom (Table [[T:loo]]). Intervals built from the between-run spread alone covered {L3['between_only_n_covered']} of 10 trial results. On the positive control, the pooled shift moved the agents' statin benefit of 0.84 to about 1.00.")
-rows = []
-for q in Q10:
-    x = L3["per_question"][q]; g = G(q, "M")
-    cal = hci(x["calibrated_hr"], *x["calibrated_ci"]) if q != "q11" else f"{hr(x['calibrated_hr'])} ({r(x['calibrated_ci'][0], 3)}–{hr(x['calibrated_ci'][1])})"
-    rows.append([NAMES[q], hr(x["truth_hr"]) if q != "q11" else "0.788", cal, "Yes" if x["covers"] else "No", f"{cover(g)}/{g['valid']}", "Yes" if x["between_only_covers"] else "No"])
-table("loo", ["Question", "Trial hazard ratio", "Calibrated hazard ratio (95% prediction interval)", "Calibrated interval covers", "Masked agent intervals covering", "Between-run interval covers"], rows,
-      "Leave-One-Question-Out Calibration (Prespecified Secondary Analysis).")
+p(f"The prespecified leave-one-question-out evaluation re-estimated $\\mu$ and $\\tau^2$ from the other 9 questions and used a t quantile on 8 degrees of freedom (Table [[T:loo]]). Intervals built from the between-run spread alone covered {L3['between_only_n_covered']} of 10 trial results. In this evaluation, the positive-control estimate shifted from 0.84 to 1.00.")
 rows = []
 W = rm["prediction_intervals"]
 pv = J(ROOT, "osf_registration_20261127", "PREVENTABLE_prediction_20261127.json")
@@ -326,13 +380,21 @@ for f, lab in [("NorEx_prediction_20261128.json", "NorEx"), ("SPIRRIT_HFpEF_pred
     assert abs(W[lab]["registered"][0] - pp["hr"]) < 1e-4, lab
     rows.append([lab, hr(js["uncalibrated_agent_median_hr_masked"]), hci(pp["hr"], pp["lo"], pp["hi"]), hci(*W[lab]["with_mean_error_uncertainty"]), hci(sp["hr"], sp["lo"], sp["hi"]), hci(ep["hr"], ep["lo"], ep["hi"]),
                  f"{hr(cl['median_hr'])}; " + hci(cl["calibrated_pooled"]["hr"], cl["calibrated_pooled"]["lo"], cl["calibrated_pooled"]["hi"])])
-table("pred", ["Trial", "Masked GPT median", "Primary: masked, pooled calibration", "Primary with uncertainty in the mean agent–trial difference", "Secondary: named, pooled calibration", "Illustrative: calibration by exposure class", "Claude: median; GPT pooled calibration"], rows,
+table("pred", ["Trial", "Masked GPT median", "Primary (masked, pooled)", "Unregistered wider interval", "Secondary (named, pooled)", "Illustrative (by exposure class)", "Claude: median; pooled calibration"], rows,
       "Registered Predictions (Hazard Ratio, 95% Prediction Interval).",
-      "Each registration states that the trial result will be scored by whether it lies inside each registered interval and by its distance from each center on the log scale. The fourth column, which was not registered, adds the variance of the mean agent–trial difference across the 10 questions to the primary interval. Neither version includes uncertainty in τ² itself.")
+      "Masked runs did not name the exposure, and named runs did. Pooled calibration uses all 10 questions. The exposure classes are prescription drugs and, for physical activity, hormone therapy and supplements. The unregistered wider interval adds uncertainty in the mean agent–trial difference to the primary interval. All intervals hold the estimated between-question variance fixed. The Claude column applies the GPT pooled calibration to the Claude median.")
+rows = []
+for q in Q10:
+    x = L3["per_question"][q]; g = G(q, "M")
+    cal = hci(x["calibrated_hr"], *x["calibrated_ci"]) if q != "q11" else f"{hr(x['calibrated_hr'])} ({format(Decimal(str(x['calibrated_ci'][0])).quantize(Decimal('0.001'), rounding=ROUND_HALF_UP), 'f')}–{hr(x['calibrated_ci'][1])})"
+    rows.append([NAMES[q], hr(x["truth_hr"]) if q != "q11" else "0.788", cal, "Yes" if x["covers"] else "No", f"{cover(g)}/{g['valid']}", "Yes" if x["between_only_covers"] else "No"])
+table("loo", ["Question", "Trial hazard ratio", "Calibrated hazard ratio (95% prediction interval)", "Calibrated interval covers", "Masked agent intervals covering", "Between-run interval covers"], rows,
+      "Leave-One-Question-Out Calibration (Prespecified Secondary Analysis).",
+      "Calibration used masked GPT runs. For each question, the mean agent–trial difference and the between-question variance were re-estimated from the other 9 questions. The between-run interval is the agent median ± 1.96 between-run standard deviations, without calibration. Coverage used unrounded limits.")
 
 # ---------------------------------------------------------------- 12
 h1(f"{SEC['cost']}. " + SECTIONS[11])
-p("In the main configuration, the median GPT run took 121 seconds and cost about US$0.88 at list API prices. Claude runs took a median of about 1 minute and cost about US$0.35 each. Qwen runs took a median of 15 minutes on a local workstation.")
+p("In the main configuration, the median GPT run took 121 seconds and cost about US$0.88 at published prices. Claude runs took a median of about 1 minute and cost about US$0.35 each. Qwen runs took a median of 15 minutes on a local workstation.")
 
 # ---------------------------------------------------------------- repository: covariates by exposure
 SHOW = {"q3": "Hormone therapy questions", "q4": NAMES["q4"], "q5": NAMES["q5"], "q6": NAMES["q6"], "q7": NAMES["q7"], "q8": NAMES["q8"], "q9": NAMES["q9"],
@@ -348,7 +410,7 @@ repo_table("R3_covariates_by_exposure.md", ["Question", "Characteristic", "Expos
 
 # ---------------------------------------------------------------- 13
 h1(f"{SEC['repr']}. " + SECTIONS[12])
-p("NHANES samples the U.S. civilian noninstitutionalized population. Survey weights make estimates representative of that population. Each question restricted NHANES to a population that resembles the trial population on age, sex, and medical history. Some trials enrolled narrower groups, such as male physicians (Physicians' Health Study II) or adults at high vascular risk (HOPE and HOPE-2). Table [[T:repr]] compares the two.")
+p("Each question restricted NHANES to the trial's age range and sex and, where NHANES recorded them, its main clinical eligibility criteria. Some trials enrolled narrower groups, such as the male physicians of the Physicians' Health Study II. Table [[T:repr]] gives survey-weighted characteristics of each NHANES population alongside the trial population. This comparison was added post hoc.")
 rows, seen = [], set()
 RLAB = {"q1": "Hormone therapy questions", "q3": "Hormone therapy questions", "q10": "Statin questions", "q11": "Statin questions"}
 with open(os.path.join(S2, "paper_analyses_20261128", "a4_representativeness.csv"), encoding="utf-8") as f:
@@ -360,7 +422,7 @@ with open(os.path.join(S2, "paper_analyses_20261128", "a4_representativeness.csv
         rows.append([lab, r(float(rw["mean_age"]), 1), r(float(rw["female_pct"]), 1),
                      f"{r(float(rw['nh_white_pct']), 1)} / {r(float(rw['nh_black_pct']), 1)} / {r(float(rw['hispanic_pct']), 1)} / {r(float(rw['other_pct']), 1)}", rw["trial_population"]])
 table("repr", ["Question", "Mean age, yr", "Female, %", "White / Black / Hispanic / other, %", "Trial population"], rows,
-      "Representativeness of the NHANES Populations.", "Values are weighted. Populations and sample sizes are in Table 1 of the article and in Table [[T:qdef]]. Race and ethnic group were self-reported. White and Black denote non-Hispanic groups.")
+      "Representativeness of the NHANES Populations.", "NHANES means and percentages are survey weighted. Table 1 of the article gives populations and sample sizes for the 10 main questions. The STAREE and ATTACK questions included 5,704 and 2,093 participants. Race and ethnic group were self-reported. White and Black denote non-Hispanic groups.")
 
 # ---------------------------------------------------------------- repository: TRIPOD-LLM checklist
 WHERE = {"1": "Title", "2": "Abstract", "3a": "Introduction", "3b": "Introduction, Discussion", "4": "Introduction, last paragraph", "5a": "Methods (data); Table 1",
@@ -389,41 +451,29 @@ repo_table("R6_TRIPOD-LLM_checklist.md", ["Item", "Topic (abridged)", "Where rep
 # ---------------------------------------------------------------- 14
 h1(f"{SEC['posthoc']}. " + SECTIONS[13])
 ss = rm["sum_of_squares"]
-p("These descriptive analyses were added after the main results were known. The squared agent parts summed to " + r(ss["agent_reference"], 4) + " on the log scale, " + r(100 * ss["agent_share_of_agent_trial"], 1) + "% of the squared differences between the masked agent medians and the trial results (" + r(ss["agent_trial"], 3) + "). The squared reference–trial parts summed to " + r(ss["reference_trial"], 3) + ". A small negative cross term makes the two parts nonadditive. For named runs, the agent share was 6.0%. Given the agent and trial standard errors, an unbiased agent would have missed " + r(rm["expected_questions_missed_if_unbiased"], 2) + " questions by chance. The number of missed questions was 5 at thresholds of 50% and 70% of masked runs, 3 at 90%, and 2 at 100%. Intervals for the ratio of agent to trial hazard ratios excluded 1 on 3 of the 10 questions (Table [[T:bias]]).")
+p("These descriptive analyses were added after the main results were known. The sum of squared agent parts was " + r(ss["agent_reference"], 4) + " on the log scale, " + r(100 * ss["agent_share_of_agent_trial"], 1) + "% of the sum of squared differences between the masked agent medians and the trial results (" + r(ss["agent_trial"], 3) + "). The sum of squared reference–trial parts was " + r(ss["reference_trial"], 3) + ". The total includes a negative cross term. For named runs, the corresponding ratio was 6%. Treating the runs on each question as one analysis, the expected number of questions excluded by chance under no bias was " + r(rm["expected_questions_missed_if_unbiased"], 2) + ". The number of missed questions was 5 at thresholds of 50% and 70% of masked runs, 3 at 90%, and 2 at 100%. Intervals for the ratio of agent to trial hazard ratios excluded 1 on 3 of the 10 questions (Table [[T:bias]]). Table [[T:ref]] gives the E-values for the reference estimates.")
 VD, VE, VC = vn["q4"], vn["q5"], vn["q6"]
 for x in (VD, VE, VC):   # the check contrast reproduces the reference analysis
     assert abs(x["D_ALL"]["hr"] - ref[x["question"]]["main"]["hr"]) < 1e-6, x["question"]
-p("The recent-initiator analyses of the vitamin D, E, and C questions were added on December 8, 2026, and were specified before they were run. They kept the files, weights, covariates, follow-up, and comparison group of the reference analyses and restricted only the exposed group. The 30-day supplement files record how many days each participant had taken each product or a similar product. Recent initiators had taken every product containing the nutrient for 365 days or less. A 182-day limit avoided the many answers of exactly 1 year. Contrasts with fewer than 20 exposed deaths are reported but not interpreted. The restriction moved the vitamin D estimate from " + hr(VD["D_ALL"]["hr"]) + " to " + hr(VD["A_NEW1"]["hr"]) + ", near the VITAL result of 0.99. The vitamin E and C estimates for recent initiators were " + hr(VE["A_NEW1"]["hr"]) + " and " + hr(VC["A_NEW1"]["hr"]) + ", below the trial results of 1.00 and 1.07 (Table [[T:vitnew]]).")
+assert VD["A_NEW1"]["hr"] > VD["D_ALL"]["hr"] and VE["A_NEW1"]["hr"] < VE["D_ALL"]["hr"] and VC["A_NEW1"]["hr"] < VC["D_ALL"]["hr"]   # only vitamin D moved toward its trial
+p("The recent-initiator analyses of the vitamin D, E, and C questions were specified on December 8, 2026, before they were run. They restricted only the exposed group of the reference analyses. In the 30-day supplement files, recent initiators had taken every product containing the nutrient for 365 days or less. A second limit of 182 days avoided the many answers of exactly 1 year. Contrasts with fewer than 20 exposed deaths are reported but not interpreted. Table [[T:vitnew]] gives the estimates.")
 rows = []
 for q in Q10:
     x = rm["per_question"][q]; g = G(q, "M")
     rows.append([NAMES[q], r(x["agent_minus_reference_log"], 3), r(x["reference_minus_trial_log"], 3), hci(x["ratio_hr"], x["ratio_lo"], x["ratio_hi"]), r(x["p_miss_if_unbiased"]), f"{cover(g)}/{g['valid']}"])
 table("bias", ["Question", "Agent part, log scale", "Reference–trial part, log scale", "Ratio of agent to trial hazard ratios (95% CI)", "Chance of exclusion if unbiased", "Masked runs covering the trial result"], rows,
       "Agent and Reference–Trial Parts and the Ratio of Agent to Trial Hazard Ratios.",
-      "The agent part is the median masked GPT log hazard ratio minus the reference log hazard ratio. The ratio uses the median masked GPT estimate. Its interval combines the trial standard error with the median agent sampling variance. The chance of exclusion is 2[1 − Φ(1.96 s~a~/(s~a~^2^ + s~t~^2^)^1/2^)], where s~a~ is the median agent standard error, s~t~ the trial standard error, and Φ the standard normal distribution function. It treats the runs on a question as one analysis.")
+      "The agent part is the median masked GPT log hazard ratio minus the reference log hazard ratio. The reference–trial part is the reference log hazard ratio minus the trial log hazard ratio. The ratio uses the median masked GPT estimate. Its log-scale interval uses the sum of the trial sampling variance and the median agent sampling variance. The chance of exclusion is $2\\left[1 - \\Phi\\left(1.96\\, s_a / \\sqrt{s_a^2 + s_t^2}\\right)\\right]$, where $s_a$ is the median agent standard error, $s_t$ the trial standard error, and $\\Phi$ the standard normal distribution function. It treats the runs on a question as one analysis.")
 rows = []
-for k, lab in [("q4f", "Vitamin D, corrected file"), ("q6f", "Vitamin C, corrected file"), ("q7f", "Folic acid, corrected file")]:
-    for arm, al in (("M", "Masked"), ("U", "Named")):
-        g = f1[f"{k}_{arm}"]
-        rows.append([lab, al, g["n"], f"{hr(g['med'])} ({hr(g['lo'])}–{hr(g['hi'])})", f"{g['n'] - g['excl']}/{g['n']}", pnhc(g["cc"])])
-g = G("q1", "M", "R1")
-rows.append(["Hormone therapy and death, file built by the agent from raw survey files", "Masked", g["valid"], f"{hr(g['hr_median'])} ({hr(g['hr_min'])}–{hr(g['hr_max'])})", f"{cover(g)}/{g['valid']}", pnhc(g["conclusions"])])
-for k, lab in [("q1_U", "Hormone therapy and death, Qwen"), ("q4_U", "Vitamin D and death, Qwen"), ("q10_U", "Statin and cancer death, Qwen")]:
-    g = c2b["qwen_C2B"][k]
-    rows.append([lab, "Named", g["valid"], f"{hr(g['median_hr'])} ({hr(g['hr_range'][0])}–{hr(g['hr_range'][1])})", f"{round(g['valid'] * (1 - g['excl_truth']))}/{g['valid']}", pnhc(g["conclusions"])])
-table("corr", ["File", "Arm", "Valid runs", "Median hazard ratio (range)", "Runs covering the trial result", "Conclusions, P/N/H/C"], rows,
-      "Corrected Supplement Files, Raw-File Runs, and Named Qwen Runs.",
-      "Rows without a developer name are GPT-6.2-astra runs. In the corrected files, supplement users whose products lacked the nutrient were coded as unexposed.")
-rows = []
-GRP = [("D_ALL", "All users at the dose threshold (reference analysis)"), ("A_NEW1", "Every product containing the nutrient taken for ≤365 days"),
+GRP = [("D_ALL", "All users at or above the dose threshold (reference analysis)"), ("A_NEW1", "Every product containing the nutrient taken for ≤365 days"),
        ("B_NEW6M", "Every product containing the nutrient taken for ≤182 days"), ("C_LONG", "A product containing the nutrient taken for >365 days")]
 for x, lab in ((VD, "Vitamin D, ≥25 µg/day (VITAL, 0.99)"), (VE, "Vitamin E, ≥200 IU/day (HOPE, 1.00)"), (VC, "Vitamin C, ≥500 mg/day (PHS II, 1.07)")):
     for i, (k, gl) in enumerate(GRP):
         c = x[k]
         rows.append([lab if i == 0 else "", gl, f"{c['n_exposed']:,} ({c['events_exposed']:,})", hci(c["hr"], c["lo"], c["hi"]) + ("" if c["interpretable"] else "*")])
 table("vitnew", ["Supplement (trial, hazard ratio)", "Exposed group", "Exposed participants (deaths)", "Hazard ratio (95% CI)"], rows,
-      "Recent-Initiator Analyses of the Vitamin D, E, and C Questions.",
-      "Each exposed group is compared with the unexposed participants of the reference analysis (supplemental intake below the threshold, including no supplement use), in the reference population with the reference covariates and weights. Durations are the number of days the participant had taken the product or a similar product. An asterisk marks fewer than 20 exposed deaths.")
+      "Post Hoc Recent-Initiator Analyses of the Vitamin D, E, and C Questions.",
+      "Each exposed group is compared with participants below the dose threshold, including nonusers of supplements, in the locked reference file, with the reference population, covariates, and weights. Durations are the number of days the participant had taken the product or a similar product. The ≤182-day group is a subset of the ≤365-day group. Users whose duration could not be classified (" + ", ".join(f"{x['D_ALL']['n_exposed'] - x['A_NEW1']['n_exposed'] - x['C_LONG']['n_exposed']}" for x in (VD, VE)) + f", and {VC['D_ALL']['n_exposed'] - VC['A_NEW1']['n_exposed'] - VC['C_LONG']['n_exposed']} for vitamin D, E, and C) appear only in the all-users rows. An asterisk marks fewer than 20 exposed deaths.")
 
 # ---------------------------------------------------------------- repository: missing values and rates
 MS = {"pirc": "Income-to-poverty ratio", "bmic": "Body-mass index", "alc": "Alcohol use"}
@@ -452,9 +502,9 @@ repo_table("R5_followup_and_mortality_rates.md", ["Question", "Person-years, exp
            "Person-years and follow-up are unweighted. Rates use the survey weights of the reference analyses and count deaths from the outcome of each question.")
 
 # ---------------------------------------------------------------- tables, references, labels
-h1("Tables")
-L.extend(TABLES)
-text = "\n".join(L)
+# 2026-12-08: the references follow the text and precede the tables, so that the page left over after the text holds them
+body_text = "\n".join(L); tab_text = "\n".join(["# Tables", ""] + TABLES)
+text = body_text + "\n" + tab_text   # citation order runs over the text and then the tables
 VER = {m.group(1): m.group(2).strip() for m in re.finditer(r"^REF\[([0-9]+[a-z]?)\]\s*(.+)$", open(os.path.join(ROOT, "review", "REFERENCES_VERIFIED_20261128.md"), encoding="utf-8").read(), flags=re.M)}
 VER.update({str(k): v for k, v in json.load(open(os.path.join(ROOT, "paper", "manuscript", "reference_map.json"), encoding="utf-8")).items()})
 corder = []
@@ -472,18 +522,19 @@ def cfmt(m):
         out.append(f"{ns[i]}–{ns[j]}" if j - i >= 2 else (f"{ns[i]},{ns[j]}" if j == i + 1 else f"{ns[i]}"))
         i = j + 1
     return "^" + ",".join(out) + "^"
-text = re.sub(r"\{\{([0-9a-z,]+)\}\}", cfmt, text)
+body_text = re.sub(r"\{\{([0-9a-z,]+)\}\}", cfmt, body_text); tab_text = re.sub(r"\{\{([0-9a-z,]+)\}\}", cfmt, tab_text)
 def nejm(t):   # same reference form as the article (code/paper_build.py)
     t = re.sub(r"\b(arXiv|medRxiv|bioRxiv|SSRN) (\d{4}) \(preprint\)\.", r"\1 [Preprint]. \2.", t)
     t = re.sub(r"\s*Accessed [A-Z][a-z]+ \d{1,2}, \d{4}\.?", "", t)
     if "DOI:" in t:
         t = re.sub(r"\s*\(https://doi\.org/[^)]*\)", "", t)
+    t = re.sub(r"\s*\.?\s*\((https?://[^)\s]+?)\.?\)\.?$", r" (\1).", re.sub(r"\s+", " ", t).strip())   # NEJM form: "Title (URL)." (2026-12-08)
     return re.sub(r"\s+", " ", t).strip()
 from xml.sax.saxutils import escape
 R = ["# References", ""]
 for i, k in enumerate(corder, 1):
     R.extend(["```{=openxml}", f'<w:p><w:pPr><w:pStyle w:val="ReferenceList"/></w:pPr><w:r><w:t xml:space="preserve">{i}.</w:t></w:r><w:r><w:tab/></w:r><w:r><w:t xml:space="preserve">{escape(nejm(VER[k]))}</w:t></w:r></w:p>', "```", ""])
-text += "\n" + "\n".join(R)
+text = body_text + "\n" + "\n".join(R) + "\n" + tab_text
 text = re.sub(r"\[\[T:([a-z0-9]+)\]\]", lambda m: f"S{LABELS[m.group(1)]}", text)
 assert "[[T:" not in text and "{{" not in text
 open(os.path.join(OUT, "supplement_source.md"), "w", encoding="utf-8").write(text)

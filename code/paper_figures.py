@@ -1,7 +1,7 @@
 """Figures 1-3 for the preliminary paper (2026-11-28). Reads only finished, locked outputs.
 Figure 1: study design. Figure 2: trial results, expert reference analyses, and GPT agent estimates for the 10 questions.
 Figure 3: three developers' agents on the two questions all three ran with the same data pack (hormone therapy, statins and cancer
-death) and on the two trials first reported after the GPT training cutoff (STAREE, ATTACK).
+death) and on the two trials first reported after the training cutoffs (STAREE, ATTACK).
 Colors: categorical slots 1-3 of the reference palette (validated all-pairs for three series); trial results black, reference gray.
 Usage: python3 -I code/paper_figures.py <pilot_root> <out_dir>
 """
@@ -48,7 +48,7 @@ def arrow(x1, y1, x2, y2):
     ax.annotate("", xy=(x2, y2), xytext=(x1, y1), arrowprops=dict(arrowstyle="-|>", lw=0.7, color=INK2, shrinkA=0, shrinkB=0))
 box(0.6, 22, 22, 18, "Questions", "10 exposure–outcome\nquestions with randomized\ntrial results; trial hazard\nratios locked before\nthe main runs")
 box(26.2, 22, 22, 18, "Analysis files", "NHANES 1999–2018 with\nlinked mortality; the same\ndata with the exposure\nnamed or masked as\n“exposure E”")
-box(51.8, 22, 22, 18, "AI agents", "Three developers;\n5 to 20 runs per arm;\neach run chooses, codes,\nand reports its own\nanalysis and conclusion")
+box(51.8, 22, 22, 18, "AI agents", "Three developers;\n5 to 20 runs per arm;\nClaude, masked arm only;\neach run chooses, codes,\nand reports its own\nanalysis and conclusion")
 box(77.4, 22, 22, 18, "Scoring", "Agent 95% CI versus the\ntrial result; difference\nsplit into an agent part\n(agent minus reference)\nand a reference–trial part")
 box(51.8, 0.6, 22, 16.5, "Reference analysis", "Weighted Cox model on\nthe same data, specified\nbefore the main runs")
 box(0.6, 0.6, 47.6, 16.5, "Beyond the 10 questions", "Two trials first reported after the training cutoffs\n(STAREE, ATTACK) scored the same way; calibrated\npredictions for four unreported trials registered on OSF", dashed=True)
@@ -134,7 +134,7 @@ for pi, ax in enumerate(axes):
     for s in ("top", "right"):
         ax.spines[s].set_visible(False)
     ax.set_xlabel("Hazard ratio (log scale)")
-    ax.set_title(["A  Same analysis file, three developers", "B  Trials reported after the GPT training cutoff"][pi], loc="left", fontsize=8, fontweight="bold")
+    ax.set_title(["A  Same analysis file, three developers", "B  Trials reported after the training cutoffs"][pi], loc="left", fontsize=8, fontweight="bold")
 handles = [Line2D([0], [0], color=BLACK, marker="D", ms=4.5, lw=1.2, label="Randomized trial (95% CI)"),
            Line2D([0], [0], color=BLUE, marker="o", ms=4.8, lw=2.0, label="GPT-6.2-astra"),
            Line2D([0], [0], color=ORANGE, marker="s", ms=4.8, lw=2.0, label="Claude Opus 5.5"),
