@@ -1,0 +1,233 @@
+{
+  "q4": {
+    "question": "q4",
+    "exposure": "VITD_SUPP",
+    "trial": 0.99,
+    "counts": {
+      "LONG": {
+        "n": 2442,
+        "deaths": 302,
+        "weighted_share": 0.225639
+      },
+      "NEW6M": {
+        "n": 373,
+        "deaths": 55,
+        "weighted_share": 0.02572
+      },
+      "NEW7_12M": {
+        "n": 379,
+        "deaths": 56,
+        "weighted_share": 0.026771
+      },
+      "UNEXP": {
+        "n": 11298,
+        "deaths": 2207,
+        "weighted_share": 0.721463
+      },
+      "UNK": {
+        "n": 13,
+        "deaths": 5,
+        "weighted_share": 0.000407
+      }
+    },
+    "A_NEW1": {
+      "label": "exposed, every nutrient-containing product <= 365 days vs unexposed",
+      "n": 12050,
+      "n_exposed": 752,
+      "events": 2318,
+      "events_exposed": 111,
+      "hr": 0.94716,
+      "lo": 0.767918,
+      "hi": 1.168239,
+      "interpretable": true
+    },
+    "B_NEW6M": {
+      "label": "exposed, every nutrient-containing product <= 182 days vs unexposed",
+      "n": 11671,
+      "n_exposed": 373,
+      "events": 2262,
+      "events_exposed": 55,
+      "hr": 0.914267,
+      "lo": 0.689402,
+      "hi": 1.212479,
+      "interpretable": true
+    },
+    "C_LONG": {
+      "label": "exposed, a nutrient-containing product > 365 days vs unexposed",
+      "n": 13740,
+      "n_exposed": 2442,
+      "events": 2509,
+      "events_exposed": 302,
+      "hr": 0.813728,
+      "lo": 0.70471,
+      "hi": 0.939613,
+      "interpretable": true
+    },
+    "D_ALL": {
+      "label": "all exposed vs unexposed (reference check)",
+      "n": 14505,
+      "n_exposed": 3207,
+      "events": 2625,
+      "events_exposed": 418,
+      "hr": 0.843978,
+      "lo": 0.744155,
+      "hi": 0.957191,
+      "interpretable": true
+    },
+    "interpretation": "moves toward the trial"
+  },
+  "q5": {
+    "question": "q5",
+    "exposure": "VITE_SUPP",
+    "trial": 1,
+    "counts": {
+      "LONG": {
+        "n": 668,
+        "deaths": 148,
+        "weighted_share": 0.053712
+      },
+      "NEW6M": {
+        "n": 56,
+        "deaths": 10,
+        "weighted_share": 0.003009
+      },
+      "NEW7_12M": {
+        "n": 74,
+        "deaths": 13,
+        "weighted_share": 0.004687
+      },
+      "UNEXP": {
+        "n": 13681,
+        "deaths": 2875,
+        "weighted_share": 0.938146
+      },
+      "UNK": {
+        "n": 7,
+        "deaths": 2,
+        "weighted_share": 0.000446
+      }
+    },
+    "A_NEW1": {
+      "label": "exposed, every nutrient-containing product <= 365 days vs unexposed",
+      "n": 13811,
+      "n_exposed": 130,
+      "events": 2898,
+      "events_exposed": 23,
+      "hr": 0.607515,
+      "lo": 0.376131,
+      "hi": 0.981239,
+      "interpretable": true
+    },
+    "B_NEW6M": {
+      "label": "exposed, every nutrient-containing product <= 182 days vs unexposed",
+      "n": 13737,
+      "n_exposed": 56,
+      "events": 2885,
+      "events_exposed": 10,
+      "hr": 0.591304,
+      "lo": 0.230694,
+      "hi": 1.515598,
+      "interpretable": false
+    },
+    "C_LONG": {
+      "label": "exposed, a nutrient-containing product > 365 days vs unexposed",
+      "n": 14349,
+      "n_exposed": 668,
+      "events": 3023,
+      "events_exposed": 148,
+      "hr": 0.807036,
+      "lo": 0.683074,
+      "hi": 0.953495,
+      "interpretable": true
+    },
+    "D_ALL": {
+      "label": "all exposed vs unexposed (reference check)",
+      "n": 14486,
+      "n_exposed": 805,
+      "events": 3048,
+      "events_exposed": 173,
+      "hr": 0.786301,
+      "lo": 0.666086,
+      "hi": 0.928213,
+      "interpretable": true
+    },
+    "interpretation": "does not move toward the trial"
+  },
+  "q6": {
+    "question": "q6",
+    "exposure": "VITC_SUPP",
+    "trial": 1.07,
+    "counts": {
+      "LONG": {
+        "n": 1142,
+        "deaths": 194,
+        "weighted_share": 0.106492
+      },
+      "NEW6M": {
+        "n": 124,
+        "deaths": 17,
+        "weighted_share": 0.007246
+      },
+      "NEW7_12M": {
+        "n": 96,
+        "deaths": 13,
+        "weighted_share": 0.006195
+      },
+      "UNEXP": {
+        "n": 12146,
+        "deaths": 2258,
+        "weighted_share": 0.879838
+      },
+      "UNK": {
+        "n": 5,
+        "deaths": 4,
+        "weighted_share": 0.000228
+      }
+    },
+    "A_NEW1": {
+      "label": "exposed, every nutrient-containing product <= 365 days vs unexposed",
+      "n": 12366,
+      "n_exposed": 220,
+      "events": 2288,
+      "events_exposed": 30,
+      "hr": 0.721847,
+      "lo": 0.467783,
+      "hi": 1.113898,
+      "interpretable": true
+    },
+    "B_NEW6M": {
+      "label": "exposed, every nutrient-containing product <= 182 days vs unexposed",
+      "n": 12270,
+      "n_exposed": 124,
+      "events": 2275,
+      "events_exposed": 17,
+      "hr": 0.678067,
+      "lo": 0.347563,
+      "hi": 1.322856,
+      "interpretable": false
+    },
+    "C_LONG": {
+      "label": "exposed, a nutrient-containing product > 365 days vs unexposed",
+      "n": 13288,
+      "n_exposed": 1142,
+      "events": 2452,
+      "events_exposed": 194,
+      "hr": 0.723451,
+      "lo": 0.608397,
+      "hi": 0.860262,
+      "interpretable": true
+    },
+    "D_ALL": {
+      "label": "all exposed vs unexposed (reference check)",
+      "n": 13513,
+      "n_exposed": 1367,
+      "events": 2486,
+      "events_exposed": 228,
+      "hr": 0.732395,
+      "lo": 0.618554,
+      "hi": 0.867188,
+      "interpretable": true
+    },
+    "interpretation": "does not move toward the trial"
+  }
+}

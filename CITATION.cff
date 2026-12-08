@@ -1,9 +1,13 @@
 cff-version: 1.2.0
 message: "Please cite the article that these materials accompany."
-title: "Replication materials for AI Agents Match Prespecified Analyses of Observational Data and Share Their Disagreement with Randomized Trials"
+title: "Replication materials for AI Agents Reproduce Prespecified Observational Analyses and Their Design-Driven Disagreement with Randomized Trials"
 authors:
   - family-names: Wang
     given-names: Lin
+  - family-names: Guo
+    given-names: Jingchuan Serena
+  - family-names: Su
+    given-names: Jing
   - family-names: Xi
     given-names: Nan Miles
 license:

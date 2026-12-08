@@ -49,14 +49,14 @@ lines += ["", "::: {custom-style=\"TableNote\"}", ("Deaths are deaths from the c
 open(os.path.join(OUT, "table1.md"), "w", encoding="utf-8").write("\n".join(lines) + "\n")
 
 p0 = json.load(open(os.path.join(ROOT, "osf_registration_20261127", "PREVENTABLE_prediction_20261127.json")))
-P = [("PREVENTABLE{{13a,13b}}", "Atorvastatin vs. placebo; death from any cause", "Adults aged ≥75 yr without CVD, 1999–2018", p0)]
-for name, f, comp, pop in [("NorEx{{14}}", "NorEx_prediction_20261128.json", "Supervised exercise vs. standard care; death from any cause at 4 yr", "Adults aged 20–79 yr with prior MI, 1999–2018"),
-                            ("SPIRRIT-HFpEF{{15a,15b}}", "SPIRRIT_HFpEF_prediction_20261128.json", "Spironolactone vs. standard care; death from any cause", "Adults aged ≥50 yr with heart failure, 1999–2018"),
-                            ("Add-Aspirin{{16a,16b}}", "Add_Aspirin_prediction_20261128.json", "Aspirin vs. placebo; overall survival, all cohorts", "Adults aged ≥40 yr with prior breast, colorectal, gastroesophageal, or prostate cancer and without CVD, 2011–2018")]:
+P = [("PREVENTABLE{{13b}} (NCT04262206)", "Atorvastatin vs. placebo; death from any cause", "Adults aged ≥75 yr without CVD, 1999–2018", p0)]
+for name, f, comp, pop in [("NorEx (NCT04617639)", "NorEx_prediction_20261128.json", "Supervised exercise vs. standard care; death from any cause at 4 yr", "Adults aged 20–79 yr with prior MI, 1999–2018"),
+                            ("SPIRRIT-HFpEF{{15b}} (NCT02901184)", "SPIRRIT_HFpEF_prediction_20261128.json", "Spironolactone vs. standard care; death from any cause", "Adults aged ≥50 yr with heart failure, 1999–2018"),
+                            ("Add-Aspirin{{16b}} (ISRCTN74358648)", "Add_Aspirin_prediction_20261128.json", "Aspirin vs. placebo; overall survival, all cohorts", "Adults aged ≥40 yr with prior breast, colorectal, gastroesophageal, or prostate cancer and without CVD, 2011–2018")]:
     P.append((name, comp, pop, json.load(open(os.path.join(ROOT, "osf_registration_20261128", f)))))
 lines = ["::: {custom-style=\"Caption\"}", "**Table 2. Registered Predictions for Four Unreported Trials.**", ":::", "",
-         "| Trial | Comparison and Target | NHANES Population and Cycles | Participants (Deaths) | Agent Median Hazard Ratio | Reference Hazard Ratio (95% CI) | Calibrated Prediction (95% Prediction Interval) |",
-         "|----------------|---------------|-----------------|------------|---------|----------------|---------------|"]
+         "| Trial | Comparison and Target | NHANES Population and Cycles | Adults (Deaths) | Agent Median Hazard Ratio | Reference Hazard Ratio (95% CI) | Calibrated Prediction (95% Prediction Interval) |",
+         "|-------------------------------------|-----------------------------|---------------------------------|-------------------|------------------|--------------------------------|--------------------------------|"]
 for name, comp, pop, js in P:
     d = js["data"]; rf = js["reference_analysis"]; pp = js["primary_prediction"]
     med = js["arms"]["masked"]["agent_median_hr"] if "arms" in js else js["uncalibrated_agent_median_hr_masked"]
@@ -67,10 +67,9 @@ lines += ["", "::: {custom-style=\"TableNote\"}", ("The NHANES exposures were cu
                "prediction subtracts the mean agent–trial difference on the 10 questions with trial results (−0.146 on the log scale). Its 95% "
                "prediction interval adds the between-question variance to the between-run variance and the median within-run sampling variance of "
                "the agent runs. The registered intervals omit uncertainty in the mean agent–trial difference. Adding it widens them only slightly "
-               "([[T:wide]]). Each registration scores the trial result by whether it lies inside each registered interval and by its distance from "
+               "([[T:pred]]). Each registration scores the trial result by whether it lies inside each registered interval and by its distance from "
                "each center on the log scale. "
-               "The registry numbers are NCT04262206 (PREVENTABLE), NCT04617639 (NorEx), NCT02901184 (SPIRRIT-HFpEF), and ISRCTN74358648 "
-               "(Add-Aspirin). The PREVENTABLE prediction was registered on November 27, 2026.{{38}} The NorEx, SPIRRIT-HFpEF, and Add-Aspirin "
+               "The PREVENTABLE prediction was registered on November 27, 2026.{{38}} The NorEx, SPIRRIT-HFpEF, and Add-Aspirin "
                "predictions were registered on November 28, 2026.{{38b,38c,38d}} CVD denotes cardiovascular disease, MI myocardial infarction, NorEx Norwegian Trial of Physical Exercise after Myocardial "
                "Infarction, PREVENTABLE Pragmatic Evaluation of Events and Benefits of Lipid-Lowering in Older Adults, and SPIRRIT-HFpEF Spironolactone "
                "Initiation Registry Randomized Interventional Trial in Heart Failure with Preserved Ejection Fraction."),
